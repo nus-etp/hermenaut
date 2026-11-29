@@ -21,12 +21,13 @@ _Last material event: 2026-10-02 — Signed exclusive North American distributio
 _Total disclosed: $1.0M._
 
 ## Recent signals
+_none_
+
+## Older signals
 - **2026-10-29** — PharmaTher's interim MD&A put the previously undisclosed terms of the Craft Health distribution deal on record: a two-year initial term plus three one-year renewal options, and exclusivity that lapses to non-exclusive unless PharmaTher orders two CraftMake systems by 31 January 2027 — [sedar-filings-backup.thecse.com](https://sedar-filings-backup.thecse.com/000048941/06507477-00000001-000048941-PharmaTher_MDA_August_31_2026_final-PDF.pdf)
   - Summary: PharmaTher's interim MD&A for the quarter ended 31 August 2026, dated 28 October, describes the 1 October 2026 agreement under which it is the exclusive North American distributor of CraftMake and CraftMake Pro systems, CraftControl software licences, CraftBlends printable materials, and spare parts and consumables, plus installation, training, validation and service, covering 503A and 503B compounding pharmacies, telehealth and digital-health companies, CDMOs, pharmaceutical and biotechnology companies, hospitals and health systems, and academic, research and government institutions. The term is two years, renewable at PharmaTher's option for three further one-year terms, and exclusivity depends on meeting sales targets and minimum purchase commitments, including an initial order of two CraftMake systems by 31 January 2027, after which the rights may become non-exclusive. Craft Health keeps ownership of the CraftMake, CraftControl and CraftBlends technology; PharmaTher owns the formulations, data and regulatory filings it develops on top of it and plans a first US placement at PD Labs, a 503A compounding pharmacy it calls its Center of Excellence.
   - Counterparties: PharmaTher Holdings (exclusive North American distributor), PD Labs (planned first US site, Center of Excellence)
   - Numbers: two-year initial term plus three one-year renewals; two CraftMake systems due by 2027-01-31; dose accuracy ~±1%; printing at room temperature with no heat or UV
-
-## Older signals
 - **2026-10-02** — Craft Health signed an exclusive North American distribution agreement with PharmaTher for its CraftMake 3D printing platform — [linkedin.com](https://www.linkedin.com/company/craft-health)
 
 ## Open questions

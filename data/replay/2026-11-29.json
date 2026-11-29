@@ -1,0 +1,156 @@
+{
+  "candidates": [
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/peran-indeks-sekolah-terhadap-snbp/",
+      "description": "Seleksi Nasional Berdasarkan Prestasi (SNBP) selalu jadi jalur favorit buat para siswa kelas 12 yang ingin masuk Perguruan Tinggi Negeri tanpa perlu pusing mikirin ujian tulis. Namun, perlu kamu tahu kalau seleksi berbasis nilai rapor ini nggak cuma melihat nilai rata-rata individu kamu aja, lho. Ada faktor penentu yang lebih besar di balik layar, yaitu [&#8230;]",
+      "headline": "Peran Indeks Sekolah Terhadap SNBP 2027, Kenapa Berpengaruh?",
+      "link": "https://skuling.id/peran-indeks-sekolah-terhadap-snbp/",
+      "pubDate": "Sun, 29 Nov 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "appstore://6821401816/1.0.2",
+      "description": "",
+      "headline": "Dopamine Movement 1.0.2 released on the App Store",
+      "link": "https://apps.apple.com/us/app/dopamine-movement/id6821401816",
+      "pubDate": "2026-11-29",
+      "source": "Vibefam \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/careers/sales-intern-china",
+      "description": "New page listed in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-11-29). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Sales Intern China",
+      "link": "https://sales-mind.ai/en/careers/sales-intern-china",
+      "pubDate": "2026-11-29T13:43:15+00:00",
+      "source": "sales-mind.ai sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "SalesMind AI": "BLOCK71 Singapore-resident sales-AI startup. Drop unrelated 'SalesMind' branded vendors (Salesmind.ai LinkedIn outreach, etc.) unless the article explicitly references this BLOCK71 SG entity.",
+    "Skuling": "BLOCK71 Yogyakarta-resident Indonesian edutech startup building a gamified web learning platform \u2014 leaderboards, social discussion, performance analytics \u2014 targeting Indonesian primary/secondary education accessibility and engagement gaps. ~110,000 users across 502 of 514 Indonesian cities. Founded by Yudha Pratama Situmorang (Boston University Questrom MBA'24); 2024 Poets & Quants Most Disruptive MBA Startup. Drop generic 'schooling' / education-tech mentions.",
+    "Vibefam": "BLOCK71 Singapore-resident community / wellness / events startup ('vibe' + 'fam'). Drop unrelated namesakes unless the article explicitly references this BLOCK71 SG entity."
+  },
+  "fetch_failed": [
+    {
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "kind": "firehose",
+      "url": "https://vir.com.vn/rss_feed/"
+    },
+    {
+      "company": "Carousell",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60526790&pageSize=100&page=1"
+    },
+    {
+      "company": "dConstruct Robotics",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=63644137&pageSize=100&page=1"
+    },
+    {
+      "company": "Flexii",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://flexii.net/sg/feed/"
+    },
+    {
+      "company": "Flexxon",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60509686&pageSize=100&page=1"
+    },
+    {
+      "company": "Flow Coffee",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://www.flowcoffee.sg/blog-feed.xml"
+    },
+    {
+      "company": "PharLyfe+",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://pharlyfeplus.com/news-update/f.rss"
+    },
+    {
+      "company": "Taidii",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60536447&pageSize=100&page=1"
+    }
+  ],
+  "generated_at": "2026-11-29T23:23:32+00:00",
+  "jina_recovered": [
+    "https://mothership.sg/feed/",
+    "https://www.theedgesingapore.com/rss.xml"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Ailytics",
+      "hint": "Webflow CMS listing under div.collection-list-wrapper-2.w-dyn-list. Each item is a div.div-block-78 containing a category label in div.category, a headline in div.text-block-27 (treat as the title), and a date as plain text in div.text-block-29 (e.g. 'April 28, 2026'). About 6 items shown in reverse chronological order. Resolve relative item links against https://www.ailytics.ai/.",
+      "label": "news",
+      "url": "https://www.ailytics.ai/news"
+    },
+    {
+      "company": "Cellivate Technologies",
+      "hint": "Cellivate 'Recognition' page lists press features and awards. Each article entry is a clickable row with a date at the top-left (e.g. 'May 18, 2023'), then headline text, then publication attribution ('Published by TechNode Global', etc.). Resolve relative links against https://www.cellivatetech.com/.",
+      "label": "press",
+      "url": "https://www.cellivatetech.com/recognition"
+    },
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "SilentConvo",
+      "hint": "",
+      "label": "blog",
+      "url": "https://silentconvo.io/blog"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    },
+    {
+      "company": "spacejot",
+      "hint": "Blog listing on Spacejot's web app. Each post is rendered with an h3 headline that links to /blog/<slug>, with the publication date (e.g. 'Jul 06, 2024') displayed adjacent to the title. Resolve relative links against https://www.spacejot.app/.",
+      "label": "blog",
+      "url": "https://www.spacejot.app/blog"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 3,
+    "companies_matched": 3,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 8,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 2,
+    "llm_fetch_required": 7,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 0,
+    "sitemap_candidates": 1,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 3
+  }
+}
