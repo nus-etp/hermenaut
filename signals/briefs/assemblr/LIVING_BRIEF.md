@@ -1,5 +1,5 @@
 # Assemblr — LIVING BRIEF
-_Last updated: 2026-11-25 02:00 UTC_
+_Last updated: 2026-12-01 08:21 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -19,6 +19,7 @@ _Last material event: 2026-08-11 — Assemblr EDU listed on Learning Cabinet, a 
 _No disclosed funding._
 
 ## Recent signals
+- **2026-11-30** — Shipped version 4.5.0 of Assemblr Studio: Easy AR Maker to the App Store, a build of its AR-creation app rather than the Assemblr EDU school product — [App Store](https://apps.apple.com/us/app/assemblr-studio-easy-ar-maker/id1275354939)
 - **2026-11-23** — Released Assemblr EDU: Learn in 3D & AR 1.9.4 on the App Store — [App Store](https://apps.apple.com/us/app/assemblr-edu-learn-in-3d-ar/id1505499586)
 
 ## Older signals

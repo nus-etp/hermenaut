@@ -1,11 +1,11 @@
 # Ailytics — LIVING BRIEF
-_Last updated: 2026-11-25 02:00 UTC_
+_Last updated: 2026-12-01 08:21 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
 NUS GRIP-incubated Singapore computer-vision company selling industrial-safety AI that runs on the CCTV cameras sites already own. A US$7.4M Series A led by Tin Men Capital — with SG Growth Capital's SEEDS and Japanese partner Safie participating — buys local teams in the US, Japan, Australia and the Gulf, and the company says deployments have grown from 70 projects in four countries to more than 400 across 15. The open question is conversion: Ailytics discloses no revenue or ARR, and deployments are not the same thing as paying customers. The Gold certification from GovTech's SafeSite pilot is the strongest independent validation of the product's real-world performance to date.
 
-_Last material event: 2026-11-18 — Earned Gold certification (highest tier) in GovTech's SafeSite Video Analytics Pilot after a year-long trial on live public sector construction sites_
+_Last material event: 2026-11-30 — Obayashi Singapore confirmed a US$2M strategic investment in Ailytics' Series A at a signing ceremony with EnterpriseSG, BCA and Tin Men Capital_
 
 ## Profile
 - Sector: AI / Deep tech
@@ -14,12 +14,17 @@ _Last material event: 2026-11-18 — Earned Gold certification (highest tier) in
 - Key people: Tan Wei Zhuang, Lenard (Co-Founder & CEO); Prateek Manocha (Co-Founder & CTO); Huang Shao-Ning (lead seed investor, early backer)
 
 ## Funding history
-- **2022-04-01** — Seed, undisclosed — Huang Shao-Ning; National University of Singapore, AngelCentral
+- **2022-04-01** — Seed, undisclosed — Huang Shao-Ning; National University of Singapore, AngelCentral — [ailytics.ai](https://ailytics.ai/ailytics-announces-seed-investment/)
 - **2024** — Pre-Seed, $2.7M — Tin Men Capital; Aurum Investments, AngelCentral — [prnewswire.com](https://www.prnewswire.com/apac/news-releases/ailytics-raises-us2-7m-to-power-next-generation-scenario-based-ai-monitoring-for-heavy-industries-302105965.html)
 
 _Total disclosed: $2.7M._
 
 ## Recent signals
+- **2026-11-30** — Obayashi Singapore confirmed a US$2M strategic investment in Ailytics' Series A at a signing ceremony with EnterpriseSG, BCA and Tin Men Capital, formalising an investor relationship that began as a 2024 customer deployment — [jtc.gov.sg](https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/ailytics-obayashi-singapore-signing) (Also reported by: [ailytics.ai](https://www.ailytics.ai/blog/obayashi-singapore-and-ailytics-strengthen-strategic-partnership-to-advance-construction-safety-and-innovation-through-ai))
+  - Summary: JTC's account of the 30 November ceremony reports Obayashi Singapore's US$2M investment in Ailytics as part of the company's Series A — naming Obayashi as a Series A participant where October coverage described only "an unnamed large Japanese construction group" (inference: the two are the same investor). Obayashi Singapore has run Ailytics' safety monitoring on its construction projects since 2024, and both sides framed the cheque as moving the relationship from technology adoption to joint development and international expansion through Obayashi Group's project network. Enterprise Singapore and BCA attended alongside Tin Men Capital, the Series A lead.
+  - People: Lee Aik Seng (CEO, Obayashi Singapore), Tan Wei Zhuang, Lenard (CEO & Founder, Ailytics), Magdalene Loh (Director, Urban Solutions and Sustainability, EnterpriseSG), Justin Lim (Deputy Director, BE Technology Alliance, BCA)
+  - Counterparties: Obayashi Singapore (strategic investor, customer since 2024), Tin Men Capital (Series A lead), EnterpriseSG, BCA
+  - Numbers: US$2M strategic investment; deployment on Obayashi sites since 2024; part of the US$7.4M Series A
 - **2026-11-24** — Released Ailyssa Go 1.6.4 on the App Store — [App Store](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
 - **2026-11-18** — Earned Gold certification, the highest tier, in GovTech's SafeSite Video Analytics Pilot after a year-long trial on five live public sector construction sites — [Ailytics](https://www.ailytics.ai/blog/ailytics-govtech-safesite-video-analytics-pilot-gold)
   - Summary: Ailytics was awarded Gold — the highest certification tier — in GovTech's SafeSite Video Analytics Pilot, a year-long government-run trial (May 2025 to May 2026) on live public sector construction sites. The company was allocated five live sites and assessed across all five pilot use cases: open side detection, person under lifted load, person near heavy machinery, geofencing and PPE detection. Gold reflects an independent, government-run assessment of real-world performance — covering detection accuracy, integration with GovTech's SafeSite platform, reliability and operational responsiveness — not a demo-room test. Since June 2024, Singapore construction worksites with contracts of $5 million or more have been required to install Video Surveillance Systems covering high-risk activities, and Ailytics' hardware-agnostic vision AI works with existing cameras to turn those feeds into real-time safety alerts. The pilot was run by GovTech in partnership with the Ministry of Manpower's Workplace Safety and Health Institute.
@@ -62,7 +67,7 @@ _Total disclosed: $2.7M._
 - **2026-05-20** — Published its 2025 retrospective marking five years of operations, reflecting on growth and milestones achieved — [ailyitics.ai](https://www.ailytics.ai/news/turning-five-our-2025-retrospective)
 
 ## Open questions
-- What valuation did the US$7.4M Series A set, and what stakes did Safie and the unnamed Japanese construction group take?
-- What revenue does Ailytics book per Safie-branded deployment, and how much of total revenue does Japan now contribute?
-- What share of the 400+ deployments are paid contracts rather than pilots, and does any ARR figure exist?
+- What valuation did the US$7.4M Series A set, and what equity did Safie and Obayashi Singapore — now identified as the previously unnamed Japanese construction investor — take for their participation?
+- Does the Obayashi relationship produce revenue outside Singapore, on Obayashi Group sites in Japan and elsewhere, or stay a domestic reference account?
+- What revenue does Ailytics book per deployment and per Safie-branded licence, what share of the 400+ deployments are paid contracts rather than pilots, and does any ARR figure exist?
 - Does the Gold certification in the SafeSite pilot translate into mandatory procurement for public sector construction sites above the $5M threshold?

@@ -1,5 +1,5 @@
 # MangaChat — LIVING BRIEF
-_Last updated: 2026-11-15 23:22 UTC_
+_Last updated: 2026-12-01 08:21 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -18,7 +18,7 @@ _Last material event: 2026-11-04 — Signed an MOU with Japanese school-material
 _No disclosed funding._
 
 ## Recent signals
-- **2026-11-04** — MangaChat won a SGD 250,000 DBS Foundation grant tied to a Tohoku University patent assigned through the IPHatch programme's first Japanese-university case, and signed an MOU with school-materials maker Artec to enter Japanese classrooms; the company now claims 163 institutions and 150,000+ users — [prtimes.jp](https://prtimes.jp/main/html/rd/p/000000001.000193703.html)
+- **2026-11-04** — MangaChat won a SGD 250,000 DBS Foundation grant tied to a Tohoku University patent assigned through the IPHatch programme's first Japanese-university case, and signed an MOU with school-materials maker Artec to enter Japanese classrooms; the company now claims 163 institutions and 150,000+ users — [prtimes.jp](https://prtimes.jp/main/html/rd/p/000000001.000193703.html) (Also reported by: [sg.mangachat.com](https://sg.mangachat.com/dbs-grant-ja))
   - Summary: A company-authored release issued via PR Times on 4 November 2026 reports a DBS Foundation grant of about JPY 30M (SGD 250,000) that will fund MangaChat's AI Help-Bot and health-screening tools, resting on a Tohoku University patent assignment obtained through IPHatch in Sendai, run by Piece Future with Tohoku University's industry-academia organisation and Panasonic Holdings. It also reports a joint research agreement with Associate Professor Chihiro Hosoda's lab (Tohoku University Institute of Development, Aging and Cancer, and Graduate School of Information Sciences) on child language and emotional development, and an MOU with Artec, a maker and seller of school teaching materials and educational toys, to drive adoption in Japanese schools and specialist institutions. MangaChat says it is deployed at 163 education, NPO and medical institutions with more than 150,000 users, and cites Keelung City's city-wide school adoption with a Taiwan Ministry of Education recommendation plus VAMBRA collaboration in Vietnam via NUS Medicine DATA.
   - People: Joe Huang (co-founder and CEO, MangaChat), Chihiro Hosoda (Associate Professor, Tohoku University)
   - Counterparties: DBS Foundation (funder), Tohoku University (patent assignor, research partner), Artec (MOU partner), Piece Future / IPHatch (programme operator)

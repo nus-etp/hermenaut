@@ -1,5 +1,5 @@
 # Forte Biotech — LIVING BRIEF
-_Last updated: 2026-09-19 16:23 UTC_
+_Last updated: 2026-12-01 08:21 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -21,7 +21,10 @@ _Last material event: 2026-09-10 — Named a finalist for the 2026 Responsible S
 _Total disclosed: $0.2M._
 
 ## Recent signals
-_none_
+- **2026-11-19** — Channel NewsAsia's Next Order Of Business profiled Forte Biotech's RAPID shrimp-disease kit in a 10:56 segment, framing expansion into other livestock — African swine fever tests included — as the next step — [channelnewsasia.com](https://www.channelnewsasia.com/watch/next-order-business/can-singaporean-startup-help-farmers-save-their-harvests-6553771)
+  - Summary: The episode is built around whether a Singapore deep-tech company can cut losses for prawn farmers by detecting disease early, and centres on Forte's portable RAPID test kit. CNA's own description of the segment states that Forte aims to reduce farm losses and to expand beyond shrimp into other livestock, including tests in development for African swine fever. The programme runs as part of a three-company series on Singapore businesses in transformation, brought to you by Enterprise Singapore; no customer, revenue or funding figures appear in the episode listing.
+  - Counterparties: Channel NewsAsia / Mediacorp (broadcaster); Enterprise Singapore (series sponsor)
+  - Numbers: 10:56 runtime; aired 2026-11-19
 
 ## Older signals
 - **2026-09-10** — Named a finalist for the 2026 Responsible Seafood Innovation Award (aquaculture) for RAPID Plus, its on-site shrimp-disease test that returns a result in about an hour — [globalseafood.org](https://www.globalseafood.org/advocate/responsible-seafood-innovation-award-finalist-learning-from-farm-failures-to-develop-an-on-site-rapid-test-to-detect-shrimp-diseases/)

@@ -1,5 +1,5 @@
 # Vibefam — LIVING BRIEF
-_Last updated: 2026-11-03 00:25 UTC_
+_Last updated: 2026-12-01 08:21 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -16,7 +16,7 @@ _Last material event: 2026-06-18 — US$1M seed round led by a Singapore-based f
 _No disclosed funding._
 
 ## Recent signals
-_none_
+- **2026-11-29** — Published Dopamine Movement 1.0.2 to the App Store, extending the run of separately branded client apps it pushed in late October — [App Store](https://apps.apple.com/us/app/dopamine-movement/id6821401816)
 
 ## Older signals
 - **2026-10-28** — Published three separately branded booking apps to the App Store within four days — Singapore Swim School, Martial House and Summit Academy — evidence of a repeatable client-app pipeline for its fitness and wellness venue customers rather than one flagship app — [apps.apple.com](https://apps.apple.com/us/app/singapore-swim-school/id6823066691)
