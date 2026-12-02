@@ -1,0 +1,163 @@
+{
+  "base_url": "https://cloud.langfuse.com",
+  "by_environment": {
+    "eval": {
+      "countObservations": 35,
+      "countTraces": 18,
+      "days": 5,
+      "inputUsage": 5897,
+      "outputUsage": 2042,
+      "totalCost": 0.007054,
+      "totalUsage": 8249
+    },
+    "harness": {
+      "countObservations": 641,
+      "countTraces": 24,
+      "days": 4,
+      "inputUsage": 12161088,
+      "outputUsage": 204333,
+      "totalCost": 0.637941,
+      "totalUsage": 12523275
+    },
+    "production": {
+      "countObservations": 0,
+      "countTraces": 0,
+      "days": 0,
+      "inputUsage": 0,
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    "production-agent": {
+      "countObservations": 1728,
+      "countTraces": 53,
+      "days": 24,
+      "inputUsage": 49810440,
+      "outputUsage": 533915,
+      "totalCost": 1.556311,
+      "totalUsage": 50691999
+    },
+    "production-infographics": {
+      "countObservations": 214,
+      "countTraces": 28,
+      "days": 12,
+      "inputUsage": 1449335,
+      "outputUsage": 16667,
+      "totalCost": 0.258953,
+      "totalUsage": 1470768
+    },
+    "production-ingest": {
+      "countObservations": 898,
+      "countTraces": 58,
+      "days": 24,
+      "inputUsage": 12015266,
+      "outputUsage": 232737,
+      "totalCost": 1.18878,
+      "totalUsage": 12364346
+    },
+    "production-synthesis": {
+      "countObservations": 861,
+      "countTraces": 30,
+      "days": 12,
+      "inputUsage": 19423379,
+      "outputUsage": 267365,
+      "totalCost": 0.850884,
+      "totalUsage": 19821304
+    }
+  },
+  "by_model": [
+    {
+      "countObservations": 426,
+      "countTraces": 0,
+      "inputUsage": 6498742,
+      "model": "gemini-3.6-flash",
+      "outputUsage": 33085,
+      "totalCost": 4.093338,
+      "totalUsage": 6532137
+    },
+    {
+      "countObservations": 330,
+      "countTraces": 0,
+      "inputUsage": 24273082,
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "outputUsage": 252900,
+      "totalCost": 0.406585,
+      "totalUsage": 24690287
+    },
+    {
+      "countObservations": 2306,
+      "countTraces": 0,
+      "inputUsage": 0,
+      "model": "(unknown)",
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    {
+      "countObservations": 8,
+      "countTraces": 0,
+      "inputUsage": 2552,
+      "model": "deepseek-chat",
+      "outputUsage": 830,
+      "totalCost": 0.0,
+      "totalUsage": 3382
+    },
+    {
+      "countObservations": 328,
+      "countTraces": 0,
+      "inputUsage": 17571352,
+      "model": "deepseek-v4-flash",
+      "outputUsage": 160157,
+      "totalCost": 0.0,
+      "totalUsage": 17825658
+    },
+    {
+      "countObservations": 373,
+      "countTraces": 0,
+      "inputUsage": 11335439,
+      "model": "glm-4.7-flash",
+      "outputUsage": 161234,
+      "totalCost": 0.0,
+      "totalUsage": 11546352
+    },
+    {
+      "countObservations": 480,
+      "countTraces": 0,
+      "inputUsage": 29917819,
+      "model": "deepseek-ai/deepseek-v4.1-flash",
+      "outputUsage": 566654,
+      "totalCost": 0.0,
+      "totalUsage": 30905513
+    },
+    {
+      "countObservations": 52,
+      "countTraces": 0,
+      "inputUsage": 0,
+      "model": "openai/gpt-oss-120b",
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    {
+      "countObservations": 74,
+      "countTraces": 0,
+      "inputUsage": 5266419,
+      "model": "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+      "outputUsage": 82199,
+      "totalCost": 0.0,
+      "totalUsage": 5376612
+    }
+  ],
+  "from": "2026-11-01T00:00:00Z",
+  "month": "2026-11",
+  "to": "2026-12-01T00:00:00Z",
+  "totals": {
+    "countObservations": 4377,
+    "countTraces": 211,
+    "days": 25,
+    "inputUsage": 94865405,
+    "outputUsage": 1257059,
+    "totalCost": 4.499923,
+    "totalUsage": 96879941
+  }
+}
