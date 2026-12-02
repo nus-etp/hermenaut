@@ -12,7 +12,8 @@ that serves the same shell for every path (no scrapable directory), so the
 BLOCK71 companies are now read from the server-rendered logo walls on
 nusx.edu.sg instead; and the GRIP portfolio page went behind Incapsula bot
 protection (a 212-byte JS challenge to urllib), so it is fetched through
-r.jina.ai — the same gated/unreachable-host fallback the collector uses.
+the keyless Parallel reader (scripts/jina_fallback.py) — the same
+gated/unreachable-host fallback the collector uses.
 
 Cross-checks every venture against data/companies.json names + aliases using a
 normalised key (case/spacing/hyphen/trademark-insensitive), drafts a watchlist
@@ -37,12 +38,14 @@ import sys
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from jina_fallback import fetch_reader  # noqa: E402
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 COMPANIES_JSON = REPO_ROOT / "data" / "companies.json"
 OUT_JSON = REPO_ROOT / "data" / "portfolio-new-entries.json"
 
 GRIP_URL = "https://www.nus.edu.sg/grip/portfolio/"
-JINA_PREFIX = "https://r.jina.ai/"
 
 # BLOCK71 hub region pages on nusx.edu.sg. block71.co itself is a client-rendered
 # SPA (serves the same shell for every path), so the companies are read from the
@@ -78,9 +81,8 @@ LEGAL_SUFFIX = re.compile(
 RUN_IN_URL = re.compile(r"[Rr]un[-_ ]?(\d+)")
 
 
-def fetch(url: str, *, via_jina: bool = False) -> str:
-    target = f"{JINA_PREFIX}{url}" if via_jina else url
-    req = urllib.request.Request(target, headers={"User-Agent": "Mozilla/5.0 (portfolio-discovery)"})
+def fetch(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (portfolio-discovery)"})
     with urllib.request.urlopen(req, timeout=90) as resp:
         return resp.read().decode("utf-8", errors="replace")
 
@@ -155,7 +157,7 @@ def parse_block71_region(src: str, hub_label: str, country: str) -> list[dict]:
 
 
 # --------------------------------------------------------------------------
-# NUS GRIP portfolio (r.jina.ai markdown — the page is Incapsula-gated)
+# NUS GRIP portfolio (reader markdown — the page is Incapsula-gated)
 # --------------------------------------------------------------------------
 
 # Non-company section headings in the GRIP portfolio markdown (page chrome, not
@@ -297,7 +299,7 @@ def main() -> int:
     block71: list[dict] = []
     for slug, hub_label, country in BLOCK71_REGIONS:
         block71 += parse_block71_region(fetch(block71_region_url(slug)), hub_label, country)
-    grip = parse_grip_portfolio(fetch(GRIP_URL, via_jina=True))
+    grip = parse_grip_portfolio(fetch_reader(GRIP_URL)[1])
     if not block71:
         print("FATAL: zero companies parsed from BLOCK71 region logo walls; markup changed?", file=sys.stderr)
         return 1
