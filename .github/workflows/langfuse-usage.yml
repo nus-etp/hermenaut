@@ -2,7 +2,7 @@ name: langfuse-usage
 
 # Monthly rollup of Langfuse usage (traces, observations, tokens, cost) across
 # the production hermes pipeline and the nightly LLM eval suite. Reads it back
-# out of Langfuse's Daily Metrics API and commits a per-month JSON snapshot plus
+# out of Langfuse's Metrics API v2 and commits a per-month JSON snapshot plus
 # a human Markdown report. Reuses the same HERMES_LANGFUSE_* secrets the
 # production plugin and eval suite already use — no new secret required.
 #

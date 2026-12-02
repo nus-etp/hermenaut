@@ -4,9 +4,10 @@
 The repo *emits* Langfuse traces and scores in two places — the production
 hermes plugin (``HERMES_LANGFUSE_ENV=production``) and the nightly LLM eval
 suite (``HERMES_LANGFUSE_ENV=eval``). This script reads that usage back out:
-for a given UTC month it queries Langfuse's public **Daily Metrics API**
-(``GET /api/public/metrics/daily``, Basic-auth with the public/secret key
-pair), aggregates the per-day rows, and writes two committed artifacts:
+for a given UTC month it queries Langfuse's public **Metrics API v2**
+(``GET /api/public/v2/metrics``, Basic-auth with the public/secret key
+pair; the old Daily Metrics API now answers 410 Gone), aggregates the
+per-day rows, and writes two committed artifacts:
 
   - ``data/langfuse-usage/<YYYY-MM>.json`` — the machine-readable snapshot for
     that month (grand totals, a per-environment breakdown, and a per-model
@@ -61,8 +62,9 @@ LAYER_ENVIRONMENTS = [
     "production-infographics",
 ]
 DEFAULT_ENVIRONMENTS = [PRODUCTION_ENV, *LAYER_ENVIRONMENTS, "eval", "harness"]
-HTTP_TIMEOUT_S = 60  # Daily Metrics API uses a 1-minute server-side timeout.
-PAGE_LIMIT = 100  # A month has <=31 day-rows; one page nearly always suffices.
+METRICS_V2_PATH = "/api/public/v2/metrics"
+HTTP_TIMEOUT_S = 60
+ROW_LIMIT = 1000
 
 
 # --------------------------------------------------------------------------- #
@@ -71,8 +73,8 @@ PAGE_LIMIT = 100  # A month has <=31 day-rows; one page nearly always suffices.
 def month_range(month: str) -> tuple[str, str]:
     """Return (fromTimestamp, toTimestamp) ISO-Z bounds for a ``YYYY-MM`` month.
 
-    ``toTimestamp`` is the first instant of the *next* month; the Daily Metrics
-    API treats it as an exclusive upper bound (``timestamp < toTimestamp``).
+    ``toTimestamp`` is the first instant of the *next* month; the Metrics API
+    treats it as an exclusive upper bound (``timestamp < toTimestamp``).
     """
     year, mon = (int(p) for p in month.split("-"))
     start = dt.datetime(year, mon, 1, tzinfo=dt.timezone.utc)
@@ -89,6 +91,45 @@ def current_month_utc(now: dt.datetime | None = None) -> str:
 # --------------------------------------------------------------------------- #
 # API client
 # --------------------------------------------------------------------------- #
+def query_metrics(base_url: str, auth_header: str, query: dict[str, Any]) -> list[dict[str, Any]]:
+    url = f"{base_url}{METRICS_V2_PATH}?{urllib.parse.urlencode({'query': json.dumps(query)})}"
+    req = urllib.request.Request(
+        url,
+        headers={"Authorization": auth_header, "Accept": "application/json"},
+    )
+    with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT_S) as resp:
+        payload = json.loads(resp.read().decode("utf-8", errors="replace"))
+    return payload.get("data") or []
+
+
+def _base_query(from_ts: str, to_ts: str, environment: str | None) -> dict[str, Any]:
+    filters: list[dict[str, Any]] = []
+    if environment:
+        filters.append(
+            {"column": "environment", "operator": "=", "value": environment, "type": "string"}
+        )
+    return {
+        "view": "observations",
+        "timeDimension": {"granularity": "day"},
+        "fromTimestamp": from_ts,
+        "toTimestamp": to_ts,
+        "filters": filters,
+        "config": {"row_limit": ROW_LIMIT},
+    }
+
+
+def _as_int(value: Any) -> int:
+    return int(float(value or 0))
+
+
+def _as_float(value: Any) -> float:
+    return float(value or 0.0)
+
+
+def _day_of(row: dict[str, Any]) -> str:
+    return str(row.get("time_dimension") or "")[:10]
+
+
 def fetch_daily(
     base_url: str,
     auth_header: str,
@@ -96,37 +137,64 @@ def fetch_daily(
     to_ts: str,
     environment: str | None = None,
 ) -> list[dict[str, Any]]:
-    """Fetch all day-rows for the window, optionally filtered to one environment.
+    """Fetch per-day rows for the window via the Metrics API v2.
 
-    Walks pagination via the response ``meta.totalPages``. Returns the raw
-    per-day records (``date``, ``countTraces``, ``countObservations``,
-    ``totalCost``, ``usage[]``).
+    Issues two ``observations``-view queries with a daily time dimension: one
+    grouped by model for observation counts, tokens and cost, and one over root
+    observations for trace counts. Returns rows shaped like the retired Daily
+    Metrics API (``date``, ``countTraces``, ``countObservations``,
+    ``totalCost``, ``usage[]``) so aggregation is unchanged.
     """
-    rows: list[dict[str, Any]] = []
-    page = 1
-    while True:
-        params = {
-            "fromTimestamp": from_ts,
-            "toTimestamp": to_ts,
-            "page": str(page),
-            "limit": str(PAGE_LIMIT),
-        }
-        if environment:
-            params["environment"] = environment
-        url = f"{base_url}/api/public/metrics/daily?{urllib.parse.urlencode(params)}"
-        req = urllib.request.Request(
-            url,
-            headers={"Authorization": auth_header, "Accept": "application/json"},
+    usage_query = _base_query(from_ts, to_ts, environment)
+    usage_query["metrics"] = [
+        {"measure": "count", "aggregation": "count"},
+        {"measure": "inputTokens", "aggregation": "sum"},
+        {"measure": "outputTokens", "aggregation": "sum"},
+        {"measure": "totalTokens", "aggregation": "sum"},
+        {"measure": "totalCost", "aggregation": "sum"},
+    ]
+    usage_query["dimensions"] = [{"field": "providedModelName"}]
+
+    trace_query = _base_query(from_ts, to_ts, environment)
+    trace_query["metrics"] = [{"measure": "count", "aggregation": "count"}]
+    trace_query["dimensions"] = []
+    trace_query["filters"].append(
+        {"column": "isRootObservation", "operator": "=", "value": True, "type": "boolean"}
+    )
+
+    days: dict[str, dict[str, Any]] = {}
+
+    def day_row(date: str) -> dict[str, Any]:
+        return days.setdefault(
+            date,
+            {"date": date, "countTraces": 0, "countObservations": 0, "totalCost": 0.0, "usage": []},
         )
-        with urllib.request.urlopen(req, timeout=HTTP_TIMEOUT_S) as resp:
-            payload = json.loads(resp.read().decode("utf-8", errors="replace"))
-        rows.extend(payload.get("data") or [])
-        meta = payload.get("meta") or {}
-        total_pages = int(meta.get("totalPages") or 1)
-        if page >= total_pages:
-            break
-        page += 1
-    return rows
+
+    for row in query_metrics(base_url, auth_header, usage_query):
+        observations = _as_int(row.get("count_count"))
+        cost = _as_float(row.get("sum_totalCost"))
+        if not observations and not cost:
+            continue
+        day = day_row(_day_of(row))
+        day["countObservations"] += observations
+        day["totalCost"] += cost
+        day["usage"].append(
+            {
+                "model": row.get("providedModelName") or None,
+                "inputUsage": _as_int(row.get("sum_inputTokens")),
+                "outputUsage": _as_int(row.get("sum_outputTokens")),
+                "totalUsage": _as_int(row.get("sum_totalTokens")),
+                "countObservations": observations,
+                "totalCost": cost,
+            }
+        )
+
+    for row in query_metrics(base_url, auth_header, trace_query):
+        traces = _as_int(row.get("count_count"))
+        if traces:
+            day_row(_day_of(row))["countTraces"] += traces
+
+    return [days[date] for date in sorted(days)]
 
 
 # --------------------------------------------------------------------------- #

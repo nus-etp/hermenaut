@@ -24,21 +24,42 @@ class _FakeResponse:
         return None
 
 
-def _make_urlopen(by_env: dict[str | None, list[dict[str, Any]]]):
-    """Build a urlopen that returns one Daily-Metrics page per environment.
+def _v2_usage(day: str, model: str | None, obs: int, inp: int, out: int, cost: float) -> dict:
+    return {
+        "time_dimension": f"{day}T00:00:00.000Z",
+        "providedModelName": model,
+        "count_count": obs,
+        "sum_inputTokens": inp,
+        "sum_outputTokens": out,
+        "sum_totalTokens": inp + out,
+        "sum_totalCost": cost,
+    }
+
+
+def _v2_traces(day: str, traces: int) -> dict:
+    return {"time_dimension": f"{day}T00:00:00.000Z", "count_count": traces}
+
+
+def _decode_query(req) -> dict[str, Any]:
+    params = urllib.parse.parse_qs(urllib.parse.urlsplit(req.full_url).query)
+    return json.loads(params["query"][0])
+
+
+def _make_urlopen(by_env: dict[str | None, dict[str, list[dict[str, Any]]]]):
+    """Build a urlopen that answers Metrics API v2 queries per environment.
 
     ``by_env`` maps an environment value (or None for the unfiltered grand
-    total) to the list of day-rows that environment should return.
+    total) to ``{"usage": [...], "traces": [...]}`` v2 response rows.
     """
-    calls: list[str] = []
+    calls: list[dict[str, Any]] = []
 
     def urlopen(req, timeout: float | None = None):  # noqa: ARG001
-        url = req.full_url
-        calls.append(url)
-        q = urllib.parse.parse_qs(urllib.parse.urlsplit(url).query)
-        env = q.get("environment", [None])[0]
-        rows = by_env.get(env, [])
-        return _FakeResponse({"data": rows, "meta": {"page": 1, "totalPages": 1}})
+        query = _decode_query(req)
+        calls.append(query)
+        columns = {f["column"]: f["value"] for f in query["filters"]}
+        kind = "traces" if columns.get("isRootObservation") else "usage"
+        rows = by_env.get(columns.get("environment"), {}).get(kind, [])
+        return _FakeResponse({"data": rows})
 
     return urlopen, calls
 
@@ -118,21 +139,53 @@ def test_aggregate_handles_empty_and_null_model(mod) -> None:
 
 
 # --------------------------------------------------------------------------- #
-# fetch_daily pagination
+# fetch_daily (Metrics API v2)
 # --------------------------------------------------------------------------- #
-def test_fetch_daily_paginates(mod, monkeypatch) -> None:
-    pages = {
-        1: {"data": [_day("2026-06-01", 1, 1, 0.0, [])], "meta": {"page": 1, "totalPages": 2}},
-        2: {"data": [_day("2026-06-02", 1, 1, 0.0, [])], "meta": {"page": 2, "totalPages": 2}},
+def test_fetch_daily_reshapes_v2_rows_into_day_rows(mod, monkeypatch) -> None:
+    by_env = {
+        None: {
+            "usage": [
+                {**_v2_usage("2026-06-02", "deepseek", 4, 200, 100, 0.02), "sum_totalTokens": "300", "sum_totalCost": "0.02"},
+                _v2_usage("2026-06-01", "deepseek", 3, 100, 50, 0.06),
+                _v2_usage("2026-06-01", None, 2, 0, 0, 0.0),
+                _v2_usage("2026-06-03", "mimo", 0, 0, 0, 0.0),
+            ],
+            "traces": [_v2_traces("2026-06-01", 2), _v2_traces("2026-06-02", 1)],
+        }
     }
+    urlopen, calls = _make_urlopen(by_env)
+    monkeypatch.setattr(mod.urllib.request, "urlopen", urlopen)
+
+    rows = mod.fetch_daily("https://lf.example", "Basic x", "f", "t")
+
+    assert [r["date"] for r in rows] == ["2026-06-01", "2026-06-02"]
+    first, second = rows
+    assert first["countTraces"] == 2
+    assert first["countObservations"] == 5
+    assert first["totalCost"] == pytest.approx(0.06)
+    assert {u["model"] for u in first["usage"]} == {"deepseek", None}
+    assert second["usage"][0]["totalUsage"] == 300
+    assert second["totalCost"] == pytest.approx(0.02)
+
+    usage_query, trace_query = calls
+    assert usage_query["view"] == "observations"
+    assert usage_query["timeDimension"] == {"granularity": "day"}
+    assert usage_query["dimensions"] == [{"field": "providedModelName"}]
+    assert trace_query["filters"] == [
+        {"column": "isRootObservation", "operator": "=", "value": True, "type": "boolean"}
+    ]
+
+
+def test_fetch_daily_hits_v2_endpoint(mod, monkeypatch) -> None:
+    urls: list[str] = []
 
     def urlopen(req, timeout: float | None = None):  # noqa: ARG001
-        page = int(urllib.parse.parse_qs(urllib.parse.urlsplit(req.full_url).query)["page"][0])
-        return _FakeResponse(pages[page])
+        urls.append(req.full_url)
+        return _FakeResponse({"data": []})
 
     monkeypatch.setattr(mod.urllib.request, "urlopen", urlopen)
-    rows = mod.fetch_daily("https://lf.example", "Basic x", "f", "t")
-    assert [r["date"] for r in rows] == ["2026-06-01", "2026-06-02"]
+    assert mod.fetch_daily("https://lf.example", "Basic x", "f", "t") == []
+    assert all(u.startswith("https://lf.example/api/public/v2/metrics?query=") for u in urls)
 
 
 # --------------------------------------------------------------------------- #
@@ -140,9 +193,18 @@ def test_fetch_daily_paginates(mod, monkeypatch) -> None:
 # --------------------------------------------------------------------------- #
 def test_collect_month_splits_by_environment(mod, monkeypatch) -> None:
     by_env = {
-        None: [_day("2026-06-01", 10, 12, 0.30, [_usage("deepseek", 1000, 500, 0.30)])],
-        "production": [_day("2026-06-01", 8, 9, 0.25, [_usage("deepseek", 800, 400, 0.25)])],
-        "eval": [_day("2026-06-01", 2, 3, 0.05, [_usage("deepseek", 200, 100, 0.05)])],
+        None: {
+            "usage": [_v2_usage("2026-06-01", "deepseek", 12, 1000, 500, 0.30)],
+            "traces": [_v2_traces("2026-06-01", 10)],
+        },
+        "production": {
+            "usage": [_v2_usage("2026-06-01", "deepseek", 9, 800, 400, 0.25)],
+            "traces": [_v2_traces("2026-06-01", 8)],
+        },
+        "eval": {
+            "usage": [_v2_usage("2026-06-01", "deepseek", 3, 200, 100, 0.05)],
+            "traces": [_v2_traces("2026-06-01", 2)],
+        },
     }
     urlopen, calls = _make_urlopen(by_env)
     monkeypatch.setattr(mod.urllib.request, "urlopen", urlopen)
@@ -151,10 +213,11 @@ def test_collect_month_splits_by_environment(mod, monkeypatch) -> None:
     assert snap["month"] == "2026-06"
     assert snap["from"] == "2026-06-01T00:00:00Z"
     assert snap["totals"]["countTraces"] == 10
+    assert snap["totals"]["totalUsage"] == 1500
     assert snap["by_environment"]["production"]["countTraces"] == 8
     assert snap["by_environment"]["eval"]["countTraces"] == 2
-    # One grand-total call + one per environment.
-    assert len(calls) == 3
+    # Two v2 queries (usage + traces) for the grand total and each environment.
+    assert len(calls) == 6
 
 
 # --------------------------------------------------------------------------- #
