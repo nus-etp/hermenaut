@@ -1,11 +1,11 @@
 # Horizon Quantum Computing — LIVING BRIEF
-_Last updated: 2026-11-25 02:00 UTC_
+_Last updated: 2026-12-02 15:30 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Singapore-based quantum computing software company building Triple Alpha, a hardware-agnostic integrated development environment, and operating its own quantum hardware testbed, Ember-1. Founded 2018 by Joe Fitzsimons, the company is now publicly listed as Horizon Quantum Holdings (Nasdaq: HQ) and reported Q2 2026 results with $113.3M in cash, moving its Beryllium programming language into early access as it pushes toward broad quantum advantage.
+Singapore-based quantum computing software company building Triple Alpha, a hardware-agnostic integrated development environment, and operating its own quantum hardware testbed, Ember-1. Founded 2018 by Joe Fitzsimons, the company is now publicly listed as Horizon Quantum Holdings (Nasdaq: HQ) and reported Q3 2026 results with a $33M profit entirely from warrant remeasurement charges — no revenue, no operating income. The warrant overhang is the dominant financial story: management has no plan to call or retire the warrants, and the non-cash remeasurement charges will keep distorting reported net income as long as the warrants remain outstanding. The Beryllium programming language is in early access and Ember-1 is open to users, but the path from testbed to commercially viable qubit count remains unclear.
 
-_Last material event: 2026-08-04 — Reported Q2 2026 results as Nasdaq-listed Horizon Quantum Holdings (HQ): $113.3M cash, Beryllium in early access, Ember-1 opened to first users_
+_Last material event: 2026-11-10 — Reported Q3 2026 results: $33M profit entirely from warrant remeasurement, zero revenue, management has no plan to call or retire warrants_
 
 ## Profile
 - Sector: Quantum computing
@@ -24,6 +24,9 @@ _Total disclosed: $22.2M._
 
 ## Recent signals
 - **2026-11-23** — Trademark 'TRIPLE ALPHA' (class 9, 42) registered with IPOS — [data.gov.sg](https://data.gov.sg/api/action/datastore_search?resource_id=d_6145acb2130bf781165258e76a584383&filters=%7B%22applicationNumber%22%3A%2240202428374P%22%7D)
+- **2026-11-10** — QubitWire analysed Horizon's Q3 2026 results: a $33M net profit entirely from warrant remeasurement charges, with zero revenue and management confirming no plan to call or retire the warrants — [qubitwire.com](https://qubitwire.com/articles/horizon-q3-2026-profit-without-revenue-warrants)
+  - Summary: QubitWire's analysis of Horizon Quantum's Q3 2026 earnings found the company reported a $33M net profit entirely driven by non-cash warrant remeasurement charges — the company had zero revenue and a continuing operating loss. Management confirmed there are no plans to call or retire the outstanding warrants, meaning the non-cash remeasurement charges will continue to distort reported net income in future quarters. The article frames the warrant overhang as the dominant financial story for the Nasdaq-listed company, with the $33M "profit" being an accounting artefact rather than operational performance.
+  - Numbers: $33M net profit (entirely from warrant remeasurement); zero revenue; continuing operating loss
 
 ## Older signals
 - **2026-09-15** — Horizon Quantum Holdings issued a share-count and lock-up clarification after what it called incorrect information in the market the previous day, confirming every SPAC-era lock-up from the 19 March 2026 dMY Squared business combination is still in force — [horizonquantum.com](https://www.horizonquantum.com/resources/newsroom/horizon-quantum-clarifies-certain-information-regarding-the-company) (Also reported by: [investors.horizonquantum.com](https://investors.horizonquantum.com/news-releases/news-release-details/horizon-quantum-clarifies-certain-information-regarding-company), [morningstar.com](https://morningstar.com/news/business-wire/20260915023971/horizon-quantum-clarifies-certain-information-regarding-the-company))
@@ -53,5 +56,4 @@ _Total disclosed: $22.2M._
 ## Open questions
 - What is the adoption rate of Triple Alpha and Beryllium among academic and industry developers?
 - When does Horizon expect its hardware testbed to reach a commercially viable qubit count?
-- Will the public-warrant overhang keep distorting reported net income via remeasurement charges, and does management plan to call or retire the warrants?
 - Who published the incorrect share-count and lock-up information on 14 September, and has Horizon sought a correction or retraction?

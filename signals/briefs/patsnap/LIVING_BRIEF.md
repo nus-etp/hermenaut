@@ -1,5 +1,5 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-11-26 01:41 UTC_
+_Last updated: 2026-12-02 15:30 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -22,6 +22,10 @@ _Last material event: 2026-11-24 — Launched Guard framework for AI-assisted pa
 _Total disclosed: $351.6M._
 
 ## Recent signals
+- **2026-12-01** — Jost, a German engineering group, cut patent research time by up to 50% using Patsnap, bringing in-house freedom-to-operate and prior-art searches that were previously outsourced to external counsel — [patsnap.com](https://www.patsnap.com/customers/how-jost-cut-patent-research-time-by-up-to-50-with-patsnap/)
+  - Summary: Patsnap published a case study of Jost, a German engineering group, reporting that the company cut patent research time by up to 50% using Patsnap's platform. Jost moved in-house the freedom-to-operate and prior-art searches that were previously outsourced to external patent counsel, using Patsnap's AI-assisted tools to conduct searches across multiple jurisdictions. The case study positions Patsnap as enabling mid-sized engineering companies to run their own IP due diligence at a fraction of the cost and time of traditional external counsel.
+  - Counterparties: Jost (customer)
+  - Numbers: up to 50% reduction in patent research time
 - **2026-11-24** — Brought its Guard framework for AI-assisted patent drafting to IP Service World 2026, positioning it as a tool for attorneys to draft patent applications with AI while maintaining quality control — [patsnap.com](https://www.patsnap.com/resources/blog/press_release/patsnap-brings-its-guard-framework-for-ai-assisted-patent-drafting-to-ip-service-world-2026/)
   - Summary: Patsnap announced the launch of its Guard framework for AI-assisted patent drafting at IP Service World 2026, a major intellectual property industry conference. The framework is designed to let patent attorneys use AI to draft patent applications while maintaining quality control over the output — addressing the industry's tension between the efficiency gains of generative AI and the need for legally defensible patent documents. The launch follows Patsnap's September 2026 appointment of European and UK patent attorney Matthew Birch as AI Solutions Lead for its IP division, who owns the product roadmap for its agentic patent drafting tools.
   - People: Matthew Birch (AI Solutions Lead, IP, Patsnap)
@@ -34,6 +38,7 @@ _Total disclosed: $351.6M._
   - Summary: Patsnap's blog post announcing the CAS (Chemical Abstracts Service, a division of the American Chemical Society) partnership now opens with an editorial note that the partnership concluded in 2026, indicating the collaboration announced earlier this year has ended. The retained body text describes combining CAS's human-curated scientific data with Patsnap's AI/ML and data-visualization technologies for life- and material-science customers; no reason or exact end date is given. The conclusion makes the partnership's commercial structure moot and retires the open question on how CAS data was being delivered.
 
 ### Hiring
+- **2026-12-02** — Two new roles posted: Project Manager for Innovation Intelligence (Engineering & Materials) and a Sales Development Representative for Life Sciences — the materials-science weighting continues alongside commercial capacity building, consistent with the 50+ roles added since May 2026 — [careers.patsnap.com](https://careers.patsnap.com/o/project-manager-innovation-intelligence-engineering-materials)
 - **2026-11-25** — Four roles posted 24–25 November: AI Agent Engineer for Formulation Applications, AI Agent Engineer for Semiconductor Applications, Materials Domain Specialist for Specialty Chemical Synthesis, and a 12-month Legal Contract Manager — the materials-science weighting continues, with legal capacity now added to a build-out that has run 50+ roles since May 2026 — [careers.patsnap.com](https://careers.patsnap.com/o/legal-contract-manager-12-month-contract)
 - **2026-10-28** — Twelve roles posted 8–28 October, mostly Singapore-tagged, spanning a Materials AI technical lead, a life-sciences specialist plus life-science and product interns, and marketing, sales development, account management and IT support — an SG-weighted continuation of the life-sciences and materials build-out that has added 50+ roles since May 2026, rather than the earlier multi-city push — [careers.patsnap.com](https://careers.patsnap.com/o/technical-lead-materials-ai-engineering)
 
@@ -83,3 +88,4 @@ _Total disclosed: $351.6M._
 - What is the expected valuation and timeline for the dual HK/Singapore IPO? Which exchange will be the primary listing?
 - Do the life-sciences and IP product-leadership appointments signal vertical divisions with their own roadmaps and P&Ls ahead of the dual IPO?
 - Does MCP distribution into third-party environments (BenchSci EMET, FactSet) convert into subscription revenue at scale, or is it a retention feature for existing accounts?
+- Why did the CAS partnership conclude in 2026 — was it a fixed-term licence, a commercial mismatch, or a strategic pivot?

@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/belli-ai/belli.ai",
+  "created_by": "write_scenarios@run 46901530607",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.23",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Congratulations, David!' for Belli AI",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-02-0002",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-11-16",
+      "matched": [
+        "Belli AI"
+      ],
+      "source": "belli.ai",
+      "title": "Congratulations, David!",
+      "url": "https://belli.ai/company/news/belli-wins-techgala-singapore-2026"
+    },
+    "companies": {
+      "Belli AI": {
+        "description": "BLOCK71 Singapore-resident air-cargo software startup (founders ex-McKinsey, SpaceX, Boeing, Booking.com, AirAsia) digitising end-to-end airline cargo operations. Drop unrelated namesakes (Italian food brand, maternal-health apps named Belly/Bella) unless the article explicitly references the Singapore air-cargo Belli AI."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-02",
+    "judge": "jev",
+    "judge_confidence": 0.76,
+    "kind": "judge_disagreement",
+    "run_id": "46901530607",
+    "source": "2026-12-02.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

@@ -1,11 +1,11 @@
 # Flexxon — LIVING BRIEF
-_Last updated: 2026-11-25 02:00 UTC_
+_Last updated: 2026-12-02 15:30 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Flexxon is a BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng, the company has now secured its third CyberCall funding award for an AI agent security gateway product and made its first outbound investment — into Tech4Biz Solutions to co-develop secure server infrastructure — signalling a shift from pure product development to building an ecosystem around its hardware security platform.
+Flexxon is a BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng, the company has now secured its third CyberCall funding award for an AI agent security gateway product and made its first outbound investment — into Tech4Biz Solutions to co-develop secure server infrastructure — signalling a shift from pure product development to building an ecosystem around its hardware security platform. The December 2026 launch of the X Mask Pro secure memory card with built-in encryption and data concealment extends the product line beyond SSDs into portable storage, targeting field operations where physical security of removable media is the bottleneck.
 
-_Last material event: 2026-11-10 — Awarded third CyberCall funding for AI agent security gateway_
+_Last material event: 2026-12-02 — Launched X Mask Pro secure memory card with built-in encryption and data concealment_
 
 ## Profile
 - Sector: Cybersecurity / Deep tech
@@ -19,6 +19,9 @@ _Last material event: 2026-11-10 — Awarded third CyberCall funding for AI agen
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-02** — Launched X Mask Pro, a secure memory card with built-in hardware encryption and data concealment, extending the X-PHY platform beyond SSDs into portable storage — [flexxon.com](https://www.flexxon.com/flexxon-launches-x-mask-pro-secure-memory-card-with-built-in-encryption-and-data-concealment/)
+  - Summary: Flexxon announced the X Mask Pro, a secure memory card featuring hardware-level encryption and data concealment capabilities. The product extends the company's X-PHY platform — previously focused on AI-embedded SSDs — into the portable storage market, targeting field operations and mobile workflows where physical security of removable media is critical. The launch follows the company's third CyberCall funding award and its first outbound investment, signalling a broadening product ecosystem around hardware security.
+  - Counterparties: CyberCall (Singapore government programme, prior funding)
 - **2026-11-10** — Flexxon awarded third CyberCall funding for AI agent security gateway, targeting hardware-level protection for autonomous AI systems — [x-phy.com](https://x-phy.com/blog/flexxon-awarded-funding-for-the-third-time-under-cybercall-to-tackle-ai-agent-security-at-the-hardware-level/)
   - Summary: Flexxon received its third CyberCall funding award from the Singapore government, this time to develop an AI agent security gateway. The funding builds on previous CyberCall awards and targets the emerging threat surface of autonomous AI agents, positioning Flexxon's X-PHY hardware as the trust anchor for AI-driven systems. The third consecutive award signals sustained government confidence in the company's hardware security approach.
   - Counterparties: CyberCall (Singapore government programme)
@@ -32,3 +35,4 @@ _No disclosed funding._
 - What is the timeline for the AI agent security gateway product — is it in development, pilot, or pre-release?
 - What is the size and structure of the Tech4Biz investment — equity, strategic partnership, or grant-pass-through?
 - How many CyberCall awards has Flexxon received in total, and what was the scope of the first two?
+- What are the specifications and pricing of the X Mask Pro, and which industries or use cases is it initially targeting?

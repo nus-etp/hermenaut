@@ -1,5 +1,5 @@
 # BEEX — LIVING BRIEF
-_Last updated: 2026-11-25 02:00 UTC_
+_Last updated: 2026-12-02 15:30 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -21,6 +21,10 @@ _Last material event: 2026-10-27 — ALPHA AUV demonstrated mine neutralisation 
 _Total disclosed: $9.8M._
 
 ## Recent signals
+- **2026-12-02** — Updated its About Us page with a refreshed company narrative: from NUS robotics club to deployed autonomous fleet, now operating across 3 hubs in 5 waters (US, Baltic Sea, North Sea, Taiwan, Thailand, Germany, London, Singapore) — [beex.sg](https://www.beex.sg/new-about-us)
+  - Summary: BeeX published a refreshed About Us page tracing its origin from Grace Chia's NUS robotics club Bumblebee (which won Best New Entry at RoboSub 2013) through the 2018 founding with Goh Eng Wei, to its current position operating autonomous underwater drones across defence, energy and coastal infrastructure. The page highlights the company's global footprint: 3 hubs operating in 5 waters spanning the US, Baltic Sea, North Sea, Taiwan, Thailand, Germany, London and Singapore. The narrative positions BeeX as having moved from "a response to an industry-scale dilemma" to "a proven capability, deployed in some of the world's most demanding subsea environments."
+  - People: Grace Chia (CEO), Goh Eng Wei (CTO)
+  - Numbers: 3 hubs; 5 waters operated in; RoboSub 2013 Best New Entry award
 - **2026-11-24** — Completed its largest oil and gas campaign and first 8-legged adaptive autonomous jacket inspection — [beex.sg](https://www.beex.sg/case-studies/beex-completes-largest-oil-and-gas-campaign-and-first-8-legged-adaptive-autonomous-jacket-inspection)
   - Summary: BeeX completed what it calls its largest oil and gas campaign to date: an adaptive autonomous inspection of an 8-legged jacket platform, extending the 4-legged jacket work it first demonstrated in June 2026. The company says the platform's adaptive autonomy allowed it to handle the more complex geometry of the 8-legged structure without manual re-planning between legs, and that the campaign set a new benchmark for the scope of a single autonomous underwater inspection mission. No client name, depth, or campaign duration is disclosed.
   - Counterparties: unnamed major oil and gas operator (client)

@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/crectech/straitstimes.com",
+  "created_by": "write_scenarios@run 46901530607",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.2",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Singapore boosts start-up support for global scale-up' for CRecTech",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-02-0004",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-10-28",
+      "matched": [
+        "CRecTech"
+      ],
+      "source": "straitstimes.com",
+      "title": "Singapore boosts start-up support for global scale-up",
+      "url": "https://straitstimes.com/business/singapore-steps-up-support-for-start-ups-to-help-turn-breakthroughs-into-business"
+    },
+    "companies": {
+      "CRecTech": {
+        "description": "NUS GRIP-incubated Singapore carbon-recycling tech startup. Drop unrelated companies sharing the same name."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-02",
+    "judge": "jev",
+    "judge_confidence": 0.9,
+    "kind": "judge_disagreement",
+    "run_id": "46901530607",
+    "source": "2026-12-02.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

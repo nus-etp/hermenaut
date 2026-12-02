@@ -1,9 +1,9 @@
 # Belli AI — LIVING BRIEF
-_Last updated: 2026-11-25 02:00 UTC_
+_Last updated: 2026-12-02 15:30 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Belli AI is a BLOCK71 Singapore-resident air-cargo software startup founded by veterans of McKinsey, SpaceX, Boeing, Booking.com, and AirAsia, digitising end-to-end airline cargo operations. The company has raised a US$2.4M seed round and been selected for the Vercel AI Accelerator program. Two November 2026 wins — US$50,000 at The Pitch by Deel and second place at the Vercel AI Accelerator Demo Day for its Bookable Cargo concept — add to a run of competition successes (including the 2026 SWC Asia Finale championship) and signal that the team is comfortable raising its profile at investor-facing events, though these are prize-money wins rather than product launches or enterprise deals.
+Belli AI is a BLOCK71 Singapore-resident air-cargo software startup founded by veterans of McKinsey, SpaceX, Boeing, Booking.com, and AirAsia, digitising end-to-end airline cargo operations. The company has raised a US$2.4M seed round and been selected for the Vercel AI Accelerator program. Two November 2026 wins — US$50,000 at The Pitch by Deel and second place at the Vercel AI Accelerator Demo Day for its Bookable Cargo concept — add to a run of competition successes (including the 2026 SWC Asia Finale championship) and signal that the team is comfortable raising its profile at investor-facing events, though these are prize-money wins rather than product launches or enterprise deals. The November 2026 TechGala Singapore win adds another award to the pile.
 
 _Last material event: 2026-11-18 — Won US$50,000 at The Pitch by Deel, a global startup tournament with a $15M prize pool_
 
@@ -28,6 +28,8 @@ _Total disclosed: $2.4M._
   - Summary: Belli AI placed second at the Vercel AI Accelerator Demo Day, presenting "Bookable Cargo" — a new concept for the air-cargo market. The presentation followed the company's earlier inclusion as a named alumni with signed enterprise customers in Vercel's 2026 AI Accelerator recap.
   - People: Jeff Pan (Co-Founder & CEO)
   - Counterparties: Vercel (accelerator host)
+- **2026-11-16** — Belli AI won an award at TechGala Singapore 2026 — [belli.ai](https://belli.ai/company/news/belli-wins-techgala-singapore-2026)
+  - Summary: Belli AI was recognised at TechGala Singapore 2026, adding to its run of competition and award wins in late 2026. The company's news page celebrates the win alongside its earlier successes at The Pitch by Deel and the Vercel AI Accelerator Demo Day.
 
 ## Older signals
 - **2026-10-09** — Launched a charter module that takes a charter request from a shared inbox through quotation, approval, contract and billing in one flow, connecting to the airline's existing cargo management system rather than replacing it — [belli.ai](https://belli.ai/company/news/charter-quotation)

@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/dana/world.storm.mg",
+  "created_by": "write_scenarios@run 46901530607",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.74",
+    "verdict": "drop"
+  },
+  "goal": "Drop '01F Group Announces Investment in DANA, Indonesia's Leading Digital Financial Company' for Dana",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-02-0001",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-09-21",
+      "matched": [
+        "Dana"
+      ],
+      "source": "storm.mg",
+      "title": "01F Group Announces Investment in DANA, Indonesia's Leading Digital Financial Company",
+      "url": "https://world.storm.mg/articles/1166298"
+    },
+    "companies": {
+      "Dana": {
+        "description": "BLOCK71 Indonesia portfolio startup. Drop unrelated companies sharing the same name."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-02",
+    "judge": "jev",
+    "judge_confidence": 0.8,
+    "kind": "judge_disagreement",
+    "run_id": "46901530607",
+    "source": "2026-12-02.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

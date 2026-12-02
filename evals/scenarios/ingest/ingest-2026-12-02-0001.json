@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/aisee/apps.apple.com",
+  "created_by": "write_scenarios@run 46901530607",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.87",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'AiSee 1.3.0 released on the App Store' for AiSee",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-02-0001",
+  "input": {
+    "candidate": {
+      "description": "- \"Hey AiSee\" voice commands. Control the app with your voice. - Bus Scan is faster and announces buses more reliably, including when your phone is locked. - Describe now reads answers aloud as they arrive, and can listen for your next question on its own. - Better speech recognition. Your questions are now transcribed on your device. - Book Grab. Call Grab's assistive hotline in one step.",
+      "matched": [
+        "AiSee"
+      ],
+      "source": "AiSee",
+      "title": "AiSee 1.3.0 released on the App Store",
+      "url": "https://apps.apple.com/sg/app/aisee/id6743313850"
+    },
+    "companies": {
+      "AiSee": {
+        "description": "NUS Enterprise@SSP-resident Singapore deep-tech startup (NUS School of Computing spin-out, 2025) building AiSee — a self-contained AI-powered wearable visual companion for the visually impaired with bone-conduction audio, on-device Meta Llama models, and capabilities like label-reading and text translation. Won the 2024 Meta Llama Impact Innovation Award; pre-orders at S$199. Drop generic 'AI see' / vision-AI hype unless it names this device."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-02",
+    "judge": "jev",
+    "judge_confidence": 0.76,
+    "kind": "judge_disagreement",
+    "run_id": "46901530607",
+    "source": "2026-12-02.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
