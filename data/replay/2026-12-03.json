@@ -1,0 +1,693 @@
+{
+  "candidates": [
+    {
+      "company": "Emerge",
+      "dedup_key": "https://www.businesstimes.com.sg/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes",
+      "description": "The budget carrier has been mired in financial challenges for months after the Iran war sparked a surge in fuel costs",
+      "headline": "AirAsia can emerge from slump on its own, says co-founder Tony Fernandes",
+      "link": "https://www.businesstimes.com.sg/international/asean/airasia-can-emerge-slump-its-own-says-co-founder-tony-fernandes",
+      "pubDate": "Thu, 03 Dec 2026 07:51:16 +0000",
+      "source": "Business Times SG",
+      "source_kind": "firehose"
+    },
+    {
+      "company": "Emerge",
+      "dedup_key": "https://www.straitstimes.com/business/airasia-can-emerge-from-slump-on-its-own-co-founder-tony-fernandes-says",
+      "description": "AirAsia has been mired in financial challenges for months after the Iran war sparked a surge in fuel costs.",
+      "headline": "AirAsia can emerge from slump on its own, says co-founder Tony Fernandes",
+      "link": "https://www.straitstimes.com/business/airasia-can-emerge-from-slump-on-its-own-co-founder-tony-fernandes-says",
+      "pubDate": "Thu, 03 Dec 2026 14:40:00 +0800",
+      "source": "Straits Times \u2014 Business",
+      "source_kind": "firehose"
+    },
+    {
+      "company": "Ailytics",
+      "dedup_key": "https://www.ailytics.ai/blog/rule-based-computer-vision-vs-vlm-contextual-ai",
+      "description": "Rule-based computer vision flags every zone entry. A VLM contextual layer reads why it happened. Learn which decisions belong to which layer on a heavy-industry site.",
+      "headline": "Rule-Based Computer Vision vs VLM Contextual AI in Heavy Industries",
+      "link": "https://www.ailytics.ai/blog/rule-based-computer-vision-vs-vlm-contextual-ai",
+      "pubDate": "Wed, 02 Dec 2026 16:06:41 GMT",
+      "source": "Ailytics \u00b7 news",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Ailytics",
+      "dedup_key": "appstore://6776461923/1.6.5",
+      "description": "We're excited to introduce the AGo, Ailyssa mobile app, which provides real-time updates and site reconciliation. Ago brings core Ailyssa experience to iOS, giving your team on-the-ground access to the same platform they use on the web. We have improved the app stability and performance in this version (1.6.5).",
+      "headline": "Ailyssa Go 1.6.5 released on the App Store",
+      "link": "https://apps.apple.com/us/app/ailyssa-go/id6776461923",
+      "pubDate": "2026-12-02",
+      "source": "Ailytics \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/blog/holiday-let-management-software/",
+      "description": "The term holiday let management software causes confusion because it describes three completely different types of system: booking platforms that...",
+      "headline": "Holiday Let Management Software: Which Kind? | Doinn",
+      "link": "https://doinn.co/blog/holiday-let-management-software/",
+      "pubDate": "Mon, 30 Nov 2026 07:54:00 +0000",
+      "source": "Doinn APAC \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Finan",
+      "dedup_key": "appstore://1560099589/4.0.43",
+      "description": "Phi\u00ean b\u1ea3n m\u1edbi \u0111\u00e3 \u0111\u01b0\u1ee3c c\u1eadp nh\u1eadt v\u1edbi nhi\u1ec1u c\u1ea3i ti\u1ebfn v\u01b0\u1ee3t tr\u1ed9i: - S\u1eeda l\u1ed7i v\u00e0 c\u1ea3i thi\u1ec7n hi\u1ec7u n\u0103ng",
+      "headline": "S\u1ed5 B\u00e1n H\u00e0ng: Qu\u1ea3n l\u00fd to\u00e0n di\u1ec7n 4.0.43 released on the App Store",
+      "link": "https://apps.apple.com/us/app/s%E1%BB%95-b%C3%A1n-h%C3%A0ng-qu%E1%BA%A3n-l%C3%BD-to%C3%A0n-di%E1%BB%87n/id1560099589",
+      "pubDate": "2026-12-03",
+      "source": "Finan \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/ai-sales-crm",
+      "description": "",
+      "headline": "AI Sales CRM: What It Actually Automates and How to Choose One",
+      "link": "https://sales-mind.ai/en/blog/post/ai-sales-crm",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/ai-prospecting-tools",
+      "description": "",
+      "headline": "AI Prospecting Tools: The 7 Capabilities That Separate Meeting-Bookers From Data Scrapers",
+      "link": "https://sales-mind.ai/en/blog/post/ai-prospecting-tools",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/sales-qualified-lead",
+      "description": "",
+      "headline": "Sales Qualified Lead: Criteria, Scoring, and How to Book More Meetings",
+      "link": "https://sales-mind.ai/en/blog/post/sales-qualified-lead",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/crm-linkedin-integration",
+      "description": "",
+      "headline": "CRM With LinkedIn Integration: Sync Outreach Without the Copy-Paste",
+      "link": "https://sales-mind.ai/en/blog/post/crm-linkedin-integration",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/ai-crm",
+      "description": "",
+      "headline": "AI CRM: What Actually Changes When Your CRM Gets Intelligent",
+      "link": "https://sales-mind.ai/en/blog/post/ai-crm",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/ai-lead-routing",
+      "description": "",
+      "headline": "AI Lead Routing: How to Get Every Inbound Lead to the Right Rep in Seconds",
+      "link": "https://sales-mind.ai/en/blog/post/ai-lead-routing",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/ai-deal-scoring",
+      "description": "",
+      "headline": "AI Deal Scoring: The 6 Signals That Predict Whether a Deal Closes",
+      "link": "https://sales-mind.ai/en/blog/post/ai-deal-scoring",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/ai-sales-manager",
+      "description": "",
+      "headline": "The AI Sales Manager: What It Can (and Can't) Do for Your Team",
+      "link": "https://sales-mind.ai/en/blog/post/ai-sales-manager",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/apa-itu-snbp/",
+      "description": "Masuk Perguruan Tinggi Negeri (PTN) melalui jalur tanpa tes tulis seperti SNBP masih menjadi keinginan banyak siswa SMA. Meskipun tanpa tes tulis, SNBP memberikan syarat berupa nilai rapor dan prestasi akademik sebagai syarat seleksinya. Supaya lebih paham terkait syarat dan prosedur pendaftaran, serta kriteria penilaiannya, yuk kita bahas lebih jauh melalui bacaan berikut! Apa Itu [&#8230;]",
+      "headline": "Apa Itu SNBP?\u00a0 Syarat, Prosedur, dan Perbedaannya dengan SNBP 2026",
+      "link": "https://skuling.id/apa-itu-snbp/",
+      "pubDate": "Thu, 03 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Taidii",
+      "dedup_key": "appstore://1008055918/5.50",
+      "description": "1. Optimize data loading 2. Optimize some interfaces",
+      "headline": "Taidii Diilight 5.50 released on the App Store",
+      "link": "https://apps.apple.com/us/app/taidii-diilight/id1008055918",
+      "pubDate": "2026-12-03",
+      "source": "Taidii \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Tuc Thoi Service Corporation",
+      "dedup_key": "appstore://987325355/12.20.2",
+      "description": "Bug fixes and improvements",
+      "headline": "Ahamove 12.20.2 released on the App Store",
+      "link": "https://apps.apple.com/us/app/ahamove/id987325355",
+      "pubDate": "2026-12-02",
+      "source": "Tuc Thoi Service Corporation \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Tuc Thoi Service Corporation",
+      "dedup_key": "appstore://1234455868/12.21",
+      "description": "C\u1eadp nh\u1eadt v\u00e0 c\u1ea3i ti\u1ebfn giao di\u1ec7n",
+      "headline": "T\u00e0i x\u1ebf Aha 12.21 released on the App Store",
+      "link": "https://apps.apple.com/us/app/t%C3%A0i-x%E1%BA%BF-aha/id1234455868",
+      "pubDate": "2026-12-02",
+      "source": "Tuc Thoi Service Corporation \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Acoerela",
+      "dedup_key": "https://acoerela.com/support/",
+      "description": "Page updated in the sitemap of Acoerela's own website acoerela.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Support",
+      "link": "https://acoerela.com/support/",
+      "pubDate": "2026-12-03T15:23:21+00:00",
+      "source": "acoerela.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/geo-audit-vs-seo-audit/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Geo Audit Vs Seo Audit",
+      "link": "https://addlly.ai/blog/geo-audit-vs-seo-audit/",
+      "pubDate": "2026-12-03T11:36:21+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/how-to-measure-geo-success/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How To Measure Geo Success",
+      "link": "https://addlly.ai/blog/how-to-measure-geo-success/",
+      "pubDate": "2026-12-03T11:34:55+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/what-is-ai-search-visibility/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Ai Search Visibility",
+      "link": "https://addlly.ai/blog/what-is-ai-search-visibility/",
+      "pubDate": "2026-12-03T11:33:50+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/how-to-monitor-track-brand-mentions-in-ai-answers/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How To Monitor Track Brand Mentions In Ai Answers",
+      "link": "https://addlly.ai/blog/how-to-monitor-track-brand-mentions-in-ai-answers/",
+      "pubDate": "2026-12-03T11:27:23+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/best-ai-visibility-optimization-tools/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Best Ai Visibility Optimization Tools",
+      "link": "https://addlly.ai/blog/best-ai-visibility-optimization-tools/",
+      "pubDate": "2026-12-03T11:08:15+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Ailytics",
+      "dedup_key": "https://www.ailytics.ai/use-cases/man-hour-tracking",
+      "description": "New page listed in the sitemap of Ailytics's own website ailytics.ai. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Man Hour Tracking",
+      "link": "https://www.ailytics.ai/use-cases/man-hour-tracking",
+      "pubDate": "2026-12-03T18:50:33+00:00",
+      "source": "ailytics.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Ailytics",
+      "dedup_key": "https://www.ailytics.ai/use-cases/equipment-utilization-tracking",
+      "description": "New page listed in the sitemap of Ailytics's own website ailytics.ai. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Equipment Utilization Tracking",
+      "link": "https://www.ailytics.ai/use-cases/equipment-utilization-tracking",
+      "pubDate": "2026-12-03T18:50:33+00:00",
+      "source": "ailytics.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "BEEX",
+      "dedup_key": "https://www.beex.sg/contact-us",
+      "description": "Page updated in the sitemap of BEEX's own website beex.sg (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Contact Us",
+      "link": "https://www.beex.sg/contact-us",
+      "pubDate": "2026-12-03T06:38:54+00:00",
+      "source": "beex.sg sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/it/blog/problemi-di-manutenzione-impresa-di-pulizia-soluzione/",
+      "description": "New page listed in the sitemap of Doinn APAC's own website doinn.co (lastmod 2026-12-02). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Problemi Di Manutenzione Impresa Di Pulizia Soluzione",
+      "link": "https://doinn.co/it/blog/problemi-di-manutenzione-impresa-di-pulizia-soluzione/",
+      "pubDate": "2026-12-02T08:58:00+00:00",
+      "source": "doinn.co sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/blog/",
+      "description": "Page updated in the sitemap of Doinn APAC's own website doinn.co (lastmod 2026-12-02). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Blog",
+      "link": "https://doinn.co/blog/",
+      "pubDate": "2026-12-02T08:58:00+00:00",
+      "source": "doinn.co sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/es/blog/que-es-un-apartamento-turistico/",
+      "description": "New page listed in the sitemap of Doinn APAC's own website doinn.co (lastmod 2026-11-28). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Que Es Un Apartamento Turistico",
+      "link": "https://doinn.co/es/blog/que-es-un-apartamento-turistico/",
+      "pubDate": "2026-11-28T08:24:47+00:00",
+      "source": "doinn.co sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/fr/blog/gestion-incidents-maintenance-entreprise-nettoyage/",
+      "description": "New page listed in the sitemap of Doinn APAC's own website doinn.co (lastmod 2026-11-25). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Gestion Incidents Maintenance Entreprise Nettoyage",
+      "link": "https://doinn.co/fr/blog/gestion-incidents-maintenance-entreprise-nettoyage/",
+      "pubDate": "2026-11-25T13:27:39+00:00",
+      "source": "doinn.co sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "FizzDragon",
+      "dedup_key": "https://fizzdragon.com/en-US/refund-policy",
+      "description": "Page updated in the sitemap of FizzDragon's own website fizzdragon.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Refund Policy",
+      "link": "https://fizzdragon.com/en-US/refund-policy",
+      "pubDate": "2026-12-03T18:54:10+00:00",
+      "source": "fizzdragon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "FizzDragon",
+      "dedup_key": "https://fizzdragon.com/en-US/ips",
+      "description": "Page updated in the sitemap of FizzDragon's own website fizzdragon.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Ips",
+      "link": "https://fizzdragon.com/en-US/ips",
+      "pubDate": "2026-12-03T18:54:10+00:00",
+      "source": "fizzdragon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "FizzDragon",
+      "dedup_key": "https://fizzdragon.com/en-US/faq",
+      "description": "Page updated in the sitemap of FizzDragon's own website fizzdragon.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Faq",
+      "link": "https://fizzdragon.com/en-US/faq",
+      "pubDate": "2026-12-03T18:54:10+00:00",
+      "source": "fizzdragon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "FizzDragon",
+      "dedup_key": "https://fizzdragon.com/en-US/courses",
+      "description": "Page updated in the sitemap of FizzDragon's own website fizzdragon.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Courses",
+      "link": "https://fizzdragon.com/en-US/courses",
+      "pubDate": "2026-12-03T18:54:10+00:00",
+      "source": "fizzdragon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/securing-transaction-data-during-festive-periods/",
+      "description": "Page updated in the sitemap of Flexxon's own website flexxon.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Securing Transaction Data During Festive Periods",
+      "link": "https://www.flexxon.com/securing-transaction-data-during-festive-periods/",
+      "pubDate": "2026-12-03T12:16:52+00:00",
+      "source": "flexxon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/what-is-worm-storage/",
+      "description": "Page updated in the sitemap of Flexxon's own website flexxon.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Worm Storage",
+      "link": "https://www.flexxon.com/what-is-worm-storage/",
+      "pubDate": "2026-12-03T12:10:32+00:00",
+      "source": "flexxon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/putting-our-emmc-chips-to-the-test-and-in-the-hands-of-a-diy-tech-youtuber/",
+      "description": "Page updated in the sitemap of Flexxon's own website flexxon.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Putting Our Emmc Chips To The Test And In The Hands Of A Diy Tech Youtuber",
+      "link": "https://www.flexxon.com/putting-our-emmc-chips-to-the-test-and-in-the-hands-of-a-diy-tech-youtuber/",
+      "pubDate": "2026-12-03T12:02:40+00:00",
+      "source": "flexxon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "INVIGILO",
+      "dedup_key": "https://www.invigilo.ai/compare",
+      "description": "New page listed in the sitemap of INVIGILO's own website invigilo.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Compare",
+      "link": "https://www.invigilo.ai/compare",
+      "pubDate": "2026-12-03T10:36:18+00:00",
+      "source": "invigilo.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "INVIGILO",
+      "dedup_key": "https://www.invigilo.ai/compare/protex-ai-alternatives",
+      "description": "New page listed in the sitemap of INVIGILO's own website invigilo.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Protex Ai Alternatives",
+      "link": "https://www.invigilo.ai/compare/protex-ai-alternatives",
+      "pubDate": "2026-12-03T10:30:41+00:00",
+      "source": "invigilo.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "INVIGILO",
+      "dedup_key": "https://www.invigilo.ai/compare/ailytics-alternatives",
+      "description": "New page listed in the sitemap of INVIGILO's own website invigilo.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Ailytics Alternatives",
+      "link": "https://www.invigilo.ai/compare/ailytics-alternatives",
+      "pubDate": "2026-12-03T10:30:41+00:00",
+      "source": "invigilo.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "INVIGILO",
+      "dedup_key": "https://www.invigilo.ai/compare/invigilo-vs-viact",
+      "description": "New page listed in the sitemap of INVIGILO's own website invigilo.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Invigilo Vs Viact",
+      "link": "https://www.invigilo.ai/compare/invigilo-vs-viact",
+      "pubDate": "2026-12-03T10:30:31+00:00",
+      "source": "invigilo.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "INVIGILO",
+      "dedup_key": "https://www.invigilo.ai/compare/invigilo-vs-intenseye",
+      "description": "New page listed in the sitemap of INVIGILO's own website invigilo.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Invigilo Vs Intenseye",
+      "link": "https://www.invigilo.ai/compare/invigilo-vs-intenseye",
+      "pubDate": "2026-12-03T10:30:31+00:00",
+      "source": "invigilo.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Pinhome",
+      "dedup_key": "https://www.pinhome.id/rekan",
+      "description": "New page listed in the sitemap of Pinhome's own website pinhome.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Rekan",
+      "link": "https://www.pinhome.id/rekan",
+      "pubDate": "2026-12-03T00:00:00+00:00",
+      "source": "pinhome.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Pinhome",
+      "dedup_key": "https://www.pinhome.id/pusat-bantuan",
+      "description": "New page listed in the sitemap of Pinhome's own website pinhome.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Pusat Bantuan",
+      "link": "https://www.pinhome.id/pusat-bantuan",
+      "pubDate": "2026-12-03T00:00:00+00:00",
+      "source": "pinhome.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Pinhome",
+      "dedup_key": "https://www.pinhome.id/pinvalue",
+      "description": "New page listed in the sitemap of Pinhome's own website pinhome.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Pinvalue",
+      "link": "https://www.pinhome.id/pinvalue",
+      "pubDate": "2026-12-03T00:00:00+00:00",
+      "source": "pinhome.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Pinhome",
+      "dedup_key": "https://www.pinhome.id/pages/tentang-kami",
+      "description": "New page listed in the sitemap of Pinhome's own website pinhome.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Tentang Kami",
+      "link": "https://www.pinhome.id/pages/tentang-kami",
+      "pubDate": "2026-12-03T00:00:00+00:00",
+      "source": "pinhome.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Pinhome",
+      "dedup_key": "https://www.pinhome.id/layanan/pasang-iklan-properti",
+      "description": "New page listed in the sitemap of Pinhome's own website pinhome.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Pasang Iklan Properti",
+      "link": "https://www.pinhome.id/layanan/pasang-iklan-properti",
+      "pubDate": "2026-12-03T00:00:00+00:00",
+      "source": "pinhome.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "StaffAny",
+      "dedup_key": "https://www.staffany.com/hrany/",
+      "description": "New page listed in the sitemap of StaffAny's own website staffany.com. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Hrany",
+      "link": "https://www.staffany.com/hrany/",
+      "pubDate": "2026-12-03T18:50:33+00:00",
+      "source": "staffany.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "StaffAny",
+      "dedup_key": "https://www.staffany.com/hrms-software-singapore/",
+      "description": "New page listed in the sitemap of StaffAny's own website staffany.com (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Hrms Software Singapore",
+      "link": "https://www.staffany.com/hrms-software-singapore/",
+      "pubDate": "2026-12-03T00:00:00+00:00",
+      "source": "staffany.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Venambak",
+      "dedup_key": "https://venambak.id/produk/venjet-aerator-venturi",
+      "description": "Page updated in the sitemap of Venambak's own website venambak.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Venjet Aerator Venturi",
+      "link": "https://venambak.id/produk/venjet-aerator-venturi",
+      "pubDate": "2026-12-03T18:07:28+00:00",
+      "source": "venambak.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Venambak",
+      "dedup_key": "https://venambak.id/produk/smart-aerator-venjet-pelampung",
+      "description": "Page updated in the sitemap of Venambak's own website venambak.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Smart Aerator Venjet Pelampung",
+      "link": "https://venambak.id/produk/smart-aerator-venjet-pelampung",
+      "pubDate": "2026-12-03T18:07:28+00:00",
+      "source": "venambak.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Venambak",
+      "dedup_key": "https://venambak.id/produk/sensorve-sensor-tambak",
+      "description": "Page updated in the sitemap of Venambak's own website venambak.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Sensorve Sensor Tambak",
+      "link": "https://venambak.id/produk/sensorve-sensor-tambak",
+      "pubDate": "2026-12-03T18:07:28+00:00",
+      "source": "venambak.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Venambak",
+      "dedup_key": "https://venambak.id/produk/kincirve-kincir-aerator",
+      "description": "Page updated in the sitemap of Venambak's own website venambak.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Kincirve Kincir Aerator",
+      "link": "https://venambak.id/produk/kincirve-kincir-aerator",
+      "pubDate": "2026-12-03T18:07:28+00:00",
+      "source": "venambak.id sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Venambak",
+      "dedup_key": "https://venambak.id/produk/feederve-PV-pelontar-pakan-cerdas",
+      "description": "Page updated in the sitemap of Venambak's own website venambak.id (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Feederve PV Pelontar Pakan Cerdas",
+      "link": "https://venambak.id/produk/feederve-PV-pelontar-pakan-cerdas",
+      "pubDate": "2026-12-03T18:07:28+00:00",
+      "source": "venambak.id sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Acoerela": "NUS GRIP-incubated Singapore deep-tech startup developing fluorescent dyes that simplify exosome detection (drug-delivery and disease-diagnosis QC). Drop unrelated companies sharing the same name.",
+    "Addlly AI": "BLOCK71 Singapore-resident GenAI content-marketing startup (co-founders Tina Chopra (CEO) and Ronie Ganguly) operating a 'zero-prompt' AI content-creation suite \u2014 1-Click Blog Writer, AI Social Media Post Generator, multi-language Asian-market support; ASEAN Digital Awards 2025 Silver. Drop generic AI-marketing-tools coverage unless it names Addlly.",
+    "Ailytics": "NUS GRIP-incubated Singapore deep-tech startup. Drop unrelated companies sharing the same name.",
+    "BEEX": "NUS GRIP-incubated Singapore autonomous-systems startup. Drop unrelated companies sharing the same name.",
+    "Doinn APAC": "BLOCK71 Singapore-resident APAC arm of Doinn \u2014 an online marketplace connecting hosts / property-managers with cleaning, laundry and linen services. Drop unrelated 'Doinn' brand mentions unless the article explicitly references this BLOCK71 SG-listed APAC entity.",
+    "Emerge": "NUS GRIP-incubated Singapore deep-tech startup. Highly generic English word \u2014 drop any item not clearly referring to the Singapore startup.",
+    "Finan": "BLOCK71 Saigon-listed Singapore-headquartered (founders Hai Long Bui and Hai Nam Bui, mid-2021) SME-operating-system startup whose Vietnamese app SoBanHang gives micro-businesses sales/order/inventory/invoicing/cash-flow tools plus embedded financial services; >800K active business users, >US$5B transaction volume processed; Shinhan Store partnership with Shinhan Bank Vietnam. Drop generic 'finan' / 'finance' branding unless it names Finan / SoBanHang.",
+    "FizzDragon": "BLOCK71 Singapore-resident startup. Limited public-English information beyond the directory listing \u2014 drop unrelated 'FizzDragon' brand mentions unless the article explicitly references this BLOCK71 SG entity.",
+    "Flexxon": "BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng. Drop items that only mention generic flash-storage or unrelated 'X-PHY' physics content.",
+    "INVIGILO": "NUS Enterprise-incubated Singapore deep-tech worksite-safety AI startup (founder Vishnu Saran, NUS Material Science 2015). Invigilo Safekey\u2122 uses proprietary computer vision + language models for real-time worksite hazard detection (unsafe acts, near-misses) across construction sites, shipyards and manufacturing plants. Deployed by HDB, LTA, Hyundai E&C and others. Drop unrelated 'invigilator' / exam-proctoring tools and the unrelated 'Vigilo' brands.",
+    "Pinhome": "BLOCK71 Bandung-listed Indonesian end-to-end proptech (founded January 2020 by ex-Gojek execs Dayu Dara Permata and Ahmed Aljunied): home search, transactions, conventional + sharia mortgage and refinancing, plus PinHome Home Service for cleaning, car wash and home maintenance. 1M+ housing inventories, 20+ banking partners. Generic 'pin home' wording \u2014 drop unrelated Pinterest / home-decor mentions.",
+    "SalesMind AI": "BLOCK71 Singapore-resident sales-AI startup. Drop unrelated 'SalesMind' branded vendors (Salesmind.ai LinkedIn outreach, etc.) unless the article explicitly references this BLOCK71 SG entity.",
+    "Skuling": "BLOCK71 Yogyakarta-resident Indonesian edutech startup building a gamified web learning platform \u2014 leaderboards, social discussion, performance analytics \u2014 targeting Indonesian primary/secondary education accessibility and engagement gaps. ~110,000 users across 502 of 514 Indonesian cities. Founded by Yudha Pratama Situmorang (Boston University Questrom MBA'24); 2024 Poets & Quants Most Disruptive MBA Startup. Drop generic 'schooling' / education-tech mentions.",
+    "StaffAny": "BLOCK71 Jakarta-listed Singapore HR-tech startup (founded by four NUS alumni) running a workforce-management app for hourly workers in F&B / retail \u2014 drag-and-drop rostering, time tracking, availability, payroll/accounting integration. ~100K+ shifts and ~700K hours tracked at the S$1M seed milestone; lead investor FreakOut Holdings; angels include ex-Zopim founders Lim Qing Ru, Kwok Yang Bin and Royston Tay plus Kenji Niwa.",
+    "Taidii": "BLOCK71 Suzhou-listed Singapore preschool / childcare-school-management SaaS (HQ Singapore, Suzhou ops listed twice in directory \u2014 folded here) covering attendance, billing, e-enrollment, e-forms, finance, parent-school communication; >50% private-school market share in Singapore; ECDA-approved vendor; VAMS 4S sub-second attendance / temperature device; presence in Singapore, China (Suzhou), UAE, Australia and the Philippines. Drop generic 'taid' / 'tide' branding news unless it names Taidii.",
+    "Tuc Thoi Service Corporation": "BLOCK71 Saigon-resident Vietnamese service-corporation startup. Limited public-English information beyond the directory listing \u2014 drop unrelated mentions unless the article explicitly references this BLOCK71 Saigon entity.",
+    "Venambak": "BLOCK71 Jakarta-resident Indonesian startup. Limited public-English information beyond the directory listing \u2014 drop unrelated brand mentions unless the article explicitly references this BLOCK71 Jakarta entity."
+  },
+  "fetch_failed": [
+    {
+      "company": "Carousell",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60526790&pageSize=100&page=1"
+    },
+    {
+      "company": "dConstruct Robotics",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=63644137&pageSize=100&page=1"
+    },
+    {
+      "company": "Flexii",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://flexii.net/sg/feed/"
+    },
+    {
+      "company": "Flexxon",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60509686&pageSize=100&page=1"
+    },
+    {
+      "company": "Flow Coffee",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://www.flowcoffee.sg/blog-feed.xml"
+    },
+    {
+      "company": "PharLyfe+",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://pharlyfeplus.com/news-update/f.rss"
+    },
+    {
+      "company": "Taidii",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60536447&pageSize=100&page=1"
+    }
+  ],
+  "generated_at": "2026-12-03T19:09:24+00:00",
+  "jina_recovered": [
+    "https://mothership.sg/feed/",
+    "https://www.theedgesingapore.com/rss.xml"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Ailytics",
+      "hint": "Webflow CMS listing under div.collection-list-wrapper-2.w-dyn-list. Each item is a div.div-block-78 containing a category label in div.category, a headline in div.text-block-27 (treat as the title), and a date as plain text in div.text-block-29 (e.g. 'April 28, 2026'). About 6 items shown in reverse chronological order. Resolve relative item links against https://www.ailytics.ai/.",
+      "label": "news",
+      "url": "https://www.ailytics.ai/news"
+    },
+    {
+      "company": "Cellivate Technologies",
+      "hint": "Cellivate 'Recognition' page lists press features and awards. Each article entry is a clickable row with a date at the top-left (e.g. 'May 18, 2023'), then headline text, then publication attribution ('Published by TechNode Global', etc.). Resolve relative links against https://www.cellivatetech.com/.",
+      "label": "press",
+      "url": "https://www.cellivatetech.com/recognition"
+    },
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "SilentConvo",
+      "hint": "",
+      "label": "blog",
+      "url": "https://silentconvo.io/blog"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    },
+    {
+      "company": "spacejot",
+      "hint": "Blog listing on Spacejot's web app. Each post is rendered with an h3 headline that links to /blog/<slug>, with the publication date (e.g. 'Jul 06, 2024') displayed adjacent to the title. Resolve relative links against https://www.spacejot.app/.",
+      "label": "blog",
+      "url": "https://www.spacejot.app/blog"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 55,
+    "companies_matched": 17,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 7,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 2,
+    "llm_fetch_required": 7,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 2,
+    "sitemap_candidates": 37,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 4
+  }
+}
