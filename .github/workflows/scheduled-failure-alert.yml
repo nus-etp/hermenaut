@@ -1,0 +1,53 @@
+name: scheduled-failure-alert
+
+on:
+  workflow_run:
+    workflows:
+      - ab-experiment
+      - acra-refresh
+      - Deploy Pages
+      - domain-health
+      - evals
+      - harness-optimise
+      - harness-prune
+      - hermes-sync
+      - langfuse-usage
+      - portfolio-discovery
+    types: [completed]
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: scheduled-failure-alert-${{ github.event.workflow_run.name }}
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    if: contains(fromJSON('["schedule", "workflow_run"]'), github.event.workflow_run.event)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          sparse-checkout: scripts/alert_scheduled_failure.py
+          sparse-checkout-cone-mode: false
+
+      - name: Open, update or close the failure issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WORKFLOW_NAME: ${{ github.event.workflow_run.name }}
+          RUN_EVENT: ${{ github.event.workflow_run.event }}
+          RUN_CONCLUSION: ${{ github.event.workflow_run.conclusion }}
+          RUN_URL: ${{ github.event.workflow_run.html_url }}
+          RUN_CREATED_AT: ${{ github.event.workflow_run.created_at }}
+          RUN_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          python3 scripts/alert_scheduled_failure.py \
+            --repo "$GITHUB_REPOSITORY" \
+            --workflow "$WORKFLOW_NAME" \
+            --event "$RUN_EVENT" \
+            --conclusion "$RUN_CONCLUSION" \
+            --url "$RUN_URL" \
+            --created-at "$RUN_CREATED_AT" \
+            --head-sha "$RUN_HEAD_SHA"
