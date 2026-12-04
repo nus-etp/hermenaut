@@ -14,10 +14,10 @@ if [[ -n "$pid" ]] && kill -0 "$pid" 2>/dev/null; then
   fi
 fi
 
-if [[ -f "$run_dir/started_daemon" ]]; then
-  chrome-devtools stop >/dev/null 2>&1 && echo "stopped chrome-devtools daemon (started by this run)"
+if [[ -f "$run_dir/browser_session" ]]; then
+  chrome-devtools stop --sessionId "$(basename "$run_dir")" >/dev/null 2>&1 && echo "stopped this run's chrome-devtools daemon"
 fi
 
-rm -rf "$run_dir/www" "$run_dir/server.pid" "$run_dir/started_daemon"
+rm -rf "$run_dir/www" "$run_dir/server.pid" "$run_dir/browser_session"
 echo "evidence kept at $run_dir/evidence"
 ls -1 "$run_dir/evidence" 2>/dev/null | sed 's/^/  /'
