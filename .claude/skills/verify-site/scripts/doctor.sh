@@ -20,10 +20,10 @@ if [[ "$owner" == "$pid" ]]; then ok "port $port owned by our pid"; else bad "po
 
 index="$(curl -fsS "$base_url/" 2>/dev/null)"
 expected="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["totalCompanies"])' "$run_dir/meta.json")"
-if grep -q ">$expected<!-- --> companies tracked<\|$expected companies tracked" <<<"$index"; then
+if grep -q "NUSX watchlist · <!-- -->$expected<!-- --> companies\|NUSX watchlist · $expected companies" <<<"$index"; then
   ok "index serves $expected companies (meta.json generatedAt $(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["generatedAt"])' "$run_dir/meta.json"))"
 else
-  bad "index does not show '$expected companies tracked'"
+  bad "index header does not show 'NUSX watchlist · $expected companies'"
 fi
 
 build_id="$(cat "$run_dir/build_id")"
@@ -34,9 +34,9 @@ code="$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:$port$chunk")"
 if [[ "$code" == 200 ]]; then ok "JS chunk under basePath serves 200"; else bad "JS chunk $chunk returned $code (hydration will fail)"; fi
 
 echo "built from git $(cut -c1-12 "$run_dir/git_head"); repo HEAD now $(git rev-parse --short=12 HEAD 2>/dev/null)"
-if chrome-devtools status 2>/dev/null | grep -qi 'not running'; then
-  echo "info  chrome-devtools daemon not running (start it per SKILL.md Drive)"
+if "$(dirname "${BASH_SOURCE[0]}")/cdt.sh" "$run_dir" status 2>/dev/null | grep -qi 'not running'; then
+  echo "info  this run's chrome-devtools daemon is not running (browser.sh starts it)"
 else
-  echo "info  chrome-devtools daemon running$( [[ -f "$run_dir/started_daemon" ]] && echo ' (started by this run)' || echo ' (NOT started by this run — use new_page, do not restart it)')"
+  echo "info  this run's chrome-devtools daemon is running (session $(basename "$run_dir"))"
 fi
 exit "$fail"

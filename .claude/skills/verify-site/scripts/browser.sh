@@ -1,17 +1,13 @@
 #!/usr/bin/env bash
-# Ensure a headless chrome-devtools daemon exists, then open BASE_URL/<path>
-# in a page isolated under this run's context. Marks the daemon as ours only
-# if this script started it, so cleanup.sh never stops someone else's.
 set -euo pipefail
 
 run_dir="${1:?usage: browser.sh RUN_DIR [path]}"
 path="${2:-/}"
 base_url="$(cat "$run_dir/base_url")"
-quiet() { "$@" 2>&1 | grep -v -E 'ExperimentalWarning|trace-warnings|Update available|npm install -g|^$' ; }
+cdt="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/cdt.sh"
 
-if chrome-devtools status 2>/dev/null | grep -qi 'not running'; then
-  quiet chrome-devtools start --headless --isolated >/dev/null
-  touch "$run_dir/started_daemon"
-  echo "started headless chrome-devtools daemon"
+if "$cdt" "$run_dir" status 2>/dev/null | grep -qi 'not running'; then
+  "$cdt" "$run_dir" start --headless --isolated >/dev/null 2>&1
+  echo "started headless chrome-devtools daemon for session $(basename "$run_dir")"
 fi
-quiet chrome-devtools new_page "$base_url$path" --isolatedContext "$(basename "$run_dir")"
+"$cdt" "$run_dir" new_page "$base_url$path"

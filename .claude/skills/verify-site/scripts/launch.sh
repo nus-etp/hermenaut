@@ -44,7 +44,7 @@ base_url="http://127.0.0.1:$port$base_path"
 echo "$base_url" > "$run_dir/base_url"
 
 for _ in $(seq 1 50); do
-  if curl -fsS "$base_url/" 2>/dev/null | grep -q 'companies tracked'; then
+  if curl -fsS "$base_url/" 2>/dev/null | grep -q 'NUSX watchlist'; then
     echo "RUN_DIR=$run_dir"
     echo "BASE_URL=$base_url"
     exit 0
