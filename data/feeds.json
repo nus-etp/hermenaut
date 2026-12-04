@@ -57,7 +57,7 @@
   {
     "name": "The Edge Singapore",
     "type": "firehose",
-    "url": "https://www.theedgesingapore.com/rss.xml"
+    "url": "https://www.theedgesingapore.com/latest-news-echobox.rss"
   },
   {
     "name": "Business Times SG — Startups & Tech",
