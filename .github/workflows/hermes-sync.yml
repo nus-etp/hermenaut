@@ -84,6 +84,7 @@ jobs:
       # failed hermes download can't ship a misleading metrics-only sync.
       install_ok: ${{ steps.install.outputs.install_ok }}
       run_date: ${{ steps.run_date.outputs.run_date }}
+      run_l1: ${{ steps.layers.outputs.run_l1 }}
     steps:
       - name: Pin run date
         # The cron fires at 17:00 UTC but GitHub starts it as late as 23:30
@@ -894,3 +895,9 @@ jobs:
             git pull --rebase || { git rebase --abort; exit 1; }
           done
           exit 1
+
+      - name: Assert digest freshness
+        if: needs.hermes.outputs.run_l1 == 'true'
+        env:
+          RUN_DATE: ${{ needs.hermes.outputs.run_date }}
+        run: python3 scripts/check_digest_freshness.py --date "$RUN_DATE"

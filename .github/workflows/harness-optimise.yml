@@ -418,6 +418,15 @@ jobs:
         run: |
           rung=$(python3 -c 'import json; print(json.load(open("data/harness/proposal.json"))["rung"])')
           title="harness: ${CLUSTER_KEY} (rung ${rung})"
+          if [ "$CLUSTER_LAYER" = "ingest" ]; then
+            for sim in data/harness/sim/proposal-*.json; do
+              [ -e "$sim" ] || continue
+              python3 scripts/harness/check_prompt_replay.py record --layer "$CLUSTER_LAYER" --from-sim "$sim"
+            done
+            if [ -d evals/replay ] && git add evals/replay && ! git diff --cached --quiet; then
+              git commit -q -m "chore(harness): record prompt replay for ${CLUSTER_KEY}"
+            fi
+          fi
           git push -f origin "$HARNESS_BRANCH"
           gh label create "$HARNESS_LABEL" --color 5319e7 --description "Opened by harness-optimise" 2>/dev/null || true
           existing=$(gh pr list --head "$HARNESS_BRANCH" --state open --json number --jq '.[0].number // empty')
