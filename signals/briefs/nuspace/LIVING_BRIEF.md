@@ -1,5 +1,5 @@
 # NuSPACE — LIVING BRIEF
-_Last updated: 2026-10-31 20:38 UTC_
+_Last updated: 2026-12-05 00:40 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -16,6 +16,8 @@ _Last material event: 2026-05-03 — NuLink 1 and 2 satellites launched on Falco
 - **2019-10** — Seed, undisclosed — BEENEXT — [e27.co](https://e27.co/space-tech-company-nuspace-raises-funding-to-bring-iot-connectivity-to-remote-places-20191003/)
 
 ## Recent signals
+- **2026-11-13** — NUS College of Design and Engineering named founder and CEO Ng Zhen Ning an Outstanding Young Alumni for 2026, a founder-level honour that carries no disclosure on the company itself — [cde.nus.edu.sg](https://cde.nus.edu.sg/outstanding-young-alumni-award-2026/)
+
 ### Hiring
 - **2026-09-28** — First dedicated commercial hire: a business-development executive working directly with the CEO, in a posting that names agriculture, logistics, maritime, energy and government as the markets to test and describes a "small, engineering-led team entering a commercial growth phase" selling two lines — the NuLink connectivity service and a CubeSat bus platform — [workmundi.com](https://workmundi.com/vaga/bXljYXJlZXJzZnV0dXJlOk1DRi0yMDI2LTE3MTQyODI)
 

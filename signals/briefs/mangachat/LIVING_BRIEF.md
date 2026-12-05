@@ -1,5 +1,5 @@
 # MangaChat — LIVING BRIEF
-_Last updated: 2026-12-01 08:21 UTC_
+_Last updated: 2026-12-05 00:40 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -18,11 +18,11 @@ _Last material event: 2026-11-04 — Signed an MOU with Japanese school-material
 _No disclosed funding._
 
 ## Recent signals
-- **2026-11-04** — MangaChat won a SGD 250,000 DBS Foundation grant tied to a Tohoku University patent assigned through the IPHatch programme's first Japanese-university case, and signed an MOU with school-materials maker Artec to enter Japanese classrooms; the company now claims 163 institutions and 150,000+ users — [prtimes.jp](https://prtimes.jp/main/html/rd/p/000000001.000193703.html) (Also reported by: [sg.mangachat.com](https://sg.mangachat.com/dbs-grant-ja))
-  - Summary: A company-authored release issued via PR Times on 4 November 2026 reports a DBS Foundation grant of about JPY 30M (SGD 250,000) that will fund MangaChat's AI Help-Bot and health-screening tools, resting on a Tohoku University patent assignment obtained through IPHatch in Sendai, run by Piece Future with Tohoku University's industry-academia organisation and Panasonic Holdings. It also reports a joint research agreement with Associate Professor Chihiro Hosoda's lab (Tohoku University Institute of Development, Aging and Cancer, and Graduate School of Information Sciences) on child language and emotional development, and an MOU with Artec, a maker and seller of school teaching materials and educational toys, to drive adoption in Japanese schools and specialist institutions. MangaChat says it is deployed at 163 education, NPO and medical institutions with more than 150,000 users, and cites Keelung City's city-wide school adoption with a Taiwan Ministry of Education recommendation plus VAMBRA collaboration in Vietnam via NUS Medicine DATA.
+- **2026-11-04** — MangaChat won a SGD 250,000 DBS Foundation grant tied to a Tohoku University patent assigned through the IPHatch programme's first Japanese-university case, and signed an MOU with school-materials maker Artec to enter Japanese classrooms; the company now claims 163 institutions and 150,000+ users — [prtimes.jp](https://prtimes.jp/main/html/rd/p/000000001.000193703.html) (Also reported by: [sg.mangachat.com](https://sg.mangachat.com/dbs-grant-ja), [dealroom.co](https://dealroom.co/news/169564-mangachat-lands-195k-dbs-grant-built-on-tohoku-university-patents/))
+  - Summary: A company-authored release issued via PR Times on 4 November 2026 reports a DBS Foundation grant of about JPY 30M (SGD 250,000) that will fund MangaChat's AI Help-Bot and health-screening tools, resting on a Tohoku University patent assignment obtained through IPHatch in Sendai, run by Piece Future with Tohoku University's industry-academia organisation and Panasonic Holdings. It also reports a joint research agreement with Associate Professor Chihiro Hosoda's lab (Tohoku University Institute of Development, Aging and Cancer, and Graduate School of Information Sciences) on child language and emotional development, and an MOU with Artec, a maker and seller of school teaching materials and educational toys, to drive adoption in Japanese schools and specialist institutions. MangaChat says it is deployed at 163 education, NPO and medical institutions with more than 150,000 users, and cites Keelung City's city-wide school adoption with a Taiwan Ministry of Education recommendation plus VAMBRA collaboration in Vietnam via NUS Medicine DATA. Dealroom's 4 November read of the same grant adds that the screening function runs on the Tohoku patents and that the Hosoda-lab collaboration feeds CCC 2.0, a parenting AI project under Japan's Moonshot Goal 9; it puts the base at 150,000-plus users across 163 schools, NPOs and medical institutions, concentrated in Singapore and Taiwan. No equity round is described — the DBS grant is the only funding event in the coverage.
   - People: Joe Huang (co-founder and CEO, MangaChat), Chihiro Hosoda (Associate Professor, Tohoku University)
   - Counterparties: DBS Foundation (funder), Tohoku University (patent assignor, research partner), Artec (MOU partner), Piece Future / IPHatch (programme operator)
-  - Numbers: SGD 250,000 grant (~JPY 30M); 163 institutions; 150,000+ users; children aged 8–12
+  - Numbers: SGD 250,000 grant (~JPY 30M; ≈US$195,000); 163 institutions; 150,000+ users; children aged 8–12
   - Quote: "Piece FutureとIPHatch® in Sendaiがなければ、東北大学の特許技術も、パナソニックDemo Dayも、アーテック社とのMOUも実現していません。" — Joe Huang, co-founder and CEO, MangaChat
 
 ## Older signals
@@ -40,5 +40,4 @@ _No disclosed funding._
 - **2026-05-29** — MangaChat was showcased at the NUH Innovation Hub grand opening alongside other NUS Medicine DATA portfolio startups. — [LinkedIn (NUS Medicine DATA)](https://www.linkedin.com/posts/nusmeddata_healthtech-startups-digitalhealth-activity-7450758713738465280-kPbP)
 
 ## Open questions
-- Has the company raised any equity funding beyond BLOCK71 incubation support and accelerator participation?
-- Is the Tohoku University patent assignment exclusive, and does the DBS Foundation grant carry milestone or reporting conditions?
+_none open_

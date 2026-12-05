@@ -1,5 +1,5 @@
 # Belli AI — LIVING BRIEF
-_Last updated: 2026-12-02 15:30 UTC_
+_Last updated: 2026-12-05 00:40 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -30,6 +30,10 @@ _Total disclosed: $2.4M._
   - Counterparties: Vercel (accelerator host)
 - **2026-11-16** — Belli AI won an award at TechGala Singapore 2026 — [belli.ai](https://belli.ai/company/news/belli-wins-techgala-singapore-2026)
   - Summary: Belli AI was recognised at TechGala Singapore 2026, adding to its run of competition and award wins in late 2026. The company's news page celebrates the win alongside its earlier successes at The Pitch by Deel and the Vercel AI Accelerator Demo Day.
+- **2026-11-06** — Belli pitched as one of ten finalists at the Startup World Cup Grand Finale in San Francisco and did not win; ZymoChem took the US$1M investment prize — [belli.ai](https://www.belli.ai/company/news/belli-pitches-in-the-top-10-at-the-startup-world-cup-2026-grand-finale)
+  - Summary: Belli reached the top ten of the Startup World Cup, Pegasus Tech Ventures' competition that ran more than 200 regional rounds across 60-plus countries in 2026, pitching on 6 November at the Hilton San Francisco Union Square as its Hong Kong representative. The regional champions were cut to ten on 4 November; ZymoChem won the US$1M investment prize, with LainTech second and Kauche third. Belli's pitch opened on a handwritten load-and-trim sheet and a manual build-up checklist to argue that airline cargo still runs on paper.
+  - Counterparties: Pegasus Tech Ventures (competition organiser)
+  - Numbers: 200+ regional rounds, 60+ countries → top 10; US$1M prize taken by ZymoChem
 
 ## Older signals
 - **2026-10-09** — Launched a charter module that takes a charter request from a shared inbox through quotation, approval, contract and billing in one flow, connecting to the airline's existing cargo management system rather than replacing it — [belli.ai](https://belli.ai/company/news/charter-quotation)
@@ -65,4 +69,4 @@ _Total disclosed: $2.4M._
 - What is the deployment scale at Belli's named airlines (Etihad, Emirates, Lion Air Group) — pilot or production, and how many carriers are live?
 - What is the specific revenue or ARR trajectory after the Vercel Accelerator program?
 - Both product releases are on Belli's own news page with no independent coverage or customer case study — are the charter module and the 47% booking-time gain live at named airlines, and what does the flat monthly fee cost?
-- What is the cash value and structure of the 2026 SWC Asia Finale win, and would a Grand Finale US$1M prize arrive as equity investment or a grant?
+- Belli competed at the SWC Grand Finale as the Hong Kong representative — which regional final did it enter, and does it hold a Hong Kong entity distinct from the Singapore business?

@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/salesmind-ai/sales-mind.ai",
+  "created_by": "write_scenarios@run 47448701908",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.2",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Whats New November December 2026' for SalesMind AI",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-04-0001",
+  "input": {
+    "candidate": {
+      "description": "New page listed in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "SalesMind AI"
+      ],
+      "source": "sales-mind.ai sitemap",
+      "title": "Whats New November December 2026",
+      "url": "https://sales-mind.ai/en/resources/changelog/whats-new-november-december-2026"
+    },
+    "companies": {
+      "SalesMind AI": {
+        "description": "BLOCK71 Singapore-resident sales-AI startup. Drop unrelated 'SalesMind' branded vendors (Salesmind.ai LinkedIn outreach, etc.) unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-04",
+    "judge": "jev",
+    "judge_confidence": 0.94,
+    "kind": "judge_disagreement",
+    "run_id": "47448701908",
+    "source": "2026-12-04.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

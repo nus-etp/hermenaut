@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/singapore-sapiens-technology/apps.apple.com",
+  "created_by": "write_scenarios@run 47448701908",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.73",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Agnes — Your AI for Life 2.4.4 released on the App Store' for Singapore Sapiens Technology",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-04-0002",
+  "input": {
+    "candidate": {
+      "description": "Fixed some known issues.",
+      "matched": [
+        "Singapore Sapiens Technology"
+      ],
+      "source": "Singapore Sapiens Technology",
+      "title": "Agnes — Your AI for Life 2.4.4 released on the App Store",
+      "url": "https://apps.apple.com/us/app/agnes-your-ai-for-life/id6746299015"
+    },
+    "companies": {
+      "Singapore Sapiens Technology": {
+        "description": "BLOCK71 Singapore-resident technology startup. Drop unrelated 'Sapiens' brand mentions (Sapiens International insurance software, etc.) unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-04",
+    "judge": "jev",
+    "judge_confidence": 0.84,
+    "kind": "judge_disagreement",
+    "run_id": "47448701908",
+    "source": "2026-12-04.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

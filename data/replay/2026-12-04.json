@@ -1,0 +1,463 @@
+{
+  "candidates": [
+    {
+      "company": "Ecovolt",
+      "dedup_key": "https://www.techinasia.com/slashing-building-power-bills-expensive-retrofits",
+      "description": "Ecovolt connects siloed aircon and lighting systems, cutting energy waste across existing buildings without requiring massive retrofits.",
+      "headline": "Slashing building power bills without expensive retrofits",
+      "link": "https://www.techinasia.com/slashing-building-power-bills-expensive-retrofits",
+      "pubDate": "Fri, 04 Dec 2026 03:00:27 +0000",
+      "source": "Tech in Asia",
+      "source_kind": "firehose"
+    },
+    {
+      "company": "Pinhome",
+      "dedup_key": "appstore://1558641251/1.181.3",
+      "description": "Ceritakan kebutuhan layananmu atau tunjukkan fotonya dan kami akan bantu carikan layanan yang tepat lewat fitur konsultasi AI terbaru! Butuh bantuan terkait pesananmu? Sekarang kamu bisa chat langsung dengan Tim Customer Care Pinhome lebih mudah lewat aplikasi. Pinhome hadir buat bikin hidupmu lebih praktis! Mulai dari jual, beli, sewa, hingga rawat properti. Yuk, perbarui aplikasimu.",
+      "headline": "Pinhome: Properti, KPR & Jasa 1.181.3 released on the App Store",
+      "link": "https://apps.apple.com/us/app/pinhome-properti-kpr-jasa/id1558641251",
+      "pubDate": "2026-12-03",
+      "source": "Pinhome \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "pQCee",
+      "dedup_key": "https://www.pqcee.com/what-is/quantum-computing",
+      "description": "",
+      "headline": "Quantum Computing",
+      "link": "https://www.pqcee.com/what-is/quantum-computing",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "pQCee \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/ai-sales-funnel-layers",
+      "description": "",
+      "headline": "How to Build an AI Sales Funnel: The 4 Intelligence Layers",
+      "link": "https://sales-mind.ai/en/blog/post/ai-sales-funnel-layers",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://meet.sales-mind.ai/widget/booking/hlG0t56x4bZa8l3KWyEK?utm_source=website&utm_medium=webBlog&utm_campaign=demo&utm_content=ctaPrimary",
+      "description": "",
+      "headline": "Ready to Automate Your Sales Pipeline?",
+      "link": "https://meet.sales-mind.ai/widget/booking/hlG0t56x4bZa8l3KWyEK?utm_source=website&utm_medium=webBlog&utm_campaign=demo&utm_content=ctaPrimary",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Singapore Sapiens Technology",
+      "dedup_key": "appstore://6746299015/2.4.4",
+      "description": "Fixed some known issues.",
+      "headline": "Agnes \u2014 Your AI for Life 2.4.4 released on the App Store",
+      "link": "https://apps.apple.com/us/app/agnes-your-ai-for-life/id6746299015",
+      "pubDate": "2026-12-04",
+      "source": "Singapore Sapiens Technology \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/how-to-track-ai-traffic-in-ga4/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How To Track Ai Traffic In Ga4",
+      "link": "https://addlly.ai/blog/how-to-track-ai-traffic-in-ga4/",
+      "pubDate": "2026-12-04T16:46:54+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/how-to-rank-on-perplexity-ai/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How To Rank On Perplexity Ai",
+      "link": "https://addlly.ai/blog/how-to-rank-on-perplexity-ai/",
+      "pubDate": "2026-12-04T16:43:35+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/what-is-share-of-model/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Share Of Model",
+      "link": "https://addlly.ai/blog/what-is-share-of-model/",
+      "pubDate": "2026-12-04T16:40:28+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/how-to-rank-in-ai-search-results/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How To Rank In Ai Search Results",
+      "link": "https://addlly.ai/blog/how-to-rank-in-ai-search-results/",
+      "pubDate": "2026-12-04T16:38:23+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Belli AI",
+      "dedup_key": "https://www.belli.ai/company/news/waiting-on-someone",
+      "description": "New page listed in the sitemap of Belli AI's own website belli.ai (lastmod 2026-12-01). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Waiting On Someone",
+      "link": "https://www.belli.ai/company/news/waiting-on-someone",
+      "pubDate": "2026-12-01T00:00:00+00:00",
+      "source": "belli.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "ChemT Biotechnology",
+      "dedup_key": "https://www.chemtbio.com/marketing-video",
+      "description": "New page listed in the sitemap of ChemT Biotechnology's own website chemtbio.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Marketing Video",
+      "link": "https://www.chemtbio.com/marketing-video",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "chemtbio.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "ChemT Biotechnology",
+      "dedup_key": "https://www.chemtbio.com/blog-choice-cho",
+      "description": "New page listed in the sitemap of ChemT Biotechnology's own website chemtbio.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Blog Choice Cho",
+      "link": "https://www.chemtbio.com/blog-choice-cho",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "chemtbio.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "ChemT Biotechnology",
+      "dedup_key": "https://www.chemtbio.com/blog-choice-bench",
+      "description": "New page listed in the sitemap of ChemT Biotechnology's own website chemtbio.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Blog Choice Bench",
+      "link": "https://www.chemtbio.com/blog-choice-bench",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "chemtbio.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "ChemT Biotechnology",
+      "dedup_key": "https://www.chemtbio.com/blog",
+      "description": "New page listed in the sitemap of ChemT Biotechnology's own website chemtbio.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Blog",
+      "link": "https://www.chemtbio.com/blog",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "chemtbio.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/pt-br/blog/como-gerenciar-airbnb-remotamente-2027/",
+      "description": "New page listed in the sitemap of Doinn APAC's own website doinn.co (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Como Gerenciar Airbnb Remotamente 2027",
+      "link": "https://doinn.co/pt-br/blog/como-gerenciar-airbnb-remotamente-2027/",
+      "pubDate": "2026-12-04T03:44:52+00:00",
+      "source": "doinn.co sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "MeMove",
+      "dedup_key": "https://www.memove.sg/stores",
+      "description": "Page updated in the sitemap of MeMove's own website memove.sg (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Stores",
+      "link": "https://www.memove.sg/stores",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "memove.sg sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "MeMove",
+      "dedup_key": "https://www.memove.sg/solutions",
+      "description": "Page updated in the sitemap of MeMove's own website memove.sg (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Solutions",
+      "link": "https://www.memove.sg/solutions",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "memove.sg sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "MeMove",
+      "dedup_key": "https://www.memove.sg/referraltnc",
+      "description": "New page listed in the sitemap of MeMove's own website memove.sg (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Referraltnc",
+      "link": "https://www.memove.sg/referraltnc",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "memove.sg sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "MeMove",
+      "dedup_key": "https://www.memove.sg/referral",
+      "description": "Page updated in the sitemap of MeMove's own website memove.sg (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Referral",
+      "link": "https://www.memove.sg/referral",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "memove.sg sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "MeMove",
+      "dedup_key": "https://www.memove.sg/pmaid",
+      "description": "Page updated in the sitemap of MeMove's own website memove.sg (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Pmaid",
+      "link": "https://www.memove.sg/pmaid",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "memove.sg sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Peris.ai",
+      "dedup_key": "https://www.peris.ai/blog/what-is-ot-security-fortigate-tanker-hacks-2026",
+      "description": "New page listed in the sitemap of Peris.ai's own website peris.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Ot Security Fortigate Tanker Hacks 2026",
+      "link": "https://www.peris.ai/blog/what-is-ot-security-fortigate-tanker-hacks-2026",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "peris.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Peris.ai",
+      "dedup_key": "https://www.peris.ai/blog/what-is-babidighost-ai-agent-breach-82-flemish-municipalities-iocs",
+      "description": "New page listed in the sitemap of Peris.ai's own website peris.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Babidighost Ai Agent Breach 82 Flemish Municipalities Iocs",
+      "link": "https://www.peris.ai/blog/what-is-babidighost-ai-agent-breach-82-flemish-municipalities-iocs",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "peris.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Peris.ai",
+      "dedup_key": "https://www.peris.ai/blog/spionase-siber-indonesia-2026-weavelotus-6-celah",
+      "description": "New page listed in the sitemap of Peris.ai's own website peris.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Spionase Siber Indonesia 2026 Weavelotus 6 Celah",
+      "link": "https://www.peris.ai/blog/spionase-siber-indonesia-2026-weavelotus-6-celah",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "peris.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Peris.ai",
+      "dedup_key": "https://www.peris.ai/blog/insiden-keamanan-sap-2026-token-github-6-cek-pengguna-sap",
+      "description": "New page listed in the sitemap of Peris.ai's own website peris.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Insiden Keamanan Sap 2026 Token Github 6 Cek Pengguna Sap",
+      "link": "https://www.peris.ai/blog/insiden-keamanan-sap-2026-token-github-6-cek-pengguna-sap",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "peris.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Peris.ai",
+      "dedup_key": "https://www.peris.ai/blog/cybersecurity-metrics-for-board-attack-counts-2027",
+      "description": "New page listed in the sitemap of Peris.ai's own website peris.ai (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Cybersecurity Metrics For Board Attack Counts 2027",
+      "link": "https://www.peris.ai/blog/cybersecurity-metrics-for-board-attack-counts-2027",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "peris.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "pQCee",
+      "dedup_key": "https://www.pqcee.com/blog/pqcee-named-best-post-quantum-cybersecurity-solutions-provider-singapore-2026-in-the-global-tech-insider-awards",
+      "description": "New page listed in the sitemap of pQCee's own website pqcee.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Pqcee Named Best Post Quantum Cybersecurity Solutions Provider Singapore 2026 In The Global Tech Insider Awards",
+      "link": "https://www.pqcee.com/blog/pqcee-named-best-post-quantum-cybersecurity-solutions-provider-singapore-2026-in-the-global-tech-insider-awards",
+      "pubDate": "2026-12-04T00:00:00+00:00",
+      "source": "pqcee.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/blog/what-is-financial-reporting-types-importance",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Financial Reporting Types Importance",
+      "link": "https://www.qapita.com/blog/what-is-financial-reporting-types-importance",
+      "pubDate": "2026-12-04T10:16:21+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/blog/what-are-pro-forma-financial-statements",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Are Pro Forma Financial Statements",
+      "link": "https://www.qapita.com/blog/what-are-pro-forma-financial-statements",
+      "pubDate": "2026-12-04T10:16:21+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/blog/variable-compensation",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Variable Compensation",
+      "link": "https://www.qapita.com/blog/variable-compensation",
+      "pubDate": "2026-12-04T10:16:21+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/blog/startup-valuation-methods",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Startup Valuation Methods",
+      "link": "https://www.qapita.com/blog/startup-valuation-methods",
+      "pubDate": "2026-12-04T10:16:21+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/resources/changelog/whats-new-november-december-2026",
+      "description": "New page listed in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Whats New November December 2026",
+      "link": "https://sales-mind.ai/en/resources/changelog/whats-new-november-december-2026",
+      "pubDate": "2026-12-03T19:02:32+00:00",
+      "source": "sales-mind.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/what-is-bant",
+      "description": "New page listed in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-03). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Bant",
+      "link": "https://sales-mind.ai/en/blog/post/what-is-bant",
+      "pubDate": "2026-12-03T00:15:49+00:00",
+      "source": "sales-mind.ai sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Addlly AI": "BLOCK71 Singapore-resident GenAI content-marketing startup (co-founders Tina Chopra (CEO) and Ronie Ganguly) operating a 'zero-prompt' AI content-creation suite \u2014 1-Click Blog Writer, AI Social Media Post Generator, multi-language Asian-market support; ASEAN Digital Awards 2025 Silver. Drop generic AI-marketing-tools coverage unless it names Addlly.",
+    "Belli AI": "BLOCK71 Singapore-resident air-cargo software startup (founders ex-McKinsey, SpaceX, Boeing, Booking.com, AirAsia) digitising end-to-end airline cargo operations. Drop unrelated namesakes (Italian food brand, maternal-health apps named Belly/Bella) unless the article explicitly references the Singapore air-cargo Belli AI.",
+    "ChemT Biotechnology": "BLOCK71 Singapore-resident biotechnology startup (NUS / Harvard roots) using AI-designed small molecules for precise, tunable modulation of cell behaviour in bio-manufacturing; 2025 Lee Kuan Yew Global Business Plan Competition grand-prize winner. Drop unrelated 'ChemT' / chemistry brand mentions unless the article explicitly references this BLOCK71 SG entity.",
+    "Doinn APAC": "BLOCK71 Singapore-resident APAC arm of Doinn \u2014 an online marketplace connecting hosts / property-managers with cleaning, laundry and linen services. Drop unrelated 'Doinn' brand mentions unless the article explicitly references this BLOCK71 SG-listed APAC entity.",
+    "Ecovolt": "BLOCK71 Social Impact Hub-resident Singapore cleantech / smart-buildings startup founded by four NUS students out of the SDG Open Hack @ NUS 2024 building an AI-native building orchestration platform with IoT smart-plug sensors that target phantom-load ('vampire energy') consumption. Drop unrelated EV-charging 'Ecovolt' / 'Volt' brands (Greenvolt, Keppel Volt) unless the article names ecovolt.ai.",
+    "MeMove": "BLOCK71 Social Impact Hub-resident Singapore mobility/rehab venture (limited public-English information beyond the directory and a Facebook presence). Drop unrelated 'M:Move' / mobility-app branding unless the article references this BLOCK71 SIH entity. Likely focused on assistive-mobility for elderly / accessibility.",
+    "Peris.ai": "BLOCK71 Singapore-resident cybersecurity-AI startup (peris.ai) building an agentic-AI security operations centre (AI-SOC) platform that cuts detection and response times for security teams; Google for Startups Accelerator Southeast Asia alumnus. Drop unrelated 'peris' brand mentions unless the article explicitly references this BLOCK71 SG entity.",
+    "Pinhome": "BLOCK71 Bandung-listed Indonesian end-to-end proptech (founded January 2020 by ex-Gojek execs Dayu Dara Permata and Ahmed Aljunied): home search, transactions, conventional + sharia mortgage and refinancing, plus PinHome Home Service for cleaning, car wash and home maintenance. 1M+ housing inventories, 20+ banking partners. Generic 'pin home' wording \u2014 drop unrelated Pinterest / home-decor mentions.",
+    "Qapita": "BLOCK71 Silicon Valley-listed Singapore-headquartered equity-management platform (cap-table, ESOP administration, secondary-share workflows) founded 2019 by Ravi Ravulaparthi (CEO), Lakshman Gupta (COO) and Vamsee Mohan (CTO); serves ~2,700 SEA/India companies. Carta challenger now powering Schwab Private Issuer Equity Services in the US. Drop unrelated Qatar/Q-brands.",
+    "SalesMind AI": "BLOCK71 Singapore-resident sales-AI startup. Drop unrelated 'SalesMind' branded vendors (Salesmind.ai LinkedIn outreach, etc.) unless the article explicitly references this BLOCK71 SG entity.",
+    "Singapore Sapiens Technology": "BLOCK71 Singapore-resident technology startup. Drop unrelated 'Sapiens' brand mentions (Sapiens International insurance software, etc.) unless the article explicitly references this BLOCK71 SG entity.",
+    "pQCee": "BLOCK71 Singapore-resident post-quantum cybersecurity startup (founded 2022) building scalable encryption + key-lifecycle management; flagship SafeQuard\u2122 document-protection tool (NIST-aligned post-quantum crypto); use cases span quantum-proofing docs, securing Web3 against quantum threats and protecting comms. Supported by the US$15M CyberSG Talent, Innovation and Growth (TIG) Collaboration Centre (NUS \u00d7 CSA)."
+  },
+  "fetch_failed": [
+    {
+      "company": "Carousell",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60526790&pageSize=100&page=1"
+    },
+    {
+      "company": "dConstruct Robotics",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=63644137&pageSize=100&page=1"
+    },
+    {
+      "company": "Flexii",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://flexii.net/sg/feed/"
+    },
+    {
+      "company": "Flexxon",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60509686&pageSize=100&page=1"
+    },
+    {
+      "company": "Flow Coffee",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://www.flowcoffee.sg/blog-feed.xml"
+    },
+    {
+      "company": "PharLyfe+",
+      "error": "HTTP Error 404: Not Found",
+      "kind": "rss",
+      "url": "https://pharlyfeplus.com/news-update/f.rss"
+    },
+    {
+      "company": "Taidii",
+      "error": "HTTP Error 403: Forbidden",
+      "kind": "ats_jobs",
+      "url": "https://sg.jobstreet.com/api/jobsearch/v5/search?siteKey=SG-Main&advertiserid=60536447&pageSize=100&page=1"
+    }
+  ],
+  "generated_at": "2026-12-05T00:04:54+00:00",
+  "jina_recovered": [
+    "https://mothership.sg/feed/",
+    "https://www.theedgesingapore.com/rss.xml"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Ailytics",
+      "hint": "Webflow CMS listing under div.collection-list-wrapper-2.w-dyn-list. Each item is a div.div-block-78 containing a category label in div.category, a headline in div.text-block-27 (treat as the title), and a date as plain text in div.text-block-29 (e.g. 'April 28, 2026'). About 6 items shown in reverse chronological order. Resolve relative item links against https://www.ailytics.ai/.",
+      "label": "news",
+      "url": "https://www.ailytics.ai/news"
+    },
+    {
+      "company": "Cellivate Technologies",
+      "hint": "Cellivate 'Recognition' page lists press features and awards. Each article entry is a clickable row with a date at the top-left (e.g. 'May 18, 2023'), then headline text, then publication attribution ('Published by TechNode Global', etc.). Resolve relative links against https://www.cellivatetech.com/.",
+      "label": "press",
+      "url": "https://www.cellivatetech.com/recognition"
+    },
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "SilentConvo",
+      "hint": "",
+      "label": "blog",
+      "url": "https://silentconvo.io/blog"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    },
+    {
+      "company": "spacejot",
+      "hint": "Blog listing on Spacejot's web app. Each post is rendered with an h3 headline that links to /blog/<slug>, with the publication date (e.g. 'Jul 06, 2024') displayed adjacent to the title. Resolve relative links against https://www.spacejot.app/.",
+      "label": "blog",
+      "url": "https://www.spacejot.app/blog"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 33,
+    "companies_matched": 12,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 7,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 2,
+    "llm_fetch_required": 7,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 0,
+    "sitemap_candidates": 27,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 2
+  }
+}

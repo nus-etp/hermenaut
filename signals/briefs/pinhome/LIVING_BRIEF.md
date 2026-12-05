@@ -1,5 +1,5 @@
 # Pinhome — LIVING BRIEF
-_Last updated: 2026-11-26 01:41 UTC_
+_Last updated: 2026-12-05 00:40 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -18,7 +18,7 @@ _Last material event: 2026-10-27 — Launched Pinservice, a facility-management 
 _Total disclosed: $50.0M._
 
 ## Recent signals
-_none_
+- **2026-12-03** — Pinhome's iOS app shipped version 1.181.3, a routine App Store build with no feature detail in the listing — [apps.apple.com](https://apps.apple.com/us/app/pinhome-properti-kpr-jasa/id1558641251)
 
 ## Older signals
 - **2026-10-27** — Pinhome launched Pinservice, a joint-operation facility-management business with Intercipta aimed at office towers, malls and industrial estates — its first move into corporate and commercial property — [propertiterkini.com](https://propertiterkini.com/pinhome-kelola-properti-komersial-pinservice/) (Also reported by: [realestat.id](https://realestat.id/kolaborasi-pinhome-dan-intercipta-hadirkan-pinservice/), [getpost.id](https://getpost.id/pinhome-hadirkan-pinservice-untuk-layanan-properti-komersial/))
