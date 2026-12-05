@@ -41,5 +41,7 @@ jobs:
         run: pnpm typecheck
       - name: Lint
         run: pnpm lint
+      - name: Test
+        run: pnpm --filter @acme/web test
       - name: Build
         run: pnpm --filter @acme/web build
