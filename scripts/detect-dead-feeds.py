@@ -95,6 +95,10 @@ def build_url_meta() -> dict[str, dict[str, str]]:
     return meta
 
 
+def configured_entries(cache: dict[str, Any], meta: dict[str, dict[str, str]]) -> dict[str, Any]:
+    return {url: entry for url, entry in cache.items() if url in meta}
+
+
 def classify(
     cache: dict[str, Any],
     meta: dict[str, dict[str, str]],
@@ -260,8 +264,8 @@ def main() -> int:
         empty_threshold = DEFAULT_EMPTY_THRESHOLD
 
     now = datetime.now(timezone.utc)
-    cache: dict[str, Any] = _load_json(CACHE_FILE) if CACHE_FILE.exists() else {}
     meta = build_url_meta()
+    cache = configured_entries(_load_json(CACHE_FILE) if CACHE_FILE.exists() else {}, meta)
     result = classify(cache, meta, fail_threshold, stale_days, now, empty_threshold)
 
     out_json = {

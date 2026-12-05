@@ -109,3 +109,27 @@ def test_main_missing_cache_is_empty_report(dd, tmp_path: Path, monkeypatch):
     out = json.loads((tmp_path / "data" / "dead-feeds.json").read_text())
     assert out["stats"] == {"tracked": 0, "dead": 0, "stale": 0, "empty": 0}
     assert "_None._" in (tmp_path / "signals" / "feed-health.md").read_text()
+
+
+def test_main_ignores_cache_entries_for_removed_sources(dd, tmp_path: Path, monkeypatch):
+    cache = {
+        "https://techinasia.example/feed": {"consecutive_failures": 4, "last_status": 404},
+        "https://removed.example/feed/": {"consecutive_failures": 24, "last_status": 404},
+    }
+    feeds = [{"name": "Tech in Asia", "type": "firehose", "url": "https://techinasia.example/feed"}]
+    (tmp_path / "data").mkdir()
+    (tmp_path / "signals").mkdir()
+    (tmp_path / "data" / "feed-cache.json").write_text(json.dumps(cache))
+    (tmp_path / "data" / "feeds.json").write_text(json.dumps(feeds))
+    (tmp_path / "data" / "companies.json").write_text(json.dumps([]))
+
+    monkeypatch.setattr(dd, "CACHE_FILE", tmp_path / "data" / "feed-cache.json")
+    monkeypatch.setattr(dd, "FEEDS_FILE", tmp_path / "data" / "feeds.json")
+    monkeypatch.setattr(dd, "COMPANIES_FILE", tmp_path / "data" / "companies.json")
+    monkeypatch.setattr(dd, "OUT_JSON", tmp_path / "data" / "dead-feeds.json")
+    monkeypatch.setattr(dd, "OUT_MD", tmp_path / "signals" / "feed-health.md")
+
+    assert dd.main() == 0
+    out = json.loads((tmp_path / "data" / "dead-feeds.json").read_text())
+    assert out["stats"] == {"tracked": 1, "dead": 1, "stale": 0, "empty": 0}
+    assert "removed.example" not in (tmp_path / "signals" / "feed-health.md").read_text()
