@@ -10,6 +10,7 @@
     "lint": "eslint",
     "start": "next start",
     "typecheck": "tsc --noEmit",
+    "test": "node --test scripts/",
     "data": "node scripts/build-data.mjs"
   },
   "dependencies": {

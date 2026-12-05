@@ -7,12 +7,13 @@ import {
   companies,
   companyBySlug,
   fundingRoundsBySlug,
+  hasChangeFeed,
   latestEdition,
   meta,
   metrics,
   sourcesBySlug,
 } from '~/lib/data'
-import { REPOSITORY_URL } from '~/lib/site'
+import { companyFeed, REPOSITORY_URL } from '~/lib/site'
 import { BriefHeader } from '../../_components/brief-header'
 import { BriefInfographic } from '../../_components/brief-infographic'
 import { BriefMissing } from '../../_components/brief-missing'
@@ -35,9 +36,22 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const { slug } = await params
   const company = companyBySlug.get(slug)
   if (!company) return {}
+  const feed = hasChangeFeed(slug) ? companyFeed(slug) : undefined
   return {
     title: `${company.name} · hermenaut`,
     description: company.thesis ?? (company.description || undefined),
+    alternates: feed
+      ? {
+          types: {
+            'application/rss+xml': [
+              { url: feed.rss, title: `${company.name} changes` },
+            ],
+            'application/feed+json': [
+              { url: feed.json, title: `${company.name} changes` },
+            ],
+          },
+        }
+      : undefined,
   }
 }
 
@@ -71,6 +85,7 @@ export default async function CompanyPage({ params }: Params) {
           ) : (
             <BriefMissing company={company} />
           )}
+          {hasChangeFeed(slug) ? <ChangeFeedLinks company={company} /> : null}
           <CorrectionLink company={company} />
         </div>
 
@@ -151,6 +166,25 @@ function CorrectionLink({ company }: { company: Company }) {
         className="text-link hover:text-ink font-semibold underline underline-offset-[0.2em]"
       >
         Report a correction on GitHub
+      </a>
+    </p>
+  )
+}
+
+function ChangeFeedLinks({ company }: { company: Company }) {
+  const feed = companyFeed(company.slug)
+  const linkClassName =
+    'text-link hover:text-ink font-semibold underline underline-offset-[0.2em]'
+
+  return (
+    <p className="border-rule text-ink-2 border-t pt-4 text-sm">
+      Follow new signals for {company.name}:{' '}
+      <a href={feed.rss} className={linkClassName}>
+        RSS
+      </a>{' '}
+      ·{' '}
+      <a href={feed.json} className={linkClassName}>
+        JSON Feed
       </a>
     </p>
   )

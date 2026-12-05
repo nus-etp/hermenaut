@@ -9,11 +9,14 @@ import {
   mkdirSync,
   readdirSync,
   readFileSync,
+  rmSync,
   statSync,
   writeFileSync,
 } from 'node:fs'
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+
+import { buildFeedFiles } from './feeds.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const REPO_ROOT = resolve(__dirname, '../../../..')
@@ -24,6 +27,7 @@ const UPDATES_DIR = join(SIGNALS_DIR, 'updates')
 const APP_ROOT = resolve(__dirname, '..')
 const OUT_DATA_DIR = join(APP_ROOT, 'src/data')
 const OUT_PUBLIC_BRIEFS = join(APP_ROOT, 'public/briefs')
+const OUT_PUBLIC_FEEDS = join(APP_ROOT, 'public/feeds')
 
 mkdirSync(OUT_DATA_DIR, { recursive: true })
 mkdirSync(OUT_PUBLIC_BRIEFS, { recursive: true })
@@ -1114,6 +1118,17 @@ writeFileSync(
   JSON.stringify({ signalTypes: SIGNAL_TYPE_PRIORITY, editions }),
 )
 
+rmSync(OUT_PUBLIC_FEEDS, { recursive: true, force: true })
+const feedFiles = buildFeedFiles(editions)
+for (const [path, content] of feedFiles) {
+  const target = join(OUT_PUBLIC_FEEDS, path)
+  mkdirSync(dirname(target), { recursive: true })
+  writeFileSync(
+    target,
+    typeof content === 'string' ? content : JSON.stringify(content),
+  )
+}
+
 console.log(
-  `[build-data] ${meta.totalCompanies} companies, ${meta.totalBriefs} briefs, ${meta.totalDigests} digests`,
+  `[build-data] ${meta.totalCompanies} companies, ${meta.totalBriefs} briefs, ${meta.totalDigests} digests, ${feedFiles.size} change feeds`,
 )

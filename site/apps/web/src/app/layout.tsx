@@ -5,6 +5,7 @@ import '~/app/globals.css'
 
 import { cx } from '~/lib/cn'
 import { playpenSans, sourceSans } from '~/lib/fonts'
+import { WATCHLIST_FEED } from '~/lib/site'
 import { Footer } from './_components/footer'
 import { Header } from './_components/header'
 import { ClientProviders } from './provider'
@@ -20,6 +21,16 @@ export const metadata: Metadata = {
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
     siteName: SITE_NAME,
+  },
+  alternates: {
+    types: {
+      'application/rss+xml': [
+        { url: WATCHLIST_FEED.rss, title: 'hermenaut watchlist changes' },
+      ],
+      'application/feed+json': [
+        { url: WATCHLIST_FEED.json, title: 'hermenaut watchlist changes' },
+      ],
+    },
   },
 }
 
