@@ -219,6 +219,16 @@ export function getEdition(date: string): Edition | undefined {
   return editionByDate.get(date)
 }
 
+const slugsWithChangeFeed = new Set(
+  editionsNewestFirst.flatMap((edition) =>
+    edition.movers.flatMap((mover) => (mover.slug ? [mover.slug] : [])),
+  ),
+)
+
+export function hasChangeFeed(slug: string): boolean {
+  return slugsWithChangeFeed.has(slug)
+}
+
 function countSectorTags(): SectorTagCount[] {
   const counts = new Map<string, number>()
   for (const company of companies) {

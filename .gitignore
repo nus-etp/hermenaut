@@ -90,6 +90,7 @@ site/**/.turbo
 site/**/.cache
 site/apps/web/out
 site/apps/web/public/briefs
+site/apps/web/public/feeds
 site/apps/web/src/data/*.generated.json
 site/.trash
 data/harness/*
