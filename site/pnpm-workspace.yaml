@@ -80,7 +80,8 @@ overrides:
   # typescript-eslint chain (minimatch@10); no patched 3.x/10.x release
   # exists, so both are forced to the fixed 11.x line. Dev-tooling only
   # (eslint config globbing), not part of the shipped app.
-  minimatch: '>=11.0.1'
+  minimatch: 11.0.10
+  cross-spawn: 7.1.1
 
 publicHoistPattern:
   - '*prettier*'
