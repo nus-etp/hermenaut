@@ -100,3 +100,18 @@ Verdict reasons:
 Unresolved blocking findings:
 
 - none
+
+## 2026-12-06 — ingest/false_keep/patsnap/careers.patsnap.com (run 47708956764)
+
+- Run: https://github.com/nus-etp/hermenaut/actions/runs/47708956764
+- Rung: not available
+- Files: none
+- Verdict: not available
+
+Verdict reasons:
+
+- none recorded
+
+Unresolved blocking findings:
+
+- none
