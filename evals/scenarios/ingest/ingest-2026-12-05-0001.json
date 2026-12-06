@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/constructor.io/constructor.com",
+  "created_by": "write_scenarios@run 47579748046",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.12",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Best Agentic Commerce Platforms: An Enterprise Buyer's Guide' for Constructor.io",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-05-0001",
+  "input": {
+    "candidate": {
+      "description": "Retailers have more ways than ever to bring AI agents and agentic experiences into the shopping journey. Some agentic commerce platforms focus on helping shoppers find the right products. Others connect agents to product feeds, customer data, checkout systems, or external AI assistants.",
+      "matched": [
+        "Constructor.io"
+      ],
+      "source": "Constructor.io",
+      "title": "Best Agentic Commerce Platforms: An Enterprise Buyer's Guide",
+      "url": "https://constructor.com/blog/best-agentic-commerce-platforms"
+    },
+    "companies": {
+      "Constructor.io": {
+        "description": "BLOCK71 Silicon Valley-affiliated US enterprise-eCommerce search and product-discovery platform (NLP + ML ranking, personalized search/browse/recommendations) used by Sephora, Petco, Bonobos, Target Australia. Drop items about unrelated 'constructor pattern' programming content or construction firms."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-05",
+    "judge": "jev",
+    "judge_confidence": 0.94,
+    "kind": "judge_disagreement",
+    "run_id": "47579748046",
+    "source": "2026-12-05.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

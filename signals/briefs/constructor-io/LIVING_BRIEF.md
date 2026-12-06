@@ -1,5 +1,5 @@
 # Constructor.io — LIVING BRIEF
-_Last updated: 2026-10-22 23:18 UTC_
+_Last updated: 2026-12-05 23:53 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -20,7 +20,8 @@ _Last material event: 2026-10-05 — Launched Agentic Checkout with Stripe, embe
 _Total disclosed: $55.0M._
 
 ## Recent signals
-_none_
+- **2026-12-05** — Published a buyer's guide on agentic commerce platforms, positioning itself as a top choice for enterprise retail search and AI-powered product discovery — [constructor.com](https://constructor.com/blog/best-agentic-commerce-platforms)
+- **2026-12-04** — Added Home24 as a customer case study, showcasing its search and product discovery platform for the European furniture retailer — [constructor.com](https://constructor.com/customers/home24-constructor)
 
 ## Older signals
 - **2026-10-05** — Launched Agentic Checkout with Stripe, letting shoppers complete a purchase from inside Constructor's AI shopping agents without leaving the conversation — [constructor.com](https://constructor.com/blog/introducing-agentic-checkout-from-constructor-and-stripe) (Also reported by: [finovate.com](https://finovate.com/stripe-to-power-constructors-agentic-checkout/), [prnewswire.com](https://www.prnewswire.com/news-releases/constructor-launches-agentic-checkout-powered-by-stripeletting-shoppers-go-from-product-discovery-to-purchase-within-a-single-ai-agent-experience-302898353.html))
@@ -31,7 +32,7 @@ _none_
   - Summary: Finkelshteyn frames the specialist-versus-generalist model choice as the decision that determines the rest of commerce discovery, and argues generalist LLMs are structurally inferior for retail search on four counts: no access to ecommerce clickstream data, slower and costlier inference, and missing merchandising, explainability and analytics tooling built for retail. He argues retailers will not hand the shopper relationship to an LLM that might redirect them to a competitor, and that specialist commerce models win because whole teams optimise conversion rate and revenue per visitor. The argument is Constructor's differentiation claim against generic generative search: proprietary behavioural data plus continuous conversion-focused A/B refinement, not model scale.
   - People: Eli Finkelshteyn (CEO & Co-Founder)
   - Numbers: 13 head-to-head A/B tests against generalist-LLM discovery tech over four years, no losses; 1,000+ A/B tests run by Constructor; ~70% of shoppers say retail site search needs an upgrade (2025 State of Ecommerce survey)
-  - Quote: "Building a much bigger model that knows far more information that isn’t useful for ecommerce discovery actually makes it more expensive and slower at the job we actually care about." — Eli Finkelshteyn, CEO & Co-Founder, Constructor
+  - Quote: "Building a much bigger model that knows far more information that isn't useful for ecommerce discovery actually makes it more expensive and slower at the job we actually care about." — Eli Finkelshteyn, CEO & Co-Founder, Constructor
 - **2026-08-29** — Won three Gold "Company of the Year" honours across the International Business Awards, the Stevie Awards for Technology Excellence and the American Business Awards, plus Gold product awards for its AI Product Insights Agent — [techday.com](https://techday.com/story/constructor-wins-trio-of-stevie-gold-awards-for-ecommerce) (Also reported by: [prnewswire.com](https://www.prnewswire.com/news-releases/ai-innovation-at-constructor-leads-to-3-gold-company-of-the-year-wins-across-3-stevie-awards-programs-302861732.html), [martechcube.com](https://martechcube.com/constructor-wins-3-gold-stevie-awards-for-ai-innovation))
   - Summary: Constructor took Gold for Company of the Year: Ecommerce in the International Business Awards, Gold for Company of the Year: Retail and Ecommerce in the Stevie Awards for Technology Excellence, and Gold for Company of the Year: Retail in the American Business Awards. Its AI Product Insights Agent (PIA), which answers shopper questions conversationally on product detail pages, won Gold for New Product of the Year: Electronic Commerce Solution in the IBAs and Gold for New Product of the Year: Ecommerce and Retail in the Technology Excellence programme, plus Silver and a People's Choice Award in the American Business Awards. The article lists Sephora, Under Armour, The Very Group, White Stuff, Target Australia and AMI Paris as customers, and notes Constructor alongside Accenture, Cisco, Google, IBM, Lenovo, Walmart and Wells Fargo in this year's Stevie AI categories. Constructor's own release of the sweep (27 August 2026) adds that the company was also named to the 2026 Inc. 5000, took "Best Use of AI in Retail and Ecommerce" at the inaugural Champions in AI Awards, and earned a 2026 Agent Ready Award from the MACH Alliance for agentic solutions in production at scale; it puts the Stevie programmes at 12,000+ nominations a year from over 70 nations.
   - People: Eli Finkelshteyn (Co-Founder & CEO)

@@ -986,3 +986,36 @@
 2026-12-04	https://www.1337.ventures/portfolio/neu-battery-materials/
 2026-12-04	https://marymountlabs.com/blog/
 2026-12-04	https://www.thepeakmagazine.com/
+2026-12-05	https://www.flexxon.com/industrial-nvme-ssds/
+2026-12-05	https://www.flexxon.com/storage-for-test-and-measurement/
+2026-12-05	https://www.flexxon.com/storage-for-life-sciences-instruments/
+2026-12-05	https://www.flexxon.com/encrypted-sd-cards-aes/
+2026-12-05	https://www.flexxon.com/m2-2280-industrial-ssds/
+2026-12-05	https://www.flexxon.com/storage-for-automotive-and-ev-charging/
+2026-12-05	https://www.flexxon.com/disk-on-module-explained/
+2026-12-05	https://www.flexxon.com/storage-for-networking-and-telecom/
+2026-12-05	https://www.flowcoffee.sg/post/why-brazilian-arabica-coffee-beans-taste-better-and-why-we-use-them
+2026-12-05	https://skuling.id/alasan-mempersiapkan-utbk-snbt-lebih-awal/
+2026-12-05	https://skuling.id/jurusan/usaha-perjalanan-wisata-d4/
+2026-12-05	https://skuling.id/jurusan/usaha-perjalanan-wisata-d3/
+2026-12-05	https://skuling.id/jurusan/transportasi-laut-d4/polimarin/
+2026-12-05	https://skuling.id/jurusan/transportasi-laut-d4/
+2026-12-05	https://skuling.id/jurusan/transportasi-d4/unesa/
+2026-12-05	https://addlly.ai/blog/generative-engine-optimization-tools/
+2026-12-05	https://addlly.ai/blog/should-you-block-ai-crawlers/
+2026-12-05	https://addlly.ai/blog/what-is-llms-txt/
+2026-12-05	https://addlly.ai/blog/what-happens-after-an-ai-crawler-reads-your-page/
+2026-12-05	https://www.staffany.com/retail/
+2026-12-05	https://prnewswire.com/news-releases/constructor-launches-commerce-aeo-to-help-retailers-turn-ai-visibility-into-sales-302945434.html
+2026-12-05	https://dconstruct.ai/news/dconstruct-launches-digital-forest
+2026-12-05	https://sjgroup.com/news/sj-integrated-solutions-dconstruct-robotics-autonomous-security
+2026-12-05	https://dealroom.co/news/136910-singapore-s-dconstruct-raises-125m-series-a-dwarfing-regional-robotics-n
+2026-12-05	https://robottoday.com/suppliers-discovery/dconstruct-technologies
+2026-12-05	https://prnewswire.com/apac/news-releases/flexxon-partners-with-tech4biz-solutions-to-co-develop-server-infrastructure-that-is-secure-by-default-302913346.html
+2026-12-05	https://illumine.app/blog/top-5-school-management-systems-in-singapore
+2026-12-05	https://prnewswire.com/news-releases/constructor-launches-commerce-aeo-to-help-retailers-turn-ai-visibility-into-sales-302945434.html	2026-12-05	https://www.massmarketretailers.com/constructor-io-ai-commerce-platforms/
+2026-12-05	https://talkcommerce.co/constructor-io/	2026-12-05	https://dconstruct.ai/news/dconstruct-launches-digital-forest
+2026-12-05	https://sjgroup.com/news/sj-integrated-solutions-dconstruct-robotics-autonomous-security	2026-12-05	https://dealroom.co/news/133779-dconstruct-robotics-raises-us125m-series-a-to-scale-autonomous-mobile-robots-for-industrial-applications
+2026-12-05	https://robottoday.com/suppliers-discovery/dconstruct-robotics	2026-12-05	https://prnewswire.com/apac/news-releases/flexxon-partners-with-tech4biz-solutions-to-co-develop-server-infrastructure-that-is-secure-by-default-302913346.html
+2026-12-05	https://illuminemagazine.com/the-future-of-preschool-education-in-singapore-why-choosing-the-right-childcare-partner-matters/	2026-12-05	https://greencop.sg/news-1/green-cop-ceo-dr.-hanson-lee-receives-tier-b-recognition-under-zhejiangs-latest-starlit-south-lake-%C2%B7-jiaxing-leading-talent-program-incubation-and-transplantation-competition
+2026-12-05	https://flyoro.co/insights/flyoro-joins-the-icao-finvest-hub-as-a-partner-bringing-modular-saf-blending-expertise-to-aviation-decarbonisation-finance	2026-12-05	https://peakmagazine.sg/akro-founder-interview/

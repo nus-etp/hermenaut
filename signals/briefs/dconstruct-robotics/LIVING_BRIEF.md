@@ -1,5 +1,5 @@
 # dConstruct Robotics — LIVING BRIEF
-_Last updated: 2026-11-27 01:41 UTC_
+_Last updated: 2026-12-05 23:53 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -21,7 +21,7 @@ _No disclosed funding._
   - Quote: "Digital Forest aims to connect digital experiences with the physical world." — dConstruct Plus
 
 ### Hiring
-- **2026-10-28** — Seven roles opened since 6 October: five engineering (embedded/electronics, LiDAR and visual SLAM, cloud, C/C++, project management) plus a project-finance executive and a cost accountant for an "AI and robotics company" → repeatable hardware delivery with unit-cost control, consistent with the US$125M Series A build-out rather than bespoke project work — [jobstreet.com](https://sg.jobstreet.com/job/95547277)
+- **2026-11-27** — Thirteen roles opened since 12 November across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/engineering/robotics-engineer-dconstruct-robotics-adf8061c97bf2d33790b89ea1f325d90)
 
 ## Older signals
 - **2026-10-05** — BCA, SoilBuild Construction and dConstruct Robotics completed Singapore's first full LiDAR-based virtual inspection for an industrial project TOP, using d.ASH Pack capture and d.ASH Xplorer review at SoilBuild's Tampines Connection site — [dconstruct.ai](https://www.dconstruct.ai/news/lidar-based-virtual-inspection-project)

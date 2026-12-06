@@ -1,11 +1,11 @@
 # Horizon Quantum Computing — LIVING BRIEF
-_Last updated: 2026-12-02 15:30 UTC_
+_Last updated: 2026-12-05 23:53 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Singapore-based quantum computing software company building Triple Alpha, a hardware-agnostic integrated development environment, and operating its own quantum hardware testbed, Ember-1. Founded 2018 by Joe Fitzsimons, the company is now publicly listed as Horizon Quantum Holdings (Nasdaq: HQ) and reported Q3 2026 results with a $33M profit entirely from warrant remeasurement charges — no revenue, no operating income. The warrant overhang is the dominant financial story: management has no plan to call or retire the warrants, and the non-cash remeasurement charges will keep distorting reported net income as long as the warrants remain outstanding. The Beryllium programming language is in early access and Ember-1 is open to users, but the path from testbed to commercially viable qubit count remains unclear.
+Singapore-based quantum computing software company building Triple Alpha, a hardware-agnostic integrated development environment, and operating its own quantum hardware testbed, Ember-1. Founded 2018 by Joe Fitzsimons, the company is now publicly listed as Horizon Quantum Holdings (Nasdaq: HQ) and reported Q3 2026 results with a $33M profit entirely from warrant remeasurement charges — no revenue, no operating income. The warrant overhang is the dominant financial story: management has no plan to call or retire the warrants, and the non-cash remeasurement charges will keep distorting reported net income as long as the warrants remain outstanding. The Beryllium programming language is in early access and Ember-1 is open to users, but the path from testbed to commercially viable qubit count remains unclear. The November 2026 integration with OQC's Toshiko QPU marks the first pulse-level partnership, extending Triple Alpha beyond Horizon's own hardware.
 
-_Last material event: 2026-11-10 — Reported Q3 2026 results: $33M profit entirely from warrant remeasurement, zero revenue, management has no plan to call or retire warrants_
+_Last material event: 2026-11-09 — Announced successful pulse-level integration of Triple Alpha with OQC's 32-qubit Toshiko QPU, enabling hardware characterization and gate calibration within a unified environment_
 
 ## Profile
 - Sector: Quantum computing
@@ -27,6 +27,12 @@ _Total disclosed: $22.2M._
 - **2026-11-10** — QubitWire analysed Horizon's Q3 2026 results: a $33M net profit entirely from warrant remeasurement charges, with zero revenue and management confirming no plan to call or retire the warrants — [qubitwire.com](https://qubitwire.com/articles/horizon-q3-2026-profit-without-revenue-warrants)
   - Summary: QubitWire's analysis of Horizon Quantum's Q3 2026 earnings found the company reported a $33M net profit entirely driven by non-cash warrant remeasurement charges — the company had zero revenue and a continuing operating loss. Management confirmed there are no plans to call or retire the outstanding warrants, meaning the non-cash remeasurement charges will continue to distort reported net income in future quarters. The article frames the warrant overhang as the dominant financial story for the Nasdaq-listed company, with the $33M "profit" being an accounting artefact rather than operational performance.
   - Numbers: $33M net profit (entirely from warrant remeasurement); zero revenue; continuing operating loss
+- **2026-11-09** — Announced successful pulse-level integration of Triple Alpha with OQC's 32-qubit Toshiko superconducting QPU, enabling hardware characterization (T1, T2) and gate calibration within a unified programming environment — [investors.horizonquantum.com](https://investors.horizonquantum.com/news-releases/news-release-details/horizon-quantum-and-oqc-announce-successful-pulse-level)
+  - Summary: Horizon Quantum and OQC announced the integration of OQC's QPU with Triple Alpha, giving users pulse-level control over OQC's 32-qubit Toshiko device. The integration lets developers perform hardware characterization — measuring qubit relaxation (T1) and phase coherence (T2) — and execute gate calibration procedures within the same environment used for application development. Horizon's team demonstrated both characterization and a high-level quantum program running on Toshiko. The collaboration shows Triple Alpha can support hardware-level workflows on third-party QPUs, not just Horizon's own Ember-1 testbed, potentially streamlining workflows that would otherwise require separate tools.
+  - People: Dr. Joe Fitzsimons (CEO, Horizon Quantum)
+  - Counterparties: OQC (quantum hardware partner)
+  - Numbers: 32-qubit Toshiko QPU; T1 and T2 characterization parameters demonstrated
+  - Quote: "Integration of OQC's quantum processing unit (QPU) with Horizon Quantum's Triple Alpha enables pulse-level program execution, qubit characterization, and gate calibration within a unified programming environment." — Horizon Quantum press release
 
 ## Older signals
 - **2026-09-15** — Horizon Quantum Holdings issued a share-count and lock-up clarification after what it called incorrect information in the market the previous day, confirming every SPAC-era lock-up from the 19 March 2026 dMY Squared business combination is still in force — [horizonquantum.com](https://www.horizonquantum.com/resources/newsroom/horizon-quantum-clarifies-certain-information-regarding-the-company) (Also reported by: [investors.horizonquantum.com](https://investors.horizonquantum.com/news-releases/news-release-details/horizon-quantum-clarifies-certain-information-regarding-company), [morningstar.com](https://morningstar.com/news/business-wire/20260915023971/horizon-quantum-clarifies-certain-information-regarding-the-company))
@@ -54,6 +60,6 @@ _Total disclosed: $22.2M._
   - Numbers: Gold sponsorship tier; event dates August 31–September 4, 2026
 
 ## Open questions
-- What is the adoption rate of Triple Alpha and Beryllium among academic and industry developers?
 - When does Horizon expect its hardware testbed to reach a commercially viable qubit count?
 - Who published the incorrect share-count and lock-up information on 14 September, and has Horizon sought a correction or retraction?
+- Does the OQC integration signal a broader strategy of certifying Triple Alpha on third-party QPUs, and are other hardware partners in discussion?

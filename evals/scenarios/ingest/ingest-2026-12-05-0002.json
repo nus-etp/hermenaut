@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/constructor.io/constructor.com",
+  "created_by": "write_scenarios@run 47579748046",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.04",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Home24 Constructor' for Constructor.io",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-05-0002",
+  "input": {
+    "candidate": {
+      "description": "Page updated in the sitemap of Constructor.io's own website constructor.com (lastmod 2026-12-04). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "Constructor.io"
+      ],
+      "source": "constructor.com sitemap",
+      "title": "Home24 Constructor",
+      "url": "https://constructor.com/customers/home24-constructor"
+    },
+    "companies": {
+      "Constructor.io": {
+        "description": "BLOCK71 Silicon Valley-affiliated US enterprise-eCommerce search and product-discovery platform (NLP + ML ranking, personalized search/browse/recommendations) used by Sephora, Petco, Bonobos, Target Australia. Drop items about unrelated 'constructor pattern' programming content or construction firms."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-05",
+    "judge": "jev",
+    "judge_confidence": 0.98,
+    "kind": "judge_disagreement",
+    "run_id": "47579748046",
+    "source": "2026-12-05.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

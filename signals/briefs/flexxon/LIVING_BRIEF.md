@@ -1,5 +1,5 @@
 # Flexxon — LIVING BRIEF
-_Last updated: 2026-12-02 15:30 UTC_
+_Last updated: 2026-12-05 23:53 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -25,6 +25,9 @@ _No disclosed funding._
 - **2026-11-10** — Flexxon awarded third CyberCall funding for AI agent security gateway, targeting hardware-level protection for autonomous AI systems — [x-phy.com](https://x-phy.com/blog/flexxon-awarded-funding-for-the-third-time-under-cybercall-to-tackle-ai-agent-security-at-the-hardware-level/)
   - Summary: Flexxon received its third CyberCall funding award from the Singapore government, this time to develop an AI agent security gateway. The funding builds on previous CyberCall awards and targets the emerging threat surface of autonomous AI agents, positioning Flexxon's X-PHY hardware as the trust anchor for AI-driven systems. The third consecutive award signals sustained government confidence in the company's hardware security approach.
   - Counterparties: CyberCall (Singapore government programme)
+
+### Hiring
+- **2026-11-18** — Three roles opened: Senior Firmware Engineer, Senior Product Engineer (Memory Product), and Sales & Business Development Manager (Memory Solutions) → hiring across firmware, product, and commercial for the memory product line, consistent with the X Mask Pro launch and X-PHY platform expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/engineering/senior-firmware-engineer-flexxon-6e6165b215dd524187cbc378e48dde1a)
 
 ## Older signals
 - **2026-10-20** — Flexxon invests in Tech4Biz Solutions to co-develop secure server infrastructure, marking its first outbound investment — [tech4bizsolutions.com](https://tech4bizsolutions.com/newsroom/cloudtopiaa-xphy-partnership)

@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/flexxon/mycareersfuture.gov.sg",
+  "created_by": "write_scenarios@run 47579748046",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.68",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Senior Firmware Engineer — Engineering' for Flexxon",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-05-0016",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "Flexxon"
+      ],
+      "source": "Flexxon",
+      "title": "Senior Firmware Engineer — Engineering",
+      "url": "https://www.mycareersfuture.gov.sg/job/engineering/senior-firmware-engineer-flexxon-6e6165b215dd524187cbc378e48dde1a"
+    },
+    "companies": {
+      "Flexxon": {
+        "description": "BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng. Drop items that only mention generic flash-storage or unrelated 'X-PHY' physics content."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-05",
+    "judge": "jev",
+    "judge_confidence": 0.88,
+    "kind": "judge_disagreement",
+    "run_id": "47579748046",
+    "source": "2026-12-05.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

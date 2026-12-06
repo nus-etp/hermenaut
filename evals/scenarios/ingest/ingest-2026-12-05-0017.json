@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/flexxon/mycareersfuture.gov.sg",
+  "created_by": "write_scenarios@run 47579748046",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.47",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Senior Product Engineer - Memory Product — Customer Service' for Flexxon",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-05-0017",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "Flexxon"
+      ],
+      "source": "Flexxon",
+      "title": "Senior Product Engineer - Memory Product — Customer Service",
+      "url": "https://www.mycareersfuture.gov.sg/job/customer-service/senior-product-engineer-memory-product-flexxon-5f457a49deb58ae0958db4d358391406"
+    },
+    "companies": {
+      "Flexxon": {
+        "description": "BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng. Drop items that only mention generic flash-storage or unrelated 'X-PHY' physics content."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-05",
+    "judge": "jev",
+    "judge_confidence": 0.86,
+    "kind": "judge_disagreement",
+    "run_id": "47579748046",
+    "source": "2026-12-05.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
