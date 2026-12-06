@@ -70,6 +70,26 @@ def test_parse_block71_region(discover):
     assert cards[0]["industry"] is None
 
 
+BLOCK71_HTML_WITH_PARTNER_WALL = """
+<h2 data-module="title">The B71 Vietnam startups innovating every sector of the economy.</h2>
+<div data-logo-wall-item data-logo-index="0">
+  <img src="/wp-media/biowraps.webp" alt="BioWraps" loading="lazy">
+</div>
+<h2 data-module="title">B71 Vietnam works with corporates, universities, government agencies and ecosystem organisations.</h2>
+<div data-logo-wall-item data-logo-index="0">
+  <img src="/wp-media/uob.webp" alt="UOB" loading="lazy">
+</div>
+<div data-logo-wall-item data-logo-index="1">
+  <img src="/wp-media/tf.webp" alt="Temasek Foundation Logo" loading="lazy">
+</div>
+"""
+
+
+def test_parse_block71_region_skips_partner_wall(discover):
+    cards = discover.parse_block71_region(BLOCK71_HTML_WITH_PARTNER_WALL, "BLOCK71 Vietnam", "Vietnam")
+    assert [c["name"] for c in cards] == ["BioWraps"]
+
+
 def test_parse_grip_portfolio(discover):
     ventures = discover.parse_grip_portfolio(GRIP_MARKDOWN)
     assert [v["name"] for v in ventures] == ["WaveSense", "ArmasTec™"]
