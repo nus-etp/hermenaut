@@ -132,16 +132,24 @@ def norm_key(s: str) -> str:
 LOGO_WALL_JUNK = re.compile(r"\bunknown\b|^b71\b", re.IGNORECASE)
 # Trailing cruft some alts carry: "AIPath Visual Logo" → "AIPath".
 LOGO_WALL_SUFFIX = re.compile(r"\s*(visual\s+)?logo\s*$", re.IGNORECASE)
+PARTNER_WALL_HEADING = re.compile(r"\bworks?\s+with\b|\bpartner", re.IGNORECASE)
+SECTION_HEADING = re.compile(r"<h2[^>]*>(.*?)</h2>", re.DOTALL)
+LOGO_WALL_ITEM = re.compile(r'data-logo-wall-item[^>]*>\s*<img[^>]*\balt="([^"]*)"', re.DOTALL)
+
+
+def is_partner_wall(src: str, position: int) -> bool:
+    headings = SECTION_HEADING.findall(src, 0, position)
+    if not headings:
+        return False
+    return bool(PARTNER_WALL_HEADING.search(html.unescape(headings[-1])))
 
 
 def parse_block71_region(src: str, hub_label: str, country: str) -> list[dict]:
-    pattern = re.compile(
-        r'data-logo-wall-item[^>]*>\s*<img[^>]*\balt="([^"]*)"',
-        re.DOTALL,
-    )
     out: list[dict] = []
-    for alt in pattern.findall(src):
-        raw = LOGO_WALL_SUFFIX.sub("", html.unescape(alt)).strip()
+    for match in LOGO_WALL_ITEM.finditer(src):
+        if is_partner_wall(src, match.start()):
+            continue
+        raw = LOGO_WALL_SUFFIX.sub("", html.unescape(match.group(1))).strip()
         if not raw or LOGO_WALL_JUNK.search(raw):
             continue
         out.append(
