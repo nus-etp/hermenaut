@@ -3,14 +3,6 @@
 # (default 30) so a false-negative drop gets re-judged instead of being lost
 # forever; scripts/collect-candidates.py prunes expired lines at the start of
 # each run. Keys we KEPT go to signals/seen-urls.txt (permanent) instead.
-2026-11-06	https://www.sbstransit.com.sg/destination/singapore-mrt-stations/chinatown-mrt-station
-2026-11-06	https://www.sadeaf.org.sg/
-2026-11-06	https://madcash.my
-2026-11-06	https://otrafy.com
-2026-11-06	https://www.sbstransit.com.sg/destination/singapore-mrt-stations/chinatown-mrt-station
-2026-11-06	https://www.sadeaf.org.sg/
-2026-11-06	https://madcash.my
-2026-11-06	https://otrafy.com
 2026-11-08	https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dip-buyers-emerge-tech-stocks-traders-look-past-midterms-focus-fundamentals
 2026-11-08	https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DAI%2520Cold%2520Email%2520Generator%253A%2520Build%2520a%2520System%252C%2520Not%2520a%2520Spray%2520Tool%26description%3DThe%2520anatomy%2520of%2520a%2520cold%2520email%2520worth%2520sending%2520%25E2%2580%2594%2520and%2520how%2520to%2520generate%2520it%2520at%2520scale%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75
 2026-11-08	https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DIntent%2520Data%2520for%2520Sales%26description%3DRead%2520buying%2520signals%2520and%2520book%2520more%2520meetings%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75
@@ -1019,3 +1011,10 @@
 2026-12-05	https://robottoday.com/suppliers-discovery/dconstruct-robotics	2026-12-05	https://prnewswire.com/apac/news-releases/flexxon-partners-with-tech4biz-solutions-to-co-develop-server-infrastructure-that-is-secure-by-default-302913346.html
 2026-12-05	https://illuminemagazine.com/the-future-of-preschool-education-in-singapore-why-choosing-the-right-childcare-partner-matters/	2026-12-05	https://greencop.sg/news-1/green-cop-ceo-dr.-hanson-lee-receives-tier-b-recognition-under-zhejiangs-latest-starlit-south-lake-%C2%B7-jiaxing-leading-talent-program-incubation-and-transplantation-competition
 2026-12-05	https://flyoro.co/insights/flyoro-joins-the-icao-finvest-hub-as-a-partner-bringing-modular-saf-blending-expertise-to-aviation-decarbonisation-finance	2026-12-05	https://peakmagazine.sg/akro-founder-interview/
+2026-12-06	https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DWhite%2520Label%2520LinkedIn%2520Automation%253A%2520Agency%2520Playbook%25202026%26description%3DWhite%2520label%2520LinkedIn%2520automation%2520lets%2520an%2520agency%2520run%2520LinkedIn%2520outreach%2520for%2520clients%2520under%25E2%2580%25A6%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75
+2026-12-06	https://addlly.ai/blog/how-to-get-your-brand-cited-by-claude-ai/
+2026-12-06	https://addlly.ai/blog/what-is-ai-citation-pattern/
+2026-12-06	https://addlly.ai/blog/how-citations-differ-between-different-search-ai-engines/
+2026-12-06	https://addlly.ai/blog/ai-citation-volatility/
+2026-12-06	https://staffany.com/payroll-software-singapore
+2026-12-06	https://recordowl.com/company/belli-ai-pte-ltd

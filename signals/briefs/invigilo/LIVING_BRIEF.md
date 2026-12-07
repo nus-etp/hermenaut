@@ -1,11 +1,11 @@
 # INVIGILO — LIVING BRIEF
-_Last updated: 2026-10-31 10:35 UTC_
+_Last updated: 2026-12-07 00:07 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-INVIGILO is an NUS GRIP-incubated Singapore deep-tech startup developing AI-powered video analytics for workplace safety across construction, oil & gas, and industrial sites. Recent milestones include winning Galp's global safety challenge (selected from 300+ applicants) and being awarded a JTC Innovative Procurement Partnership tender, signaling growing traction in both commercial and government markets.
+INVIGILO is an NUS GRIP-incubated Singapore deep-tech startup developing AI-powered video analytics for workplace safety across construction, oil & gas, and industrial sites. Recent milestones include winning Galp's global safety challenge (selected from 300+ applicants), being awarded a JTC Innovative Procurement Partnership tender, and recognition at the Salesforce-Mint AI Tech4Good summit in Mumbai, signaling growing traction in both commercial and government markets.
 
-_Last material event: 2026-08-26 — Integrated technology partnership with HSI Donesafe connecting AI-powered risk detection with enterprise safety management_
+_Last material event: 2026-11-25 — Won AI Tech4Good award at Salesforce-Mint summit in Mumbai_
 
 ## Profile
 - Sector: AI / Deep tech
@@ -21,7 +21,7 @@ _Last material event: 2026-08-26 — Integrated technology partnership with HSI 
 _Total disclosed: $0.5M._
 
 ## Recent signals
-_none_
+- **2026-11-25** — Invigilo won the AI Tech4Good award at the Salesforce-Mint summit in Mumbai, recognising its AI-powered worksite safety platform — [straitstimes.com](https://www.straitstimes.com/asia/south-asia/workplace-safety-to-home-loans-asian-start-ups-rewarded-for-deploying-ai-for-social-good)
 
 ## Older signals
 - **2026-10-04** — Independent vendor profile documents Invigilo's commercial model, deployment options and data footprint, but flags that its outcome metrics are vendor-reported and unverified — [safetytechreview.com](https://safetytechreview.com/vendors/invigilo)

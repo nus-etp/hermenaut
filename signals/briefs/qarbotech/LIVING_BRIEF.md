@@ -1,11 +1,11 @@
 # Qarbotech — LIVING BRIEF
-_Last updated: 2026-11-26 01:41 UTC_
+_Last updated: 2026-12-07 00:07 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Qarbotech is a Malaysian agritech startup commercialising a patented nanocarbon-based photosynthesis enhancer (QarboGrow), made from agricultural waste, that it says raises yields by helping plants use previously under-used wavelengths of sunlight — company-reported rice gains range from 10% to 180%, and explaining that spread is now the company's central problem. After winning the SusHi Tech Global Pitch Challenge 2026 Grand Prize (¥10M), it is running pilots in more than 18 countries and has just entered the US on sugar beet, with expansion gated less on proving the technology than on agronomic data.
+Qarbotech is a Malaysian agritech startup commercialising a patented nanocarbon-based photosynthesis enhancer (QarboGrow), made from agricultural waste, that it says raises yields by helping plants use previously under-used wavelengths of sunlight — company-reported rice gains range from 10% to 180%, and explaining that spread is now the company's central problem. After winning the SusHi Tech Global Pitch Challenge 2026 Grand Prize (¥10M) and the Shell LiveWire Impact Makers 2026 Runner-Up in Environmental Sustainability, it is running pilots in more than 18 countries and has entered the US on sugar beet, with expansion gated less on proving the technology than on agronomic data.
 
-_Last material event: 2026-10-28 — Founder disclosed a second Southeast Asian market launch and distributors taking QarboGrow into Thailand and Pakistan_
+_Last material event: 2026-11-11 — Named Global Runner-Up in Environmental Sustainability at Shell LiveWire Impact Makers 2026_
 
 ## Profile
 - Sector: Agritech / Biotechnology
@@ -28,14 +28,24 @@ _Total disclosed: $2.2M._
   - Counterparties: unnamed agronomy partners in Illinois and Minnesota (research partners); unnamed government and private grant funders
   - Numbers: rice yield +10% to +180%; 18+ pilot countries; first US crop is sugar beet
   - Quote: "Although we are very confident that our technology works, there are a lot of other growth factors that can somewhat limit the maximum performance of our product," — Chor Chee Hoe, Co-founder and CEO, Qarbotech
+- **2026-11-11** — Qarbotech named Global Runner-Up in Environmental Sustainability at Shell LiveWire Impact Makers 2026, alongside Earthlings Coffee Workshop (Global Champion) and Satu Creative (Implementing Partner) — [digitalnewsasia.com](https://www.digitalnewsasia.com/startups/malaysian-ventures-secure-three-global-honours-shell-livewire-awards)
+  - Summary: Shell LiveWire Impact Makers 2026 (formerly Shell LiveWire Top Ten Innovators) recognised three Malaysian ventures: Earthlings Coffee Workshop as Global Champion in Social Impact, Qarbotech as Runner-Up in Environmental Sustainability, and Satu Creative as Implementing Partner. Qarbotech was recognised for its nanotechnology-based QarboGrow photosynthesis enhancer that helps crops use light more efficiently, supporting stronger growth and higher yields. CEO Chor Chee Hoe said the recognition belongs to the farmers, distributors and partners who believed in the company from the beginning.
+  - People: Chor Chee Hoe (Co-founder and CEO, Qarbotech)
+  - Counterparties: Shell LiveWire (award body), Satu Creative (implementing partner)
+  - Quote: "This recognition belongs to the farmers, distributors and partners who believed in Qarbotech from the beginning. Their trust continues to drive our work." — Chor Chee Hoe, co-founder and CEO, Qarbotech
 
 ## Older signals
-- **2026-10-28** — Co-founder says QarboGrow is halfway through a 12-month sugar-cane pilot in the Philippines, is entering a second Southeast Asian market, and has a distributor taking the product into Thailand and Pakistan — with no yield figures disclosed — [news.smu.edu.sg](https://news.smu.edu.sg/news/2026/10/28/pitch-pilot-lee-kuan-yew-global-business-plan-competition-seeks-founders-tackling)
+- **2026-10-28** — Co-founder says QarboGrow is halfway through a 12-month sugar-cane pilot in the Philippines, is entering a second Southeast Asian market, and has a distributor taking the product into Thailand and Pakistan — with no yield figures disclosed — [news.smu.edu.sg](https://news.smu.edu.sg/news/2026/10/28/pitch-pilot-lee-kuan-yew-global-business-plan-competition-seeks-founders-tackling) (Also reported by: [businesstimes.com.sg](https://businesstimes.com.sg/singapore/smes/pure-investment-vehicle-smu-backs-startup-ventures-s10-million-fund))
   - Summary: Qarbotech appears in an SMU newsroom article launching the 13th Lee Kuan Yew Global Business Plan Competition, as a 12th-edition finalist and a member of the still-running inaugural Urban SustaInnovator (USI) accelerator cohort. Co-founder Chor Chee Hoe credits LKYGBPC and USI introductions to family offices with helping secure several pilot projects, then states the company is halfway through a 12-month pilot on a large sugar-cane plantation in the Philippines, is launching in another Southeast Asian market, and was connected through the SMU network to a distributor bringing the product into Thailand and Pakistan. The article names no yield results, planted area, contract value, plantation operator, distributor or second market.
   - People: Chor Chee Hoe (Co-founder, Qarbotech), Rony Palathinkal (Head of LKYGBPC and Urban SustaInnovator, SMU IIE)
   - Counterparties: SMU IIE / Urban SustaInnovator (accelerator), unnamed Philippines sugar-cane plantation (pilot host), unnamed distributor covering Thailand and Pakistan
   - Numbers: 12-month pilot; distribution into Thailand and Pakistan; no yield figures disclosed
   - Quote: "Right now, we are halfway through a 12-month pilot with a large sugar cane plantation in the Philippines and we're launching in another Southeast Asian market" — Chor Chee Hoe, co-founder, Qarbotech
+- **2026-10-20** — Boenexus profile: Qarbotech sold nearly RM3M of QarboGrow in 2025, has 7,500 farmers worldwide, pilots in 18+ countries, US expansion into sugar beet, and Malaysian investors passed on a new round — [boenexus.com](https://boenexus.com/insights/ai-spinoffs-malaysia)
+  - Summary: Boenexus profiled Qarbotech as one of several AI spinoffs from Malaysia. The company's founder Dr Suraya Rashid left UPM in 2018 to commercialise carbon quantum dots made from biochar; the next three years were the "valley of death" between lab results and commercial validation. Qarbotech won Leave a Nest's Tech Planter Asia Finals 2021 pre-seed, then raised US$700K in seed (500 Global, Temasek Foundation, Khazanah grants) in December 2023 and US$1.5M in seed extension (EQT Foundation) in September 2024, totalling US$2.2M by March 2026. The company employed 30 people and was selected as a 2025 Breakthrough Energy Fellow. Nearly RM3M in 2025 sales, mostly overseas; China the largest market by farmer count. Malaysian investors passed on a new round.
+  - People: Dr Suraya Rashid (founder, UPM), Chor Chee Hoe (CEO)
+  - Counterparties: Leave a Nest (pre-seed), 500 Global (seed), EQT Foundation (seed extension), Temasek Foundation, Khazanah Nasional (grants)
+  - Numbers: US$2.2M total raised by March 2026; 30 employees; ~RM3M (~US$650K) 2025 sales; 7,500 farmers; 18+ pilot countries; Breakthrough Energy Fellow 2025
 - **2026-08-26** — Founder and chief scientist Dr Suraya Rashid profiled in The Peak's Power List 2026; carbon-quantum-dot photosynthesis enhancer framed as raising yields without extra agricultural inputs — [thepeakmagazine.com.sg](https://www.thepeakmagazine.com.sg/people/qarbotech-wants-plants-be-more-efficient-photosynthesis)
   - Summary: The Peak Power List 2026 profile traces Dr Suraya Rashid's path from materials-science research on carbon quantum dots to founding Qarbotech, a Malaysian deep-tech spin-off whose patented biocompatible solution enhances plants' photosynthetic efficiency. The piece emphasises the company's farmer-first philosophy — growers care about yield and input efficiency, not the underlying quantum mechanics. No new financial or commercial disclosures beyond prior signals.
   - People: Dr Suraya Rashid (founder and chief scientist)
@@ -67,5 +77,5 @@ _Total disclosed: $2.2M._
 ## Open questions
 - Why do rice yields respond anywhere from 10% to 180%, and which agronomic variables does Qarbotech now believe explain the spread?
 - Do the yield gains in Qarbotech's own case studies replicate in third-party trials and outside eggplant?
-- Has a priced equity round been opened following the seed extension?
 - What yield did QarboGrow deliver on the Philippines sugar-cane pilot, and which country is the second Southeast Asian launch?
+- The Boenexus profile notes Malaysian investors passed on a new round — does Qarbotech plan to seek international equity instead, or continue on grants and prize money?

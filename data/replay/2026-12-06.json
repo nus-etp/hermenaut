@@ -1,0 +1,120 @@
+{
+  "candidates": [
+    {
+      "company": "MeMove",
+      "dedup_key": "appstore://6794243822/1.3.9",
+      "description": "A brand-new look and an easier way to order: we find your rider first, and you pay only once a rider is found. Clearer order tracking, plus fixes and improvements.",
+      "headline": "MeMove Pick 1.3.9 released on the App Store",
+      "link": "https://apps.apple.com/sg/app/memove-pick/id6794243822",
+      "pubDate": "2026-12-06",
+      "source": "MeMove \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DWhite%2520Label%2520LinkedIn%2520Automation%253A%2520Agency%2520Playbook%25202026%26description%3DWhite%2520label%2520LinkedIn%2520automation%2520lets%2520an%2520agency%2520run%2520LinkedIn%2520outreach%2520for%2520clients%2520under%25E2%2580%25A6%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75",
+      "description": "",
+      "headline": "AI Funnel Builder: How to Build a Sales Funnel That Fills Itself",
+      "link": "https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DWhite%2520Label%2520LinkedIn%2520Automation%253A%2520Agency%2520Playbook%25202026%26description%3DWhite%2520label%2520LinkedIn%2520automation%2520lets%2520an%2520agency%2520run%2520LinkedIn%2520outreach%2520for%2520clients%2520under%25E2%2580%25A6%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/how-to-get-your-brand-cited-by-claude-ai/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-06). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How To Get Your Brand Cited By Claude Ai",
+      "link": "https://addlly.ai/blog/how-to-get-your-brand-cited-by-claude-ai/",
+      "pubDate": "2026-12-06T15:53:09+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/what-is-ai-citation-pattern/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-06). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Ai Citation Pattern",
+      "link": "https://addlly.ai/blog/what-is-ai-citation-pattern/",
+      "pubDate": "2026-12-06T15:52:21+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/how-citations-differ-between-different-search-ai-engines/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-06). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How Citations Differ Between Different Search Ai Engines",
+      "link": "https://addlly.ai/blog/how-citations-differ-between-different-search-ai-engines/",
+      "pubDate": "2026-12-06T15:49:12+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/ai-citation-volatility/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-06). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Ai Citation Volatility",
+      "link": "https://addlly.ai/blog/ai-citation-volatility/",
+      "pubDate": "2026-12-06T15:48:35+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Addlly AI": "BLOCK71 Singapore-resident GenAI content-marketing startup (co-founders Tina Chopra (CEO) and Ronie Ganguly) operating a 'zero-prompt' AI content-creation suite \u2014 1-Click Blog Writer, AI Social Media Post Generator, multi-language Asian-market support; ASEAN Digital Awards 2025 Silver. Drop generic AI-marketing-tools coverage unless it names Addlly.",
+    "MeMove": "BLOCK71 Social Impact Hub-resident Singapore mobility/rehab venture (limited public-English information beyond the directory and a Facebook presence). Drop unrelated 'M:Move' / mobility-app branding unless the article references this BLOCK71 SIH entity. Likely focused on assistive-mobility for elderly / accessibility.",
+    "SalesMind AI": "BLOCK71 Singapore-resident sales-AI startup. Drop unrelated 'SalesMind' branded vendors (Salesmind.ai LinkedIn outreach, etc.) unless the article explicitly references this BLOCK71 SG entity."
+  },
+  "fetch_failed": [],
+  "generated_at": "2026-12-06T23:28:32+00:00",
+  "jina_recovered": [
+    "https://www.theedgesingapore.com/latest-news-echobox.rss"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    },
+    {
+      "company": "spacejot",
+      "hint": "Blog listing on Spacejot's web app. Each post is rendered with an h3 headline that links to /blog/<slug>, with the publication date (e.g. 'Jul 06, 2024') displayed adjacent to the title. Resolve relative links against https://www.spacejot.app/.",
+      "label": "blog",
+      "url": "https://www.spacejot.app/blog"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 6,
+    "companies_matched": 3,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 0,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 1,
+    "llm_fetch_required": 4,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 0,
+    "sitemap_candidates": 4,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 0
+  }
+}

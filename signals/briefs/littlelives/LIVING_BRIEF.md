@@ -21,14 +21,14 @@ _No disclosed funding._
   - Counterparties: Presbyterian Preschool Services / Little Olive Tree (customer and project lead), ECDA (Sandbox funder)
   - Numbers: 12-month project; five classes at launch; four AI functions
   - Quote: "AI offers possibilities. Teachers make the decisions." — Little Olive Tree (Presbyterian Preschool Services)
+- **date unknown** — Pushed version 1.2.32 of its LittleLives For Schools app to the App Store — routine maintenance on its core school-management client for preschools, with no feature disclosure — [apps.apple.com](https://apps.apple.com/us/app/littlelives-for-schools/id6755920958)
+
+## Older signals
 - **2026-11-05** — LittleLives signed an MoU with SEGi College Subang Jaya and Little Lab at a Malaysia early-childhood education leadership event; scope, exclusivity and whether a paid deployment is included are not public — [colleges.segi.edu.my](https://colleges.segi.edu.my/subangjaya/segi-college-subang-jaya-signs-mou-with-littlelives-and-little-lab-at-early-childhood-education-leadership-event/) (Also reported by: [media-outreach.com](https://www.media-outreach.com/news/singapore/2026/11/20/502680/littlelives-little-lab-and-segi-college-sign-mou-to-explore-early-childhood-education-collaboration-across-asean), [channelnewsasia.com](https://www.channelnewsasia.com/media-release/littlelives-little-lab-and-segi-college-sign-mou-explore-early-childhood-education-collaboration-across-asean-6567976))
   - Summary: A Media OutReach release dated 2026-11-20 confirms the MoU was signed on 5 November 2026 at "Leaders at the Table", an executive lunch at SEGi College Subang Jaya attended by nearly 200 participants. Scope is exploratory and non-commercial on its face: online continuing-professional-development modules for ASEAN early-childhood educators, foundation and bridging modules preparing students from Indonesia and the Philippines for diploma or degree study in Malaysia, and a separate LittleLives–Little Lab track to put curriculum and lesson resources inside the LittleLives platform. Implementation is "subject to further discussions and agreements", and no fee, licence or deployment commitment is disclosed.
   - People: Arjuna Raj (Co-Founder, LittleLives; Chief Strategy Officer, Sophosyne Technologies — chaired the event), Sarina Binti Salim (Director, Private Education Division, Ministry of Education Malaysia — guest of honour)
   - Counterparties: SEGi College Subang Jaya (academic partner), Little Lab (curriculum partner)
   - Numbers: MoU signed 2026-11-05; release published 2026-11-20; ~200 attendees; 100 founders/CEOs/principals
-- **date unknown** — Pushed version 1.2.32 of its LittleLives For Schools app to the App Store — routine maintenance on its core school-management client for preschools, with no feature disclosure — [apps.apple.com](https://apps.apple.com/us/app/littlelives-for-schools/id6755920958)
-
-## Older signals
 - **2026-06-26** — LittleLives — Preschool SaaS company profile — [sg.linkedin.com](https://sg.linkedin.com/company/littlelives)
 - **2026-06-26** — LittleLives careers — Join the team — [littlelives-talent.freshteam.com](https://littlelives-talent.freshteam.com/jobs)
 - **2026-06-07** — CyberInsure.sg analyses the LittleLives data breach, attributing it to a compromised user account; notes photos and developmental records were hosted separately and not accessed — [cyberinsure.sg](https://cyberinsure.sg/2026/after-the-littlelives-incident-urgent-cybersecurity-actions-for-singapore-preschools-and-smes)
