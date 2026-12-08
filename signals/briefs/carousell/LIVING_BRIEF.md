@@ -1,5 +1,5 @@
 # Carousell — LIVING BRIEF
-_Last updated: 2026-12-02 15:30 UTC_
+_Last updated: 2026-12-08 06:26 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -8,26 +8,28 @@ Singapore-founded consumer marketplace (C2C, B2C, and services) operating across
 _Last material event: 2026-03-17 — Carousell announced a US$50M strategic investment from Temasek Holdings, valuing the company at approximately US$1B_
 
 ## Profile
-- Sector: E-commerce / Consumer internet
+- Sector: Marketplace
 - Region: Singapore (operating in Singapore, Malaysia, Philippines, Thailand, Indonesia, Vietnam, Hong Kong, Taiwan)
 - Founded: 2012
 - Stage / funding: Post-Series F, majority-owned by Sea Limited (acquired 2021)
 - Key people: Michael Tang (Co-Founder & CEO)
 
 ## Funding history
-- **2013** — Seed, undisclosed — Golden Gate Ventures; — [crunchbase.com](https://www.crunchbase.com/organization/carousell)
-- **2014** — Series A, undisclosed — Golden Gate Ventures; — [crunchbase.com](https://www.crunchbase.com/organization/carousell)
-- **2015** — Series B, $11M — DCM; Golden Gate Ventures — [crunchbase.com](https://www.crunchbase.com/organization/carousell)
-- **2016** — Series C, $30M — Index Ventures; DCM, Golden Gate Ventures — [crunchbase.com](https://www.crunchbase.com/organization/carousell)
-- **2017** — Series D, $100M — Sequoia Capital; Index Ventures, DCM, Golden Gate Ventures — [crunchbase.com](https://www.crunchbase.com/organization/carousell)
-- **2018** — Series E, $150M — SoftBank Vision Fund; Sequoia Capital, Index Ventures, DCM — [crunchbase.com](https://www.crunchbase.com/organization/carousell)
-- **2019** — Series F, $200M — Didi Chuxing; SoftBank Vision Fund, Sequoia Capital, Index Ventures — [crunchbase.com](https://www.crunchbase.com/organization/carousell)
-- **2021-07** — Acquisition, $900M — Sea Limited; — [techcrunch.com](https://techcrunch.com/2021/07/07/sea-limited-to-acquire-carousell-for-900m/)
-- **2026-03-17** — Strategic investment, $50M — Temasek Holdings; Sea Limited — [businesstimes.com.sg](https://www.businesstimes.com.sg/business/temasek-invests-us50m-in-carousell-valuing-it-at-us1b)
+- **2013-11** — Seed, $800K — Rakuten Ventures; Golden Gate Ventures, 500 Global, QuestVC — [en.wikipedia.org](https://en.wikipedia.org/wiki/Carousell_(company))
+- **2014-11** — Series A, $6M — Sequoia Capital India; Rakuten Ventures, Golden Gate Ventures, 500 Global — [en.wikipedia.org](https://en.wikipedia.org/wiki/Carousell_(company))
+- **2016-08-01** — Series B, $35M — Rakuten Ventures; Sequoia Capital India, Golden Gate Ventures, 500 Startups — [techcrunch.com](https://techcrunch.com/2016/08/01/southeast-asia-based-carousell-raises-35m-for-its-social-commerce-app/)
+- **2017-10-27** — Series C, $70M-$80M — Rakuten Ventures, EDBI; Sequoia Capital India, Golden Gate Ventures, 500 Startups, DBS — [techcrunch.com](https://techcrunch.com/2017/10/27/carousell-series-c/)
+- **2018-05-13** — Series C, $85M — Rakuten Ventures, EDBI; Sequoia Capital India, Golden Gate Ventures, 500 Startups, DBS — [techcrunch.com](https://techcrunch.com/2018/05/13/carousell-raises-85m/)
+- **2019-04-10** — Series D, $56M — Naspers (OLX Group) — [techcrunch.com](https://techcrunch.com/2019/04/10/carousell-naspers-olx/)
+- **2020-09-15** — Series D, $80M — Naver; Mirae Asset-Naver Asia Growth Fund, NH Investment & Securities, Rakuten Ventures, Steamboat Ventures — [press.carousell.com](https://press.carousell.com/2020/09/15/carousell-continues-growth-momentum-with-navers-us80-million-investment/)
+- **2021-09-15** — Series E, $100M — STIC Investments; Sequoia Capital India, Golden Gate Ventures, Naver, EDBI — [bloomberg.com](https://www.bloomberg.com/news/articles/2021-09-15/singapore-s-carousell-raises-100-million-at-1-1-billion-value)
+- **2023-09-04** — Strategic, $2.8M — GoTo Group — [aimgroup.com](https://aimgroup.com/2023/09/04/goto-invests-2-8m-in-singapore-based-carousell/)
 
-_Total disclosed: $1.54B._
+_Total disclosed: $440.6M._
 
 ## Recent signals
+- **2026-12-08** — Tech in Asia reports Singapore remains the top market for secondhand transactions on Carousell in 2026 — [techinasia.com](https://www.techinasia.com/news/singapore-leads-carousells-secondhand-transactions-2026)
+- **2026-12-07** — Shipped version 2.490.0 of the Carousell: Snap-Sell, Chat-Buy iOS app with no release notes disclosed — routine build — [apps.apple.com](https://apps.apple.com/us/app/carousell-snap-sell-chat-buy/id548607187)
 - **2026-11-30** — Released version 8.87.0 on the App Store (iOS 13.0+), a routine maintenance update — [App Store](https://apps.apple.com/us/app/carousell-marketplace/id488212199)
 
 ### Hiring

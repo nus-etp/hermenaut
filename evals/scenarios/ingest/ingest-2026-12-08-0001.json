@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/constructor.io/constructor.com",
+  "created_by": "write_scenarios@run 47995257533",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.3",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Bring Your Site Search Ranking Into AI Assistants | Constructor' for Constructor.io",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-08-0001",
+  "input": {
+    "candidate": {
+      "description": "The trend of more and more product searches now starting in AI assistants (like ChatGPT, Gemini, or Claude) can seem worrisome to retailers: they spent years fine-tuning their onsite search ranking and merchandising rules and don’t want to throw all that away in this emerging new storefront.",
+      "matched": [
+        "Constructor.io"
+      ],
+      "source": "Constructor.io",
+      "title": "Bring Your Site Search Ranking Into AI Assistants | Constructor",
+      "url": "https://constructor.com/blog/discovery-mcp-site-search-ai-agents"
+    },
+    "companies": {
+      "Constructor.io": {
+        "description": "BLOCK71 Silicon Valley-affiliated US enterprise-eCommerce search and product-discovery platform (NLP + ML ranking, personalized search/browse/recommendations) used by Sephora, Petco, Bonobos, Target Australia. Drop items about unrelated 'constructor pattern' programming content or construction firms."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-08",
+    "judge": "jev",
+    "judge_confidence": 0.84,
+    "kind": "judge_disagreement",
+    "run_id": "47995257533",
+    "source": "2026-12-08.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

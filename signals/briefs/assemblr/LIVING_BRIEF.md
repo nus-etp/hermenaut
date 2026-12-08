@@ -1,5 +1,5 @@
 # Assemblr — LIVING BRIEF
-_Last updated: 2026-12-01 08:21 UTC_
+_Last updated: 2026-12-08 06:26 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -23,6 +23,12 @@ _No disclosed funding._
 - **2026-11-23** — Released Assemblr EDU: Learn in 3D & AR 1.9.4 on the App Store — [App Store](https://apps.apple.com/us/app/assemblr-edu-learn-in-3d-ar/id1505499586)
 
 ## Older signals
+- **2026-11-06** — ImajiNation 2026 closed with a Grand Finale and awarding ceremony inside the Ministry of Primary and Secondary Education in Jakarta; Assemblr used the event to announce ImajiNation 2027 and a new Imaji platform for computational thinking — [assemblrworld.com](https://www.assemblrworld.com/blog/imajination-2026-successfully-concludes-celebrating-the-creativity-of-students-and-teachers-across-indonesia)
+  - Summary: Assemblr EDU held the ImajiNation 2026 Grand Finale and awarding ceremony on 5 November at Plaza Insan Berprestasi, Building A of Kemendikdasmen in Jakarta, closing the national Visual Coding competition it ran with the ministry and Samsung for Education. Ministry secretary-general Suharti reported that 16.9M belajar.id accounts now have access to Assemblr EDU and that 244,000 users have created digital learning media. The post also flags ImajiNation 2027 and a newly introduced "Imaji" platform aimed at computational thinking, with winning Edu Innovators projects to be published through Ruang Murid on the Rumah Pendidikan platform.
+  - People: Hasbi Asyadiq (CEO, Assemblr EDU), Suharti (Secretary General, Kemendikdasmen), Abdul Mu'ti (Minister of Primary and Secondary Education)
+  - Counterparties: Kemendikdasmen (partner), Samsung for Education (supporter)
+  - Numbers: 16.9M belajar.id users with access; 244,000 users creating media; 6,800 participants; 3,499 schools; 1,640 submissions; 264 projects reaching national judging
+  - Quote: "The future is not just about how we use technology, but how technology can create a more meaningful impact" — Hasbi Asyadiq, CEO, Assemblr EDU
 - **2026-09-24** — ImajiNation 2026 closed registration with 6,800 student and educator participants, moving into national judging — [assemblrworld.com](https://www.assemblrworld.com/blog/imajination-2026-registration-and-project-submission-officially-closed-6800-students-and-educators-enter-the-judging-stage)
   - Summary: Assemblr EDU closed registration and project submission for ImajiNation 2026 — the national Visual Coding competition it runs with Indonesia's Kemendikdasmen and Samsung for Education — with 6,800 student and educator participants, short of the 11,000+ the launch announcement targeted. Submitted projects now enter national judging running 22 September to 22 October 2026, scored by a panel against category-specific criteria.
   - Numbers: 6,800 participants; judging 22 Sep–22 Oct 2026
@@ -54,3 +60,4 @@ _No disclosed funding._
 - Is Assemblr generating meaningful revenue from its EDU product, or is growth primarily grant- and partnership-driven?
 - Is LessonCrafts generating stand-alone revenue, or is it bundled into Assemblr EDU subscriptions?
 - What is the Malaysian go-to-market — a ministry-level partnership on the Indonesian model — and does the Ficus Capital investment sit at subsidiary or group level?
+- Does the new Imaji platform ship as a separate product or as a feature inside Assemblr EDU?

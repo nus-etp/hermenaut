@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/flexii/apps.apple.com",
+  "created_by": "write_scenarios@run 47995257533",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.79",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Flexii - Flexible Jobs & Earn 4.38.4 released on the App Store' for Flexii",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-08-0002",
+  "input": {
+    "candidate": {
+      "description": "• Chat: scroll up to load earlier messages, hide conversations you no longer need, and add a caption when you send a photo • Certificates: only the certificates you can upload are listed, and a pending certificate shows its upload date • Bug fixes and improvements, including smoother keyboard behaviour and sharper photos",
+      "matched": [
+        "Flexii"
+      ],
+      "source": "Flexii",
+      "title": "Flexii - Flexible Jobs & Earn 4.38.4 released on the App Store",
+      "url": "https://apps.apple.com/sg/app/flexii-flexible-jobs-earn/id6465077602"
+    },
+    "companies": {
+      "Flexii": {
+        "description": "BLOCK71 Singapore-resident startup. Limited public-English information beyond the directory listing — drop unrelated 'Flexi' / 'Flexii' brand mentions (Flexi loans, Flexi-Coil, etc.) unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-08",
+    "judge": "jev",
+    "judge_confidence": 0.78,
+    "kind": "judge_disagreement",
+    "run_id": "47995257533",
+    "source": "2026-12-08.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

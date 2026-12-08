@@ -3,19 +3,6 @@
 # (default 30) so a false-negative drop gets re-judged instead of being lost
 # forever; scripts/collect-candidates.py prunes expired lines at the start of
 # each run. Keys we KEPT go to signals/seen-urls.txt (permanent) instead.
-2026-11-08	https://www.businesstimes.com.sg/companies-markets/capital-markets-currencies/dip-buyers-emerge-tech-stocks-traders-look-past-midterms-focus-fundamentals
-2026-11-08	https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DAI%2520Cold%2520Email%2520Generator%253A%2520Build%2520a%2520System%252C%2520Not%2520a%2520Spray%2520Tool%26description%3DThe%2520anatomy%2520of%2520a%2520cold%2520email%2520worth%2520sending%2520%25E2%2580%2594%2520and%2520how%2520to%2520generate%2520it%2520at%2520scale%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75
-2026-11-08	https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DIntent%2520Data%2520for%2520Sales%26description%3DRead%2520buying%2520signals%2520and%2520book%2520more%2520meetings%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75
-2026-11-08	https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DAI%2520B2B%2520Lead%2520Finder%253A%2520How%2520Modern%2520Sales%2520Teams%2520Fill%2520the%2520Pipeline%2520in%25202026%26description%3DWhat%2520an%2520AI%2520B2B%2520lead%2520finder%2520really%2520does%252C%2520what%2520to%2520look%2520for%252C%2520and%2520a%252030-day%2520plan%2520to%2520start.%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75
-2026-11-08	https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DAI%2520Funnel%2520Builder%253A%2520Build%2520a%2520Sales%2520Funnel%2520That%2520Fills%2520Itself%26description%3DA%2520stage-by-stage%2520build%2520guide%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75
-2026-11-08	https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DCold%2520Email%2520Personalization%2520at%2520Scale%26description%3DHow%2520AI%2520makes%2520every%2520message%2520feel%2520one-to-one%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75
-2026-11-08	https://www.qapita.com/equity-management/83b-election
-2026-11-08	https://www.qapita.com/equity-management/form-3921
-2026-11-08	https://www.qapita.com/equity-management/compliance
-2026-11-08	https://www.qapita.com/equity-management/capital-raising
-2026-11-08	https://www.qapita.com/equity-management/waterfall-analysis
-2026-11-08	https://www.staffany.com/payroll-software-singapore/
-2026-11-08	https://www.staffany.com/payroll-software-restaurant-chains-singapore/
 2026-11-10	https://www.ecomatcher.com/credible-climate-action-starts-with-evidence-why-digital-trust-matters/
 2026-11-10	https://www.pinhome.id/blog/category/pemilik-properti/
 2026-11-10	https://vibefam.com/studio-software-cheaper-than-mindbody-no-contract/
@@ -1018,3 +1005,36 @@
 2026-12-06	https://addlly.ai/blog/ai-citation-volatility/
 2026-12-06	https://staffany.com/payroll-software-singapore
 2026-12-06	https://recordowl.com/company/belli-ai-pte-ltd
+2026-12-08	https://www.businesstimes.com.sg/companies-markets/banking-finance/fintech-wise-looks-crowded-middle-east-payments-market-growth
+2026-12-08	https://www.ailytics.ai/blog/ai-video-surveillance-vs-traditional-cctv
+2026-12-08	https://goodwhale.com/ai-stocks-tumble-openai-nvidia-dec-2026/
+2026-12-08	https://sales-mind.ai/en/blog/post/machine-learning-in-sales
+2026-12-08	https://sales-mind.ai/en/blog/post/white-label-linkedin-automation
+2026-12-08	https://skuling.id/faktor-yang-mempengaruhi-kelulusan-snbp/
+2026-12-08	https://www.ailytics.ai/use-cases/video-analytics-for-security-companies
+2026-12-08	https://www.ailytics.ai/industries/mining
+2026-12-08	https://www.ailytics.ai/careers/senior-frontend-engineer
+2026-12-08	https://www.beex.sg/sambal
+2026-12-08	https://www.beex.sg/offshore-energy
+2026-12-08	https://www.beex.sg/defense
+2026-12-08	https://www.chemtbio.com/video-choice-cld
+2026-12-08	https://www.chemtbio.com/research
+2026-12-08	https://www.chemtbio.com/blog-choice-cld
+2026-12-08	https://connectingdna.com/pricing/
+2026-12-08	https://connectingdna.com/partnerships/
+2026-12-08	https://connectingdna.com/our-works/heartfelt-scent-lab/
+2026-12-08	https://connectingdna.com/our-works/ginseng-by-pharm/
+2026-12-08	https://connectingdna.com/our-works/fung-onn-medical/
+2026-12-08	https://doinn.co/es/blog/funciones-de-una-gobernanta-en-pisos-turisticos/
+2026-12-08	https://www.flexxon.com/industrial-dram/
+2026-12-08	https://myclglobal.com/blogs/news
+2026-12-08	https://myclglobal.com/blogs/featured-projects
+2026-12-08	https://www.patsnap.com/resources/blog/webinars/ai-assisted-ip-research-your-toughest-questions-worked-through-live/
+2026-12-08	https://www.msn.com/id-id/berita/other/pinhome-gandeng-intercipta-hadirkan-pinservice-bidik-pengelolaan-properti-komersial/ar-AA2iHblL
+2026-12-08	https://industri.kontan.co.id/news/bermitra-dengan-intercipta-pinhome-ekspansi-ke-pengelolaan-properti-skala-besar
+2026-12-08	https://sg.finance.yahoo.com/news/vibefam-raises-us-1-million-080000319.html
+2026-12-08	https://fizzdragon.com/en-US/news/137
+2026-12-08	https://fizzdragon.com/en-US/news/123
+2026-12-08	https://fizzdragon.com/en-US/news/131
+2026-12-08	https://www.aipath.one/post/digital-twin-for-strategy
+2026-12-08	https://www.msn.com/en-sg/health/women-health/stem-cells-from-menstrual-blood-femtech-co-founder-inspired-by-girlfriend-s-periods/ar-AA2c3qo9

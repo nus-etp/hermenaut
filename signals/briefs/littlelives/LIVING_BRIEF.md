@@ -1,5 +1,5 @@
 # LittleLives — LIVING BRIEF
-_Last updated: 2026-12-01 08:21 UTC_
+_Last updated: 2026-12-08 06:26 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -16,6 +16,7 @@ _Last material event: 2026-11-05 — Signed an MoU with SEGi College Subang Jaya
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-08** — Shipped version 1.5.22 of LittleLives for Parents on the App Store with no release notes, a routine build of the parent-facing client rather than the school platform — [apps.apple.com](https://apps.apple.com/us/app/littlelives-for-parents/id6752276737)
 - **2026-11-12** — Presbyterian Preschool Services is running a 12-month, five-class ECDA Sandbox project on a LittleLives AI classroom assistant in which every AI output needs teacher approval — [littleolivetree.edu.sg](https://www.littleolivetree.edu.sg/post/ai-in-early-childhood-education-a-human-centred-approach-at-little-olive-tree)
   - Summary: Little Olive Tree, the preschool network run by Presbyterian Preschool Services, says it secured ECDA Sandbox funding for a 12-month project with LittleLives beginning across five classes. The design uses four AI functions — collecting teacher-selected observations, suggesting links to earlier learning, generating open-ended questions and materials, and proposing differentiated support for individual children — with the teacher deciding what is captured and used. Stated safeguards are no continuous recording, no independent evaluation or labelling of children, and teacher approval before any output is used or shared.
   - Counterparties: Presbyterian Preschool Services / Little Olive Tree (customer and project lead), ECDA (Sandbox funder)

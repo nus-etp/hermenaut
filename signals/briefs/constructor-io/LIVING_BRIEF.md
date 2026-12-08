@@ -1,11 +1,11 @@
 # Constructor.io — LIVING BRIEF
-_Last updated: 2026-12-05 23:53 UTC_
+_Last updated: 2026-12-08 06:26 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
 US-based enterprise eCommerce search and product-discovery platform using NLP and ML ranking to power personalized search, browse, and recommendations for major retailers. Already profitable and serving brands like Sephora, Petco, and Under Armour, Constructor raised a $25M Series B in June 2026 as an insurance policy — with minimal planned spend and a focus on R&D and EMEA expansion. Finovate's read on the Stripe launch adds a rare traction datapoint: Constructor says the number of companies deploying its AI agents rose tenfold over the past year, and it plans to extend Agentic Checkout beyond the AI Shopping Agent later in 2026.
 
-_Last material event: 2026-10-05 — Launched Agentic Checkout with Stripe, embedding Stripe-powered payment inside its AI shopping agents_
+_Last material event: 2026-12-07 — Made Discovery MCP available so external AI assistants can query Constructor's ranked product results, adding UCP support for agent discovery_
 
 ## Profile
 - Sector: AI / SaaS
@@ -20,6 +20,10 @@ _Last material event: 2026-10-05 — Launched Agentic Checkout with Stripe, embe
 _Total disclosed: $55.0M._
 
 ## Recent signals
+- **2026-12-07** — Opened Discovery MCP so external AI assistants can pull Constructor's ranked product results instead of crawling catalogs, and added UCP support so agents can find the endpoint — [constructor.com](https://constructor.com/blog/discovery-mcp-site-search-ai-agents)
+  - Summary: Constructor published a post saying Discovery MCP is available now: an AI assistant sends a shopper's request to Constructor's Commerce Reasoning Engine and gets back a ranked product list that carries the retailer's relevance settings, merchandising rules and stock data, rather than scraping product pages and guessing. It also said it supports UCP (Universal Commerce Protocol) so agents can discover that the MCP server exists without a bespoke integration per assistant. Constructor positions MCP as the layer after AEO — the catalog gets understood, then the merchandising strategy is applied inside the assistant.
+  - Counterparties: UCP / Universal Commerce Protocol (agent-discovery standard)
+  - Quote: "Think of Discovery MCP as the next step after AEO." — Seán O'Carroll, Constructor
 - **2026-12-05** — Published a buyer's guide on agentic commerce platforms, positioning itself as a top choice for enterprise retail search and AI-powered product discovery — [constructor.com](https://constructor.com/blog/best-agentic-commerce-platforms)
 - **2026-12-04** — Added Home24 as a customer case study, showcasing its search and product discovery platform for the European furniture retailer — [constructor.com](https://constructor.com/customers/home24-constructor)
 
@@ -61,6 +65,6 @@ _Total disclosed: $55.0M._
 
 ## Open questions
 - What drove the 45% YoY headcount growth if the company wasn't actively fundraising?
-- Will the Series B trigger any changes to Constructor's ownership or board structure?
 - What commercial terms govern the Constructor–Stripe Agentic Checkout partnership, and does Constructor share payment-conversion revenue?
 - Does Constructor's self-reported 13-0 A/B record against generalist LLMs hold up outside its own tests, and whose shopper traffic were those tests run on?
+- Which AI assistants have actually connected to Discovery MCP in production, and does Constructor charge on MCP query volume or bundle it into existing search contracts?
