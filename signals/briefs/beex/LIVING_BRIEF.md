@@ -1,11 +1,11 @@
 # BEEX — LIVING BRIEF
-_Last updated: 2026-12-02 15:30 UTC_
+_Last updated: 2026-12-09 03:05 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-NUS GRIP-incubated Singapore autonomous underwater vehicle (AUV) startup building inspection and survey drones for the maritime industry. BEEX has progressed from seed funding through a US$7.76M Series A in 2025 and now runs two distinct platforms: BETTA for commercial inspection and survey, and ALPHA, the defence-oriented vehicle it put through a live mine-neutralisation trial in the UK in September 2026. The commercial business is built on offshore energy, coastal and subsea-cable work; the sharper trajectory is European naval mine countermeasures, where BeeX has signed distribution partners in the UK and Nordics but has disclosed no defence order values. Recent work — an 8-legged jacket inspection for a major oil and gas operator and an autonomous wind-farm monopile survey in Germany — confirms the platform is moving from demos into operational campaigns at scale.
+NUS GRIP-incubated Singapore autonomous underwater vehicle (AUV) startup building inspection and survey drones for the maritime industry. BEEX has progressed from seed funding through a US$7.76M Series A in 2025 and now runs two distinct platforms: BETTA for commercial inspection and survey, and ALPHA, the defence-oriented vehicle it put through a live mine-neutralisation trial in the UK in September 2026. The commercial business is built on offshore energy, coastal and subsea-cable work; the sharper trajectory is European naval mine countermeasures, where BeeX has signed distribution partners in the UK and Nordics and now has disclosed defence order values after winning the U.S. Navy's Mine Countermeasure Modernization Prize Challenge in October 2026. Recent work — an 8-legged jacket inspection for a major oil and gas operator and an autonomous wind-farm monopile survey in Germany — confirms the platform is moving from demos into operational campaigns at scale.
 
-_Last material event: 2026-10-27 — ALPHA AUV demonstrated mine neutralisation in a Copper Turtle-hosted UK trial attended by UK MoD and Royal Navy representatives_
+_Last material event: 2026-10-28 — Named a winner of the U.S. Navy's Mine Countermeasure Modernization Prize Challenge, with winning systems set for fleet integration_
 
 ## Profile
 - Sector: Robotics
@@ -40,6 +40,12 @@ _Total disclosed: $9.8M._
   - Counterparties: Taiwanese government officials (prospective customer), Taiwan Marine Tech and Unmanned Robotics Expo (Tainan)
   - Numbers: NT$240bn / US$7.4bn drone defence bill; 1,320 one-way attack USVs; 200,000+ coastal attack drones; 1,400+ surveillance and reconnaissance drones sought
   - Quote: "We have seen a significant increase in demand as people start to realise that you can just have a very simple mine destroy a whole entire channel, and that's where underwater robots come in to neutralise these targets," — Grace Chia, chief executive, BeeX
+- **2026-10-28** — Defence Blog details the September 17 UK mine-countermeasures demonstration: ALPHA placed and fired charges against a moored mine and a floating steel plate, with the UK MoD and Royal Navy in attendance; the article also reports BeeX was named one of three winners of the U.S. Navy's Mine Countermeasure Modernization Prize Challenge on October 1, alongside BlackSea Technologies and Vatn Systems, with winning systems set for fleet integration — [defence-blog.com](https://defence-blog.com/beex-shows-alpha-mine-killing-drone-in-uk-after-u-s-navy-win/)
+  - Summary: Defence Blog's detailed report covers both the UK demonstration hosted by Copper Turtle on September 17 and the U.S. Navy Prize Challenge win announced October 1. The UK event brought together the UK Ministry of Defence, Royal Navy, industry and academia; BeeX worked with Alford Technologies (charges), Blueprint Subsea (acoustic firing), and ELWAVE (electric sensing). ALPHA's hovering capability was critical — it could hold station, inspect targets, attach neutralizers, confirm readiness, retreat and fire. The U.S. Navy challenge drew 80 submissions, with 11 companies advancing to competition; BeeX, BlackSea Technologies and Vatn Systems were the three winners, with systems set for fleet integration.
+  - People: Dylan Malyasov (author, Defence Blog)
+  - Counterparties: UK Ministry of Defence, Royal Navy, U.S. Navy, Defense Innovation Unit, Copper Turtle, Alford Technologies, Blueprint Subsea, ELWAVE, BlackSea Technologies, Vatn Systems
+  - Numbers: 80 submissions to U.S. challenge; 11 companies advanced; 3 winners; 950m operating depth (Alford REDS)
+  - Quote: "BeeX said ALPHA still placed the charge accurately on the moving plate." — Defence Blog
 - **2026-10-27** — Ran a closed-door UK mine-countermeasures demonstration of its new ALPHA AUV hosted by Copper Turtle, integrating Alford Technologies' neutralisers, Blueprint Subsea's acoustic firing and ELWAVE's electric sensing against a moored mine and a floating steel plate — [beex.sg](https://www.beex.sg/news/beex-demonstrates-alpha-auv-mine-countermeasures-capabilities-in-uk-x)
   - Summary: BeeX published details of a 17 September 2026 UK demonstration hosted by defence-market partner Copper Turtle, in which its ALPHA AUV — operating semi-autonomously through a laptop interface — approached and hovered over two targets, affixed Alford Technologies' REDS neutralisers, confirmed charge readiness, retreated and fired, then used sonar and visual sensing for battle-damage assessment. Targets were a moored mine and a steel plate suspended from a buoy, chosen because the plate rotated unpredictably; partners on the day were Alford Technologies, Blueprint Subsea and ELWAVE. The company says the closed-door concept-of-operations event involved the UK Ministry of Defence, industry and academia, and that its Singapore engineering team reconfigured the mission capability remotely over Starlink — the groundwork, it argues, for issuing firing commands from anywhere.
   - Counterparties: Copper Turtle (host and UK partner), Alford Technologies, Blueprint Subsea, ELWAVE, UK Ministry of Defence / Royal Navy
@@ -90,6 +96,6 @@ _Total disclosed: $9.8M._
 - **date unknown** — BeeX publishes a technical explainer on autonomy levels in unmanned underwater vehicles, positioning A.IKANBILIS's integrated autonomy for inspection missions — [beex.sg](https://beex.sg/blogs/levels-of-autonomy-in-unmanned-underwater-vehicles-use-cases-limitations-and-a-ikanbilis-integrated-autonomy)
 
 ## Open questions
-- Did the September UK trial lead to a funded requirement, or is it still a concept-of-operations demonstration for the Royal Navy?
 - Is ALPHA a distinct product line from BETTA and A.IKANBILIS, or a defence configuration of the existing hovering AUV — and what does it cost per unit?
 - What revenue share and exclusivity terms sit behind the Copper Turtle and SepcoTech distribution agreements?
+- What is the timeline and value of the U.S. Navy Prize Challenge fleet integration for BeeX's systems?

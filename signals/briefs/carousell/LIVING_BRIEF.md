@@ -1,5 +1,5 @@
 # Carousell — LIVING BRIEF
-_Last updated: 2026-12-08 06:26 UTC_
+_Last updated: 2026-12-09 03:05 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -28,7 +28,7 @@ _Last material event: 2026-03-17 — Carousell announced a US$50M strategic inve
 _Total disclosed: $440.6M._
 
 ## Recent signals
-- **2026-12-08** — Tech in Asia reports Singapore remains the top market for secondhand transactions on Carousell in 2026 — [techinasia.com](https://www.techinasia.com/news/singapore-leads-carousells-secondhand-transactions-2026)
+- **2026-12-08** — Tech in Asia reports Singapore remains the top market for secondhand transactions on Carousell in 2026 — [techinasia.com](https://www.techinasia.com/news/singapore-leads-carousells-secondhand-transactions-2026) (Also reported by: [press.carousell.com](https://press.carousell.com/2026/12/08/from-rare-cards-to-everyday-essentials-singapore-leads-the-region-in-secondhand-in-2026/))
 - **2026-12-07** — Shipped version 2.490.0 of the Carousell: Snap-Sell, Chat-Buy iOS app with no release notes disclosed — routine build — [apps.apple.com](https://apps.apple.com/us/app/carousell-snap-sell-chat-buy/id548607187)
 - **2026-11-30** — Released version 8.87.0 on the App Store (iOS 13.0+), a routine maintenance update — [App Store](https://apps.apple.com/us/app/carousell-marketplace/id488212199)
 

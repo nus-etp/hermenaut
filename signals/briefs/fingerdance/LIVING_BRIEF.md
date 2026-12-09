@@ -1,11 +1,11 @@
 # FingerDance — LIVING BRIEF
-_Last updated: 2026-10-19 23:16 UTC_
+_Last updated: 2026-12-09 03:05 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-FingerDance is a Singapore social-impact deep-tech startup building SiLViA (Sign Language Virtual Assistant), an AI-powered platform that converts audio announcements into sign language in real time. It partnered with SBS Transit to deploy SiLViA at Chinatown MRT Station, achieving a 99.7% translation success rate and winning the 2025 Global Rail Innovation Award. The company is now adapting SiLViA for international deployment, starting with Abu Dhabi using Emirati Sign Language.
+FingerDance is a Singapore social-impact deep-tech startup building SiLViA (Sign Language Virtual Assistant), an AI-powered platform that converts audio announcements into sign language in real time. It partnered with SBS Transit to deploy SiLViA at Chinatown MRT Station, achieving a 99.7% translation success rate and winning the 2025 Global Rail Innovation Award. The company is now adapting SiLViA for international deployment, starting with Abu Dhabi using Emirati Sign Language, and has expanded to Beijing and Shanghai. The Zero Project profile from December 2026 clarifies the business model: usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments — a hybrid SaaS model rather than pure transit-operator licensing. By 2026, FingerDance's work had reached more than 500,000 people.
 
-_Last material event: 2026-04-15 — SiLViA won the Transportation category at the Singapore Business Review National Business Awards 2026_
+_Last material event: 2026-12-03 — Zero Project profile confirmed usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments as the commercial model_
 
 ## Profile
 - Sector: AI / Social impact
@@ -17,6 +17,12 @@ _Last material event: 2026-04-15 — SiLViA won the Transportation category at t
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-03** — Zero Project profiles FingerDance's commercial model: usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments; the company has reached 500,000+ people by 2026 and operates across Singapore, Abu Dhabi, Beijing, and Shanghai — [zeroproject.org](https://zeroproject.org/view/project/da9e1057-0a71-f111-ab0d-7c1e52777f3b)
+  - Summary: The Zero Project's profile of FingerDance describes the company as a Singapore social enterprise and member of the Singapore Centre for Social Enterprise (raiSE), building AI infrastructure to help sign language users access everyday information. The team began researching sign language AI around 2018 and incorporated in 2023. FingerDance uses a large language model built for sign language to convert speech and text into sign language video and captions for public screens, websites, media platforms, and software interfaces. Deaf users from different countries help shape and test core products throughout development, working on sign language vocabulary and evaluating grammar and facial expressions. The commercial model is described as usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments, with products replicable across public transport, education, media, and other information services through partner channels. By 2026, the company's work had reached more than 500,000 people.
+  - People: He Gong (co-founder)
+  - Counterparties: Zero Project (profile publisher), Singapore Centre for Social Enterprise (raiSE)
+  - Numbers: 500,000+ people reached by 2026; research since 2018; incorporated 2023
+  - Quote: "When you're doing an assistive technology project, you need to be very close to your end users. Don't rely on your existing mindset; adopt a new one." — He Gong, Fingerdance
 - **date unknown** — GovInsider profiles SBS Transit's AI accessibility initiatives including SiLViA, with expansion planned to more transport hubs within 12 months — [govinsider.asia](https://govinsider.asia/intl-en/article/making-transportation-user-friendly-for-the-hearing-impaired)
   - Summary: GovInsider profiles SBS Transit's accessibility AI tools including SiLViA, the sign-language virtual assistant built with FingerDance. SiLViA is in a six-month pilot at Chinatown MRT Station, translating announcements into Singapore Sign Language via a kiosk with speech, keyboard, and text input. SBS Transit plans to expand SiLViA to more transport hubs within the next 12 months.
   - People: Shaun Liew (SBS Transit Head of Rail Operations & Support and Head of Customer Experience & Commercial), Gong He (co-founder, FingerDance)
@@ -50,5 +56,5 @@ _No disclosed funding._
   - Quote: "SBS Transit and FingerDance, a National University of Singapore startup, have co-developed a Sign Language Virtual Assistant, SiLViA" — Low Yen Ling, Senior Minister of State for Trade and Industry
 
 ## Open questions
-- What is FingerDance's business model — licensing SiLViA to transit operators, or a SaaS/subscription model?
 - What capital did YZi Labs commit through EASY Residency Season 2, and on what instrument — SAFE, equity, or programme grant?
+- How does the Beijing and Shanghai presence work — are these local partners, direct operations, or government-funded deployments?

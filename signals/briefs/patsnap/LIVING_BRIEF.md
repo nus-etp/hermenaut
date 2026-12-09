@@ -1,11 +1,11 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-02 15:30 UTC_
+_Last updated: 2026-12-09 03:05 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Patsnap is a Singapore-headquartered IP intelligence and innovation analytics SaaS company that has confidentially filed for a dual listing in Hong Kong and Singapore. Growth now runs on two tracks: sector-specific AI products in life sciences and materials, and distribution of its patent and drug data into other vendors' research environments through MCP servers — the October launch of Lead Compound Analyzer and SAR Extractor inside Eureka Life Sciences and the BenchSci EMET integration being the clearest instances. The November launch of its Guard framework for AI-assisted patent drafting at IP Service World 2026, and a GA Drilling case study showing in-house freedom-to-operate reviews across seven jurisdictions, signals the company is moving from data aggregation to end-to-end agentic workflows. Hiring continues across life sciences, materials AI and commercial roles, concentrated in Singapore.
+Patsnap is a Singapore-headquartered IP intelligence and innovation analytics SaaS company that has confidentially filed for a dual listing in Hong Kong and Singapore. Growth now runs on two tracks: sector-specific AI products in life sciences and materials, and distribution of its patent and drug data into other vendors' research environments through MCP servers — the October launch of Lead Compound Analyzer and SAR Extractor inside Eureka Life Sciences and the BenchSci EMET integration being the clearest instances. The November launch of its Guard framework for AI-assisted patent drafting at IP Service World 2026, and a GA Drilling case study showing in-house freedom-to-operate reviews across seven jurisdictions, signals the company is moving from data aggregation to end-to-end agentic workflows. The December 2026 WIPO data contribution marks the first time Patsnap has supplied its patent sequence dataset to a UN agency, extending its reach into the public-domain patent search infrastructure. Hiring continues across life sciences, materials AI and commercial roles, concentrated in Singapore.
 
-_Last material event: 2026-11-24 — Launched Guard framework for AI-assisted patent drafting at IP Service World 2026_
+_Last material event: 2026-12-08 — Selected by WIPO to supply almost 50 years of patent sequence data for integration into PATENTSCOPE_
 
 ## Profile
 - Sector: SaaS
@@ -22,6 +22,10 @@ _Last material event: 2026-11-24 — Launched Guard framework for AI-assisted pa
 _Total disclosed: $351.6M._
 
 ## Recent signals
+- **2026-12-08** — WIPO selected Patsnap to supply a historical patent sequence dataset covering almost 50 years of protein and nucleotide sequences from seven jurisdictions (including China, Japan, and South Korea), now integrated into PATENTSCOPE, WIPO's free public patent search system — [patsnap.com](https://www.patsnap.com/resources/blog/press_release/patsnap-provides-almost-50-years-of-patent-sequence-data-to-wipo/)
+  - Summary: The World Intellectual Property Organization (WIPO), the UN agency for intellectual property, selected Patsnap to supply a historical patent sequence dataset now integrated into PATENTSCOPE. The dataset covers almost 50 years of protein and nucleotide sequences from seven jurisdictions including China, Japan, and the Republic of Korea, extracted and structured using Patsnap's domain-specific AI. This marks the first time Patsnap has supplied its patent sequence data to a UN agency, extending its reach into the public-domain patent search infrastructure.
+  - Counterparties: WIPO (World Intellectual Property Organization)
+  - Numbers: almost 50 years of data; 7 jurisdictions covered
 - **2026-12-01** — Jost, a German engineering group, cut patent research time by up to 50% using Patsnap, bringing in-house freedom-to-operate and prior-art searches that were previously outsourced to external counsel — [patsnap.com](https://www.patsnap.com/customers/how-jost-cut-patent-research-time-by-up-to-50-with-patsnap/)
   - Summary: Patsnap published a case study of Jost, a German engineering group, reporting that the company cut patent research time by up to 50% using Patsnap's platform. Jost moved in-house the freedom-to-operate and prior-art searches that were previously outsourced to external patent counsel, using Patsnap's AI-assisted tools to conduct searches across multiple jurisdictions. The case study positions Patsnap as enabling mid-sized engineering companies to run their own IP due diligence at a fraction of the cost and time of traditional external counsel.
   - Counterparties: Jost (customer)
