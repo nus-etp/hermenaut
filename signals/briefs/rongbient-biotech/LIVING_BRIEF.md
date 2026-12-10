@@ -1,5 +1,5 @@
 # Rongbient Biotech — LIVING BRIEF
-_Last updated: 2026-09-20 16:46 UTC_
+_Last updated: 2026-12-10 07:48 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -26,6 +26,7 @@ _none_
 - **2026-06-01** — WEF profiled Rongbient's seaweed-and-biotech approach to reducing shrimp farming's environmental impact in Vietnam, the world's second-largest supplier. — [weforum.org](https://www.weforum.org/videos/this-start-up-is-using-seaweed-to-clean-up-shrimp-farming/)
   - Summary: The World Economic Forum featured Rongbient's approach of combining seaweed and biotechnology to address carbon-heavy shrimp farming in Vietnam. The piece notes that producing 1kg of shrimp generates approximately 15kg of CO2 emissions and describes the industry as inefficient and highly polluting.
   - Numbers: 15kg CO2 per 1kg shrimp; Vietnam is world's second-largest shrimp supplier
+- **2026-04-16** — World Economic Forum included Rongbient among six ventures developing blue carbon solutions for coastal restoration — [weforum.org](https://weforum.org/stories/2026/04/blue-carbon-solutions-investable-pathways-coastal-restoration)
 - **2025-01-29** — The Fish Site profiled Rongbient's surface-net Gracilaria polyculture model: Cà Mau pilot ponds doubled farmer incomes, ~US$500K in pre-orders, and a US$500K pre-seed raise in progress — [thefishsite.com](https://thefishsite.com/articles/rongbient-shrimp-and-seaweed-a-recipe-for-success-for-vietnam)
   - Summary: The Fish Site's seaweed-industry analyst profiled Rongbient's integrated multi-trophic model: Gracilaria seaweed grown on surface nets atop shrimp ponds acts as biofilter, feed ingredient, and second income stream. As of early 2025 the company ran pilot hectares in Cà Mau (Mekong Delta) that doubled farmer incomes and lifted shrimp survival from 33% to 42%; post-harvest seaweed is processed into a feed additive that cut antibiotic/probiotic usage by 20%. Rongbient held roughly US$500K in pre-orders and was raising a US$500K pre-seed round to scale supply and processing.
   - People: Cuong Ha "CK" (Founder)

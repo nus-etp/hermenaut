@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/staffany/staffany.com",
+  "created_by": "write_scenarios@run 48488898340",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.17",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'EDGE Grant Singapore: 10 FAQs before choosing HR software' for StaffAny",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-10-0003",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-09-29",
+      "matched": [
+        "StaffAny"
+      ],
+      "source": "staffany.com",
+      "title": "EDGE Grant Singapore: 10 FAQs before choosing HR software",
+      "url": "https://staffany.com/blog/edge-grant-singapore-hr-software-faq"
+    },
+    "companies": {
+      "StaffAny": {
+        "description": "BLOCK71 Jakarta-listed Singapore HR-tech startup (founded by four NUS alumni) running a workforce-management app for hourly workers in F&B / retail — drag-and-drop rostering, time tracking, availability, payroll/accounting integration. ~100K+ shifts and ~700K hours tracked at the S$1M seed milestone; lead investor FreakOut Holdings; angels include ex-Zopim founders Lim Qing Ru, Kwok Yang Bin and Royston Tay plus Kenji Niwa."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-10",
+    "judge": "jev",
+    "judge_confidence": 0.72,
+    "kind": "judge_disagreement",
+    "run_id": "48488898340",
+    "source": "2026-12-10.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

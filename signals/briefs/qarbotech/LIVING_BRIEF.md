@@ -1,5 +1,5 @@
 # Qarbotech — LIVING BRIEF
-_Last updated: 2026-12-07 00:07 UTC_
+_Last updated: 2026-12-10 07:48 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -13,7 +13,7 @@ _Last material event: 2026-11-11 — Named Global Runner-Up in Environmental Sus
 - Founded: 2018
 - Stage / funding: Seed-stage; backed by 500 Global and EQT Foundation
 - Key people: Chor Chee Hoe (CEO and Co-Founder)
-- Identifiers: <https://www.linkedin.com/company/qarbotech>, <https://qarbotech.com>
+- Identifiers: https://www.linkedin.com/company/qarbotech, https://qarbotech.com
 
 ## Funding history
 - **2023-12-04** — Seed, US$700K — 500 Global; Temasek Foundation (grant), Khazanah Nasional Dana Impak (grant) — [technode.global](https://technode.global/2023/12/04/malaysian-agritech-startup-qarbotech-lands-700000-seed-funding/)
@@ -73,6 +73,7 @@ _Total disclosed: $2.2M._
   - Counterparties: Tokyo Governor Yuriko Koike (award presenter)
   - Numbers: ¥10 million (~US$62,000) Grand Prize; 800+ global applicants; 60+ countries represented
   - Quote: "We are not making the plant work extra hard. We are simply increasing its light energy usage. In regions like Southeast Asia, overcast weather and prolonged rainy seasons can reduce productivity by up to 40 per cent. Our technology bridges that gap." — Chor Chee Hoe, CEO and Co-Founder
+- **2026-03-13** — Qarbotech selected as Champion in Pioneering Sustainable Agriculture at AEF's JUMPSTARTER 2026 — [jumpstarter.hk](https://jumpstarter.hk/en/news/details/198)
 
 ## Open questions
 - Why do rice yields respond anywhere from 10% to 180%, and which agronomic variables does Qarbotech now believe explain the spread?

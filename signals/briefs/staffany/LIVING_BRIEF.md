@@ -1,5 +1,5 @@
 # StaffAny — LIVING BRIEF
-_Last updated: 2026-08-09 13:54 UTC_
+_Last updated: 2026-12-10 07:48 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -24,6 +24,11 @@ _Total disclosed: $0.7M._
 _none_
 
 ## Older signals
+- **2026-09-29** — StaffAny published a guide to Singapore's EDGE Grant (which replaced PSG, EDG, and MRA on 29 September 2026), positioning its HRMS Core and Schedule products as eligible for up to 50% grant support through SMEs Go Digital — [staffany.com](https://staffany.com/blog/edge-grant-singapore-hr-software-faq)
+  - Summary: StaffAny's blog covers the transition from PSG/EDG/MRA to the unified EDGE Grant, which opened for applications on 30 September 2026. The post positions StaffAny Schedule and StaffAny HRMS Core as pre-approved solutions eligible for up to 50% grant support under Enterprise Singapore's SMEs Go Digital programme, with software costs covered for up to 12 months (GST and maintenance excluded). The guide advises businesses to choose HR software based on the specific workflow problem they need to solve rather than grant availability alone.
+  - Counterparties: Enterprise Singapore (grant body), SMEs Go Digital (programme)
+  - Numbers: EDGE applications opened 30 September 2026; up to 50% grant support; software costs supported for up to 12 months; GST and maintenance excluded
+  - Quote: "Choosing software involves more than checking whether a grant is available. The system should fit how your team works, solve a clear problem and remain worthwhile at its full cost." — StaffAny
 - **2026-07-01** — In-depth founder profile: Janson Seah discusses StaffAny's founding journey, expansion from F&B into gyms/retail/healthcare, and vision of building a connected workforce on trust and transparency — [smebusinessreview.com](https://smebusinessreview.com/profiles/profile/ultimate-shift-work-management-software-janson-seah-co-founder-ceo-staffany)
   - Summary: SME Business Review published an extended interview with StaffAny co-founder and CEO Janson Seah, covering the company's origin story (NUS hackathons / Overseas College, 2017), early product validation through 100+ door-to-door interviews, and industry expansion from restaurants into gyms, retail, events, processing plants, and maintenance. Seah cites healthcare, hotels, and field services as next vertical targets.
   - People: Janson Seah (Co-Founder & CEO)
