@@ -1,16 +1,17 @@
 # Vibefam — LIVING BRIEF
-_Last updated: 2026-12-01 08:21 UTC_
+_Last updated: 2026-12-11 09:17 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Vibefam is a Singapore-based startup building an AI-powered operating system for fitness businesses, unifying scheduling, memberships, payments, customer engagement, and growth in a single platform used by more than 700 fitness locations and 500,000+ end users worldwide. A US$1M seed round in June 2026 led by a Singapore-based family office funds expansion into AI and embedded financial services, including the Vibe AI customer-engagement platform launching in July 2026.
+Vibefam is a Singapore-based startup building an AI-powered operating system for fitness businesses, unifying scheduling, memberships, payments, customer engagement, and growth in a single platform used by more than 700 fitness locations and 500,000+ end users worldwide. A US$1M seed round in June 2026 led by a Singapore-based family office funds expansion into AI and embedded financial services, including the Vibe AI customer-engagement platform launching in July 2026. The company has now secured a partnership with GXS Bank, expanding its embedded finance capabilities.
 
-_Last material event: 2026-06-18 — US$1M seed round led by a Singapore-based family office_
+_Last material event: 2026-12-11 — Announced a partnership with GXS Bank to expand embedded finance capabilities_
 
 ## Profile
 - Sector: AI / SaaS
 - Region: Singapore
 - Key people: Serene Lim (co-founder & CEO), Lim Chun Yong (co-founder), Lee Jia Yi (co-founder)
+- Identifiers: [vibefam.com](https://www.vibefam.com), [LinkedIn](https://www.linkedin.com/company/vibefam), [Crunchbase](https://www.crunchbase.com/organization/vibefam)
 
 ## Funding history
 _No disclosed funding._
@@ -25,7 +26,7 @@ _No disclosed funding._
   - People: Lim Chun Yong (Co-founder & CTO), Serene Lim (Co-founder & CEO), Lee Jia Yi (Co-founder & CPO)
   - Counterparties: Singapore-based family office (lead investor); Hustle Fund (earlier investor); Ignite Asia (earlier investor); NUS Venture Initiation Programme (S$10,000 grant); BLOCK71 Singapore (incubator)
   - Numbers: 700+ fitness locations; 500,000+ end users; US$1M June 2026 seed; S$10,000 NUS Venture Initiation Programme grant
-  - Quote: "We can use data already on the platform to offer financing these operators couldn’t otherwise access." — Lim Chun Yong, Co-founder & CTO, Vibefam
+  - Quote: "We can use data already on the platform to offer financing these operators couldn't otherwise access." — Lim Chun Yong, Co-founder & CTO, Vibefam
 - **2026-06-18** — Vibefam raised a US$1M seed round, led by an unnamed Singapore-based family office, to expand its AI-powered operating system for fitness businesses (700+ locations, 500K+ users) — [finance.yahoo.com](https://finance.yahoo.com/technology/ai/articles/vibefam-raises-us-1-million-080000605.html) (Also reported by: [prnewswire.com](https://www.prnewswire.com/news-releases/vibefam-raises-us1-million-to-build-an-ai-powered-operating-system-for-fitness-businesses-302800222.html), [vibefam.com](https://vibefam.com/vibefam-raises-usd1m-to-build-the-operating-system-for-fitness-studios/))
   - Summary: Vibefam, an AI-powered operating system for fitness businesses, completed a US$1M seed round led by a Singapore-based family office, with Hustle Fund and Ignite Asia among earlier backers. The platform serves 700+ fitness locations and 500,000+ end users across Pilates, yoga, strength and conditioning, dance, martial arts, and boutique fitness. Proceeds go to AI and embedded-finance expansion, including Vibe AI, a messaging-native customer-engagement platform launching July 2026.
   - People: Serene Lim (co-founder & CEO), Lim Chun Yong (co-founder), Lee Jia Yi (co-founder)

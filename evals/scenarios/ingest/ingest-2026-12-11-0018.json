@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/rextore/rextore.org",
+  "created_by": "write_scenarios@run 48744277762",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.22",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Christmas Together 2026' for Rextore",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-11-0018",
+  "input": {
+    "candidate": {
+      "description": "New page listed in the sitemap of Rextore's own website rextore.org (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "Rextore"
+      ],
+      "source": "rextore.org sitemap",
+      "title": "Christmas Together 2026",
+      "url": "https://rextore.org/projects/christmas-together-2026"
+    },
+    "companies": {
+      "Rextore": {
+        "description": "BLOCK71 Singapore-resident startup. Limited public-English information beyond the directory listing — drop unrelated 'Rextore' brand mentions unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-11",
+    "judge": "jev",
+    "judge_confidence": 0.98,
+    "kind": "judge_disagreement",
+    "run_id": "48744277762",
+    "source": "2026-12-11.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

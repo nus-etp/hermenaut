@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/tuc-thoi-service-corporation/apps.apple.com",
+  "created_by": "write_scenarios@run 48744277762",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.55",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Tài xế OnWheel 7.46 released on the App Store' for Tuc Thoi Service Corporation",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-11-0016",
+  "input": {
+    "candidate": {
+      "description": "Cải thiện hiệu năng ứng dụng",
+      "matched": [
+        "Tuc Thoi Service Corporation"
+      ],
+      "source": "Tuc Thoi Service Corporation",
+      "title": "Tài xế OnWheel 7.46 released on the App Store",
+      "url": "https://apps.apple.com/us/app/t%C3%A0i-x%E1%BA%BF-onwheel/id1546172032"
+    },
+    "companies": {
+      "Tuc Thoi Service Corporation": {
+        "description": "BLOCK71 Saigon-resident Vietnamese service-corporation startup. Limited public-English information beyond the directory listing — drop unrelated mentions unless the article explicitly references this BLOCK71 Saigon entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-11",
+    "judge": "jev",
+    "judge_confidence": 0.78,
+    "kind": "judge_disagreement",
+    "run_id": "48744277762",
+    "source": "2026-12-11.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

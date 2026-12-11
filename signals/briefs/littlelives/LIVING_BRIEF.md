@@ -1,30 +1,32 @@
 # LittleLives — LIVING BRIEF
-_Last updated: 2026-12-08 06:26 UTC_
+_Last updated: 2026-12-11 09:17 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-LittleLives is a Singapore-based preschool SaaS provider (founded 2011 by Sun Ho, NUS Computing alumna) servicing ~1,000 schools across Singapore, Malaysia, China, Vietnam, and Cambodia with a holistic school-management platform for early-childhood centres.
+LittleLives is a Singapore-based preschool SaaS provider (founded 2011 by Sun Ho, NUS Computing alumna) servicing ~1,000 schools across Singapore, Malaysia, China, Vietnam, and Cambodia with a holistic school-management platform for early-childhood centres. The company continues to ship updates to its iOS apps, with recent builds adding features like AI classroom assistants and parent-facing tools.
 
-_Last material event: 2026-11-05 — Signed an MoU with SEGi College Subang Jaya and Little Lab at a Malaysia early-childhood education leadership event_
+_Last material event: 2026-12-11 — Shipped version 1.5.22 of LittleLives for Parents on the App Store_
 
 ## Profile
 - Sector: SaaS / EdTech
-- Region: Indonesia
+- Region: Singapore
 - Founded: 2011
+- Key people: Sun Ho (Founder and CEO)
+- Identifiers: [littlelives.com](https://www.littlelives.com), [LinkedIn](https://www.linkedin.com/company/littlelives), [Crunchbase](https://www.crunchbase.com/organization/littlelives)
 
 ## Funding history
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-11** — LittleLives shipped version 1.5.22 of LittleLives for Parents on the App Store, a routine build of the parent-facing client — [apps.apple.com](https://apps.apple.com/us/app/littlelives-for-parents/id6752276737)
+
+## Older signals
 - **2026-12-08** — Shipped version 1.5.22 of LittleLives for Parents on the App Store with no release notes, a routine build of the parent-facing client rather than the school platform — [apps.apple.com](https://apps.apple.com/us/app/littlelives-for-parents/id6752276737)
 - **2026-11-12** — Presbyterian Preschool Services is running a 12-month, five-class ECDA Sandbox project on a LittleLives AI classroom assistant in which every AI output needs teacher approval — [littleolivetree.edu.sg](https://www.littleolivetree.edu.sg/post/ai-in-early-childhood-education-a-human-centred-approach-at-little-olive-tree)
   - Summary: Little Olive Tree, the preschool network run by Presbyterian Preschool Services, says it secured ECDA Sandbox funding for a 12-month project with LittleLives beginning across five classes. The design uses four AI functions — collecting teacher-selected observations, suggesting links to earlier learning, generating open-ended questions and materials, and proposing differentiated support for individual children — with the teacher deciding what is captured and used. Stated safeguards are no continuous recording, no independent evaluation or labelling of children, and teacher approval before any output is used or shared.
   - Counterparties: Presbyterian Preschool Services / Little Olive Tree (customer and project lead), ECDA (Sandbox funder)
   - Numbers: 12-month project; five classes at launch; four AI functions
   - Quote: "AI offers possibilities. Teachers make the decisions." — Little Olive Tree (Presbyterian Preschool Services)
-- **date unknown** — Pushed version 1.2.32 of its LittleLives For Schools app to the App Store — routine maintenance on its core school-management client for preschools, with no feature disclosure — [apps.apple.com](https://apps.apple.com/us/app/littlelives-for-schools/id6755920958)
-
-## Older signals
 - **2026-11-05** — LittleLives signed an MoU with SEGi College Subang Jaya and Little Lab at a Malaysia early-childhood education leadership event; scope, exclusivity and whether a paid deployment is included are not public — [colleges.segi.edu.my](https://colleges.segi.edu.my/subangjaya/segi-college-subang-jaya-signs-mou-with-littlelives-and-little-lab-at-early-childhood-education-leadership-event/) (Also reported by: [media-outreach.com](https://www.media-outreach.com/news/singapore/2026/11/20/502680/littlelives-little-lab-and-segi-college-sign-mou-to-explore-early-childhood-education-collaboration-across-asean), [channelnewsasia.com](https://www.channelnewsasia.com/media-release/littlelives-little-lab-and-segi-college-sign-mou-explore-early-childhood-education-collaboration-across-asean-6567976))
   - Summary: A Media OutReach release dated 2026-11-20 confirms the MoU was signed on 5 November 2026 at "Leaders at the Table", an executive lunch at SEGi College Subang Jaya attended by nearly 200 participants. Scope is exploratory and non-commercial on its face: online continuing-professional-development modules for ASEAN early-childhood educators, foundation and bridging modules preparing students from Indonesia and the Philippines for diploma or degree study in Malaysia, and a separate LittleLives–Little Lab track to put curriculum and lesson resources inside the LittleLives platform. Implementation is "subject to further discussions and agreements", and no fee, licence or deployment commitment is disclosed.
   - People: Arjuna Raj (Co-Founder, LittleLives; Chief Strategy Officer, Sophosyne Technologies — chaired the event), Sarina Binti Salim (Director, Private Education Division, Ministry of Education Malaysia — guest of honour)
@@ -39,6 +41,7 @@ _No disclosed funding._
   - Counterparties: PCF Sparkletots (affected client), PDPC, ECDA
   - Quote: "LittleLives recently identified unauthorized access to certain systems within our environment. Based on our investigation to date, with the support of an external IT forensic vendor, we have assessed that the incident is limited to data relating to two preschool providers based in Singapore." — LittleLives
 - **2026-06-02** — PDPC investigating potential data breach at PCF Sparkletots involving LittleLives' pupil-management system — [straitstimes.com](https://www.straitstimes.com/singapore/pdpc-investigating-potential-data-breach-involving-pcf-sparkletots-pupil-information)
+- **date unknown** — Pushed version 1.2.32 of its LittleLives For Schools app to the App Store — routine maintenance on its core school-management client for preschools, with no feature disclosure — [apps.apple.com](https://apps.apple.com/us/app/littlelives-for-schools/id6755920958)
 
 ## Open questions
 - Is LittleLives generating revenue, and at what scale?

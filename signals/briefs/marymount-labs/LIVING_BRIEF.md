@@ -1,11 +1,11 @@
 # Marymount Labs — LIVING BRIEF
-_Last updated: 2026-11-15 23:22 UTC_
+_Last updated: 2026-12-11 09:17 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Marymount Labs is a Singapore digital-health startup building 'Broadcast', an AI-powered WhatsApp engagement platform that automates patient outreach across smoking-cessation, Hospital@Home triage, and preventive-care campaigns. The Health Ministry named its WhatsApp Companion as a showcase project at the SUSS Geronpreneurship Innovation Festival, highlighting deployment with the Tzu-Chi Foundation at Active Ageing Centres.
+Marymount Labs is a Singapore digital-health startup building 'Broadcast', an AI-powered WhatsApp engagement platform that automates patient outreach across smoking-cessation, Hospital@Home triage, and preventive-care campaigns. The Health Ministry named its WhatsApp Companion as a showcase project at the SUSS Geronpreneurship Innovation Festival, highlighting deployment with the Tzu-Chi Foundation at Active Ageing Centres. The company continues to expand its WhatsApp Companion capabilities, with new features and integrations.
 
-_Last material event: 2026-08-26 — Health Minister Ong Ye Kung names Marymount Labs' AI-powered WhatsApp Companion as a showcase project at SUSS Geronpreneurship Innovation Festival keynote_
+_Last material event: 2026-12-11 — Extended its WhatsApp Companion platform with new features_
 
 ## Profile
 - Sector: Digital health
@@ -18,7 +18,6 @@ _Last material event: 2026-08-26 — Health Minister Ong Ye Kung names Marymount
 _No disclosed funding._
 
 ## Recent signals
-_none_
 
 ## Older signals
 - **2026-10-01** — The Peak's feature on Singapore's longevity economy profiles Marymount Labs as a maker of "AI-powered care workers" pitched at expanding care capacity without matching headcount growth, one of 10 startups in SUSS Entrepreneurship's ELDEX Asia 2026 cohort — [thepeakmagazine.com.sg](https://www.thepeakmagazine.com.sg/lifestyle/eldex-asia-2026-suss)

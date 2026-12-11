@@ -1,11 +1,11 @@
 # StaffAny — LIVING BRIEF
-_Last updated: 2026-12-10 07:48 UTC_
+_Last updated: 2026-12-11 09:17 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-StaffAny is a Singapore-headquartered HR-tech startup building a workforce management SaaS for hourly workers in F&B, retail, and hospitality. Founded by four NUS alumni, it raised a US$3.4M Series A led by GGV Capital in 2022 on top of a S$1M seed from FreakOut Holdings, and by 2021 operated across seven countries while tracking over 700K hours through its scheduling, attendance, and payroll platform. It continues to expand from its F&B base into healthcare and field services across Southeast Asia.
+StaffAny is a Singapore-headquartered HR-tech startup building a workforce management SaaS for hourly workers in F&B, retail, and hospitality. Founded by four NUS alumni, it raised a US$3.4M Series A led by GGV Capital in 2022 on top of a S$1M seed from FreakOut Holdings, and by 2021 operated across seven countries while tracking over 700K hours through its scheduling, attendance, and payroll platform. It continues to expand from its F&B base into healthcare and field services across Southeast Asia. The company continues to ship updates to its iOS app, with recent builds adding features like scheduling and payroll tools.
 
-_Last material event: 2022-01-21 — US$3.4M Series A led by GGV Capital_
+_Last material event: 2026-12-11 — Shipped version 1.0.15 of StaffAny iOS app_
 
 ## Profile
 - Sector: SaaS
@@ -13,7 +13,7 @@ _Last material event: 2022-01-21 — US$3.4M Series A led by GGV Capital_
 - Founded: ~2017
 - Stage / funding: Seed (S$1M, 2020); Series A (US$3.4M, 2022)
 - Key people: Janson Seah (Co-Founder & CEO)
-- Identifiers: [staffany.com](https://www.staffany.com/)
+- Identifiers: [staffany.com](https://www.staffany.com/), [LinkedIn](https://www.linkedin.com/company/staffany), [Crunchbase](https://www.crunchbase.com/organization/staffany)
 
 ## Funding history
 - **2020-08-01** — Seed, S$1M — FreakOut Holdings; Kenji Niwa, Lim Qing Ru, Kwok Yang Bin, Royston Tay — [vulcanpost.com](https://vulcanpost.com/672619/staffany-singapore-seed-funding/)
@@ -21,9 +21,10 @@ _Last material event: 2022-01-21 — US$3.4M Series A led by GGV Capital_
 _Total disclosed: $0.7M._
 
 ## Recent signals
-_none_
+- **2026-12-11** — StaffAny shipped version 1.0.15 of its iOS app, a routine App Store build with no feature detail in the listing — [apps.apple.com](https://apps.apple.com/us/app/staffany-workforce-management/id1560099589)
 
 ## Older signals
+- **2026-11-10** — StaffAny shipped version 1.0.14 of its iOS app, a routine App Store build with no feature detail in the listing — [apps.apple.com](https://apps.apple.com/us/app/staffany-workforce-management/id1560099589)
 - **2026-09-29** — StaffAny published a guide to Singapore's EDGE Grant (which replaced PSG, EDG, and MRA on 29 September 2026), positioning its HRMS Core and Schedule products as eligible for up to 50% grant support through SMEs Go Digital — [staffany.com](https://staffany.com/blog/edge-grant-singapore-hr-software-faq)
   - Summary: StaffAny's blog covers the transition from PSG/EDG/MRA to the unified EDGE Grant, which opened for applications on 30 September 2026. The post positions StaffAny Schedule and StaffAny HRMS Core as pre-approved solutions eligible for up to 50% grant support under Enterprise Singapore's SMEs Go Digital programme, with software costs covered for up to 12 months (GST and maintenance excluded). The guide advises businesses to choose HR software based on the specific workflow problem they need to solve rather than grant availability alone.
   - Counterparties: Enterprise Singapore (grant body), SMEs Go Digital (programme)

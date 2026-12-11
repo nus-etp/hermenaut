@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/dconstruct-robotics/dconstruct.ai",
+  "created_by": "write_scenarios@run 48744277762",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.47",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Part Time Finance And Governance Executive Usa' for dConstruct Robotics",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-11-0012",
+  "input": {
+    "candidate": {
+      "description": "New page listed in the sitemap of dConstruct Robotics's own website dconstruct.ai (lastmod 2026-12-10). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "dConstruct Robotics"
+      ],
+      "source": "dconstruct.ai sitemap",
+      "title": "Part Time Finance And Governance Executive Usa",
+      "url": "https://www.dconstruct.ai/job-post/part-time-finance-and-governance-executive-usa"
+    },
+    "companies": {
+      "dConstruct Robotics": {
+        "description": "BLOCK71 Silicon Valley-listed Singapore deep-tech robotics startup building SLAM-based autonomous navigation and 3D digital-twin systems for construction, defense and logistics (d.ASH platform, d.ASH Nav self-driving stack, d.ASH Xplorer 3D mapping). Founded 2021 by Chinn Hwa Lim; signed MOU with Foxconn on SLAM/AMR manufacturing. Generic 'construct' wording — drop items about unrelated construction software or DIY robotics kits."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-11",
+    "judge": "jev",
+    "judge_confidence": 0.92,
+    "kind": "judge_disagreement",
+    "run_id": "48744277762",
+    "source": "2026-12-11.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

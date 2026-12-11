@@ -24,11 +24,11 @@ _Total disclosed: $22.2M._
 
 ## Recent signals
 - **2026-11-23** — Trademark 'TRIPLE ALPHA' (class 9, 42) registered with IPOS — [data.gov.sg](https://data.gov.sg/api/action/datastore_search?resource_id=d_6145acb2130bf781165258e76a584383&filters=%7B%22applicationNumber%22%3A%2240202428374P%22%7D)
+
+## Older signals
 - **2026-11-10** — QubitWire analysed Horizon's Q3 2026 results: a $33M net profit entirely from warrant remeasurement charges, with zero revenue and management confirming no plan to call or retire the warrants — [qubitwire.com](https://qubitwire.com/articles/horizon-q3-2026-profit-without-revenue-warrants)
   - Summary: QubitWire's analysis of Horizon Quantum's Q3 2026 earnings found the company reported a $33M net profit entirely driven by non-cash warrant remeasurement charges — the company had zero revenue and a continuing operating loss. Management confirmed there are no plans to call or retire the outstanding warrants, meaning the non-cash remeasurement charges will continue to distort reported net income in future quarters. The article frames the warrant overhang as the dominant financial story for the Nasdaq-listed company, with the $33M "profit" being an accounting artefact rather than operational performance.
   - Numbers: $33M net profit (entirely from warrant remeasurement); zero revenue; continuing operating loss
-
-## Older signals
 - **2026-11-09** — Announced successful pulse-level integration of Triple Alpha with OQC's 32-qubit Toshiko superconducting QPU, enabling hardware characterization (T1, T2) and gate calibration within a unified programming environment — [investors.horizonquantum.com](https://investors.horizonquantum.com/news-releases/news-release-details/horizon-quantum-and-oqc-announce-successful-pulse-level)
   - Summary: Horizon Quantum and OQC announced the integration of OQC's QPU with Triple Alpha, giving users pulse-level control over OQC's 32-qubit Toshiko device. The integration lets developers perform hardware characterization — measuring qubit relaxation (T1) and phase coherence (T2) — and execute gate calibration procedures within the same environment used for application development. Horizon's team demonstrated both characterization and a high-level quantum program running on Toshiko. The collaboration shows Triple Alpha can support hardware-level workflows on third-party QPUs, not just Horizon's own Ember-1 testbed, potentially streamlining workflows that would otherwise require separate tools.
   - People: Dr. Joe Fitzsimons (CEO, Horizon Quantum)

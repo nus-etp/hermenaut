@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/staffany/apps.apple.com",
+  "created_by": "write_scenarios@run 48744277762",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.5",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'StaffAny Employee Scheduling 1.178.0 released on the App Store' for StaffAny",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-11-0013",
+  "input": {
+    "candidate": {
+      "description": "minor changes and bug fixes",
+      "matched": [
+        "StaffAny"
+      ],
+      "source": "StaffAny",
+      "title": "StaffAny Employee Scheduling 1.178.0 released on the App Store",
+      "url": "https://apps.apple.com/us/app/staffany-employee-scheduling/id1360658903"
+    },
+    "companies": {
+      "StaffAny": {
+        "description": "BLOCK71 Jakarta-listed Singapore HR-tech startup (founded by four NUS alumni) running a workforce-management app for hourly workers in F&B / retail — drag-and-drop rostering, time tracking, availability, payroll/accounting integration. ~100K+ shifts and ~700K hours tracked at the S$1M seed milestone; lead investor FreakOut Holdings; angels include ex-Zopim founders Lim Qing Ru, Kwok Yang Bin and Royston Tay plus Kenji Niwa."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-11",
+    "judge": "jev",
+    "judge_confidence": 0.96,
+    "kind": "judge_disagreement",
+    "run_id": "48744277762",
+    "source": "2026-12-11.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

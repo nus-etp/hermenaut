@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/uhoo/apps.apple.com",
+  "created_by": "write_scenarios@run 48744277762",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.79",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'uHoo Business 13.1.1 released on the App Store' for uHoo",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-11-0017",
+  "input": {
+    "candidate": {
+      "description": "Improvements on Japanese translation",
+      "matched": [
+        "uHoo"
+      ],
+      "source": "uHoo",
+      "title": "uHoo Business 13.1.1 released on the App Store",
+      "url": "https://apps.apple.com/us/app/uhoo-business/id1228009134"
+    },
+    "companies": {
+      "uHoo": {
+        "description": "BLOCK71 Japan portfolio startup. Drop unrelated companies sharing the same name."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-11",
+    "judge": "jev",
+    "judge_confidence": 0.9,
+    "kind": "judge_disagreement",
+    "run_id": "48744277762",
+    "source": "2026-12-11.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

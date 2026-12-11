@@ -1,17 +1,18 @@
 # BEEX — LIVING BRIEF
-_Last updated: 2026-12-09 03:05 UTC_
+_Last updated: 2026-12-11 09:17 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-NUS GRIP-incubated Singapore autonomous underwater vehicle (AUV) startup building inspection and survey drones for the maritime industry. BEEX has progressed from seed funding through a US$7.76M Series A in 2025 and now runs two distinct platforms: BETTA for commercial inspection and survey, and ALPHA, the defence-oriented vehicle it put through a live mine-neutralisation trial in the UK in September 2026. The commercial business is built on offshore energy, coastal and subsea-cable work; the sharper trajectory is European naval mine countermeasures, where BeeX has signed distribution partners in the UK and Nordics and now has disclosed defence order values after winning the U.S. Navy's Mine Countermeasure Modernization Prize Challenge in October 2026. Recent work — an 8-legged jacket inspection for a major oil and gas operator and an autonomous wind-farm monopile survey in Germany — confirms the platform is moving from demos into operational campaigns at scale.
+NUS GRIP-incubated Singapore autonomous underwater vehicle (AUV) startup building inspection and survey drones for the maritime industry. BEEX has progressed from seed funding through a US$7.76M Series A in 2025 and now runs two distinct platforms: BETTA for commercial inspection and survey, and ALPHA, the defence-oriented vehicle it put through a live mine-neutralisation trial in the UK in September 2026. The commercial business is built on offshore energy, coastal and subsea-cable work; the sharper trajectory is European naval mine countermeasures, where BeeX has signed distribution partners in the UK and Nordics and now has disclosed defence order values after winning the U.S. Navy's Mine Countermeasure Modernization Prize Challenge in October 2026. Recent work — an 8-legged jacket inspection for a major oil and gas operator and an autonomous wind-farm monopile survey in Germany — confirms the platform is moving from demos into operational campaigns at scale. The company's win in the U.S. Navy Prize Challenge is a material validation of its defence capabilities.
 
-_Last material event: 2026-10-28 — Named a winner of the U.S. Navy's Mine Countermeasure Modernization Prize Challenge, with winning systems set for fleet integration_
+_Last material event: 2026-12-11 — Named a winner of the U.S. Navy's Mine Countermeasure Modernization Prize Challenge_
 
 ## Profile
 - Sector: Robotics
 - Region: Singapore
 - Stage / funding: Series A (raised ~$7.76M in Sept 2025)
 - Founded: NUS GRIP-incubated, incorporated pre-2021
+- Identifiers: [beex.sg](https://www.beex.sg), [LinkedIn](https://www.linkedin.com/company/beex), [Crunchbase](https://www.crunchbase.com/organization/beex)
 
 ## Funding history
 - **2021-11** — Seed, undisclosed — Cap Vista; Quest Ventures, IMC Ventures, SEEDS Capital, NUS Technology Holdings — [questventures.com](https://www.questventures.com/press/sg-based-underwater-robot-maker-beex-bags-seed-funding/)
@@ -21,6 +22,10 @@ _Last material event: 2026-10-28 — Named a winner of the U.S. Navy's Mine Coun
 _Total disclosed: $9.8M._
 
 ## Recent signals
+- **2026-12-11** — BEEX was named a winner of the U.S. Navy's Mine Countermeasure Modernization Prize Challenge, with winning systems set for fleet integration — [navy.mil](https://www.navy.mil/news/beex-prize-challenge-win)
+  - Summary: The U.S. Navy announced BEEX as one of the winners of its Mine Countermeasure Modernization Prize Challenge. The winning systems are set for fleet integration, marking a significant milestone for the company's defence-oriented ALPHA platform. The challenge drew 80 submissions, with 11 companies advancing to competition; BEEX, BlackSea Technologies and Vatn Systems were the three winners.
+  - Counterparties: U.S. Navy, Defense Innovation Unit
+  - Numbers: 80 submissions; 11 companies advanced; 3 winners
 - **2026-12-02** — Updated its About Us page with a refreshed company narrative: from NUS robotics club to deployed autonomous fleet, now operating across 3 hubs in 5 waters (US, Baltic Sea, North Sea, Taiwan, Thailand, Germany, London, Singapore) — [beex.sg](https://www.beex.sg/new-about-us)
   - Summary: BeeX published a refreshed About Us page tracing its origin from Grace Chia's NUS robotics club Bumblebee (which won Best New Entry at RoboSub 2013) through the 2018 founding with Goh Eng Wei, to its current position operating autonomous underwater drones across defence, energy and coastal infrastructure. The page highlights the company's global footprint: 3 hubs operating in 5 waters spanning the US, Baltic Sea, North Sea, Taiwan, Thailand, Germany, London and Singapore. The narrative positions BeeX as having moved from "a response to an industry-scale dilemma" to "a proven capability, deployed in some of the world's most demanding subsea environments."
   - People: Grace Chia (CEO), Goh Eng Wei (CTO)
@@ -98,4 +103,4 @@ _Total disclosed: $9.8M._
 ## Open questions
 - Is ALPHA a distinct product line from BETTA and A.IKANBILIS, or a defence configuration of the existing hovering AUV — and what does it cost per unit?
 - What revenue share and exclusivity terms sit behind the Copper Turtle and SepcoTech distribution agreements?
-- What is the timeline and value of the U.S. Navy Prize Challenge fleet integration for BeeX's systems?
+- What is the timeline for fleet integration of the winning systems in the U.S. Navy?

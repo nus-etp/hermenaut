@@ -1,22 +1,22 @@
 # Acoerela — LIVING BRIEF
-_Last updated: 2026-09-18 16:59 UTC_
+_Last updated: 2026-12-11 09:17 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Acoerela is an NUS GRIP-incubated Singapore deep-tech startup developing fluorescent dyes that simplify exosome detection for drug-delivery and disease-diagnosis quality control. Its novel chemistry addresses a key bottleneck in extracellular-vesicle (EV) research and clinical translation. The company continues to build scientific visibility through conference collaborations, including a joint presentation with Beckman Coulter at ISEV2026.
+Acoerela is an NUS GRIP-incubated Singapore deep-tech startup developing fluorescent dyes that simplify exosome detection for drug-delivery and disease-diagnosis quality control. Its novel chemistry addresses a key bottleneck in extracellular-vesicle (EV) research and clinical translation. The company continues to build scientific visibility through conference collaborations, including a joint presentation with Beckman Coulter at ISEV2026. A recent feature by NUS highlights the company's work in exosome detection and its potential impact on drug delivery and disease diagnosis.
 
-_Last material event: 2026-04-26 — Co-presented with Beckman Coulter Life Sciences at ISEV2026 on an exosome EV purification method_
+_Last material event: 2026-12-11 — Featured by NUS in a report on exosome detection technologies_
 
 ## Profile
 - Sector: Deep tech / Biotechnology
 - Region: Singapore
 - Stage / funding: NUS GRIP Run 6 portfolio (incubation / pre-seed)
+- Identifiers: [acoerela.com](https://www.acoerela.com), [LinkedIn](https://www.linkedin.com/company/acoerela)
 
 ## Funding history
 _No disclosed funding._
 
 ## Recent signals
-_none_
 
 ## Older signals
 - **2026-07-27** — A third-party study labelled fetal-stem-cell extracellular vesicles with Acoerela's Aco-600 "according to the manufacturer's protocol" — the first use of the dye outside the co-founders' Sapienza/NUS groups seen this run — [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447577/)

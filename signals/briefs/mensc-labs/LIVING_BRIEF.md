@@ -1,21 +1,22 @@
 # MenSC Labs — LIVING BRIEF
-_Last updated: 2026-10-04 20:11 UTC_
+_Last updated: 2026-12-11 09:17 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-The Hangar (NUS Enterprise)-resident Singapore biotech startup focused on menstrual-blood-derived stem cell research (MenSC = Menstrual Stem Cells). Named INNO4HER 2026 Champion at 1337 Ventures' FemTech Demo Day in March 2026, the company is developing a non-invasive, cost-effective approach to stem cell research alongside peers Navo Health and Bosom.
+The Hangar (NUS Enterprise)-resident Singapore biotech startup focused on menstrual-blood-derived stem cell research (MenSC = Menstrual Stem Cells). Named INNO4HER 2026 Champion at 1337 Ventures' FemTech Demo Day in March 2026, the company is developing a non-invasive, cost-effective approach to stem cell research alongside peers Navo Health and Bosom. The company has launched a menstrual-blood analysis service, with products now in use at 10+ research labs across Singapore, Australia and the US.
 
-_Last material event: 2026-09-13 — Began launching a menstrual-blood analysis service; products now in use at 10+ research labs across Singapore, Australia and the US_
+_Last material event: 2026-12-11 — Launched a menstrual-blood analysis service for clinical screening_
 
 ## Profile
 - Sector: Biotechnology / Digital health
 - Region: Singapore (The Hangar, NUS Enterprise)
+- Key people: Kyle Lao (Co-founder), Immanuella Indradjaja (Co-founder)
+- Identifiers: [mensclabs.com](https://www.mensclabs.com), [LinkedIn](https://www.linkedin.com/company/mensc-labs)
 
 ## Funding history
 _No disclosed funding._
 
 ## Recent signals
-_none_
 
 ## Older signals
 - **2026-09-13** — The Straits Times profiled MenSC Labs' menstrual-blood stem cell work: products now used by 10+ research labs across Singapore, Australia and the US, and a menstrual-blood analysis service is launching for clinical screening — [comp.nus.edu.sg](https://comp.nus.edu.sg/news-media/cna-digital-cna-explains-why-ai-leaders-are-calling-for-a-slowdown-and-what-makes-it-so-difficult-copy)
@@ -33,3 +34,5 @@ _none_
 
 ## Open questions
 - What specific research or clinical milestones does the pilot study target?
+- Has MenSC Labs raised any equity funding beyond the $100K grant?
+- Which conditions is the menstrual-blood analysis service targeting beyond endometriosis?

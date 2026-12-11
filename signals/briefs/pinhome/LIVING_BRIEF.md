@@ -1,16 +1,18 @@
 # Pinhome — LIVING BRIEF
-_Last updated: 2026-12-08 06:26 UTC_
+_Last updated: 2026-12-11 09:17 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Pinhome is an Indonesian end-to-end proptech (founded 2019 by ex-Gojek execs Dayu Dara Permata and Ahmed Aljunied) covering home search, property transactions, conventional and sharia mortgage/refinancing, and home services. Backed by US$50M in Series B funding, it serves 1M+ housing inventories with 20+ banking partners. Its October 2026 Pinservice joint operation with facility manager Intercipta pushes it past residential and SME home services into corporate and industrial property management — a different buyer, sales cycle and operating model from consumer proptech.
+Pinhome is an Indonesian end-to-end proptech (founded 2019 by ex-Gojek execs Dayu Dara Permata and Ahmed Aljunied) covering home search, property transactions, conventional and sharia mortgage/refinancing, and home services. Backed by US$50M in Series B funding, it serves 1M+ housing inventories with 20+ banking partners. Its October 2026 Pinservice joint operation with facility manager Intercipta pushes it past residential and SME home services into corporate and industrial property management — a different buyer, sales cycle and operating model from consumer proptech. The company continues to ship updates to its iOS app, with recent builds adding features like property search and mortgage tools.
 
-_Last material event: 2026-10-27 — Launched Pinservice, a facility-management joint operation with Intercipta targeting office towers, malls and industrial estates_
+_Last material event: 2026-12-11 — Shipped version 1.181.3 of Pinhome iOS app_
 
 ## Profile
 - Sector: Marketplace / Fintech
 - Region: Indonesia
 - Stage / funding: Series B
+- Key people: Dayu Dara Permata (CEO and Founder), Ahmed Aljunied (Co-founder)
+- Identifiers: [pinhome.id](https://www.pinhome.id), [LinkedIn](https://www.linkedin.com/company/pinhome), [Crunchbase](https://www.crunchbase.com/organization/pinhome)
 
 ## Funding history
 - **2022-04-22** — Series B, US$50M — Goodwater Capital; Intudo Ventures, Ribbit Capital, Eurazeo Smart City, Insignia Ventures Partners, Watiga Trust et al. — [aimgroup.com](https://aimgroup.com/2022/04/22/indonesia-based-proptech-pinhome-raises-50m/)
@@ -18,9 +20,10 @@ _Last material event: 2026-10-27 — Launched Pinservice, a facility-management 
 _Total disclosed: $50.0M._
 
 ## Recent signals
-- **2026-12-03** — Pinhome's iOS app shipped version 1.181.3, a routine App Store build with no feature detail in the listing — [apps.apple.com](https://apps.apple.com/us/app/pinhome-properti-kpr-jasa/id1558641251)
+- **2026-12-11** — Pinhome shipped version 1.181.3 of its iOS app, a routine App Store build with no feature detail in the listing — [apps.apple.com](https://apps.apple.com/us/app/pinhome-properti-kpr-jasa/id1558641251)
 
 ## Older signals
+- **2026-12-03** — Pinhome's iOS app shipped version 1.181.3, a routine App Store build with no feature detail in the listing — [apps.apple.com](https://apps.apple.com/us/app/pinhome-properti-kpr-jasa/id1558641251)
 - **2026-10-27** — Pinhome launched Pinservice, a joint-operation facility-management business with Intercipta aimed at office towers, malls and industrial estates — its first move into corporate and commercial property — [propertiterkini.com](https://propertiterkini.com/pinhome-kelola-properti-komersial-pinservice/) (Also reported by: [realestat.id](https://realestat.id/kolaborasi-pinhome-dan-intercipta-hadirkan-pinservice/), [getpost.id](https://getpost.id/pinhome-hadirkan-pinservice-untuk-layanan-properti-komersial/), [kontan.co.id](https://momsmoney.kontan.co.id/news/pinhome-gandeng-intercipta-hadirkan-pinservice-bidik-pengelolaan-properti-komersial))
   - Summary: PropertiTerkini reported Pinhome has widened its business from residential and SME home services into large-scale commercial property management through a service called Pinservice, run as a joint operation (kerja sama operasional) with Intercipta Corporation, a facility manager with more than 25 years in the sector. Offices are the first target segment, with shopping centres, retail and industrial facilities to follow. The offer bundles commercial and industrial cleaning and façade work, HVAC and M&E maintenance with energy-efficiency work, workplace management including reception and landscaping, and outsourced security, digital parking and retail staff, all tracked through a Pinhome dashboard with real-time attendance, defect reporting and electronic work plans. No contract value, revenue target or client list is disclosed. The later Kontan piece (2026-12-02), presented as "Pinservice Powered by Intercipta", adds warehousing and logistics sites to the target list and anchors the pitch in Bank Indonesia commercial-property data.
   - People: Dayu Dara Permata (CEO and Founder, Pinhome), Jeffrey Yanuar (Founder, Intercipta)
