@@ -25,6 +25,7 @@ _No disclosed funding._
 - **2026-12-10** — Three roles opened: Senior AI Engineer, Data Scientist (Life Sciences), and Head of Commercial (APAC) → balanced hiring across product and commercial, suggesting both build-out and regional expansion — [patsnap.com](https://www.patsnap.com/careers)
 
 ## Older signals
+_none_
 
 ## Open questions
 - What is the revenue model for Patsnap — subscription, per-search, enterprise licensing?

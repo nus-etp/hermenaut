@@ -1,0 +1,313 @@
+{
+  "candidates": [
+    {
+      "company": "Dana",
+      "dedup_key": "https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/",
+      "description": "Insider Brief The National Academy of Inventors has elected Infleqtion founder and chief science officer Dr. Dana Anderson to its 2026 Class of Fellows. Anderson was recognised for patented inventions, including a compact chamber design for trapping and controlling ultracold atoms that helped move the technology beyond laboratory settings. His work has contributed to the [&#8230;]",
+      "headline": "Infleqtion Founder Dana Anderson Elected to National Academy of Inventors",
+      "link": "https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/",
+      "pubDate": "Fri, 11 Dec 2026 15:04:32 +0000",
+      "source": "The Quantum Insider",
+      "source_kind": "firehose"
+    },
+    {
+      "company": "Ailytics",
+      "dedup_key": "appstore://6776461923/1.6.6",
+      "description": "We're excited to introduce the AGo, Ailyssa mobile app, which provides real-time updates and site reconciliation. Ago brings core Ailyssa experience to iOS, giving your team on-the-ground access to the same platform they use on the web. We have improved the app stability and performance in this version (1.6.6).",
+      "headline": "Ailyssa Go 1.6.6 released on the App Store",
+      "link": "https://apps.apple.com/us/app/ailyssa-go/id6776461923",
+      "pubDate": "2026-12-11",
+      "source": "Ailytics \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/emmc-vs-ufs-vs-ssd/",
+      "description": "",
+      "headline": "eMMC vs UFS vs SSD: The Industrial Comparison",
+      "link": "https://www.flexxon.com/emmc-vs-ufs-vs-ssd/",
+      "pre_extracted": false,
+      "pubDate": "January 16, 2026",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/nand-flash-explained/",
+      "description": "",
+      "headline": "NAND Flash Explained: SLC, MLC, TLC, QLC, and pSLC for Industrial Designers",
+      "link": "https://www.flexxon.com/nand-flash-explained/",
+      "pre_extracted": false,
+      "pubDate": "January 7, 2026",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/industrial-flash-selection-guide/",
+      "description": "",
+      "headline": "Industrial SD, eMMC, and USB Flash: A Selection Guide",
+      "link": "https://www.flexxon.com/industrial-flash-selection-guide/",
+      "pre_extracted": false,
+      "pubDate": "December 15, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/is-worm-storage-still-relevant/",
+      "description": "",
+      "headline": "Is WORM Storage Still Relevant? Securing Data in the Age of Cloud, AI & Cybersecurity",
+      "link": "https://www.flexxon.com/is-worm-storage-still-relevant/",
+      "pre_extracted": false,
+      "pubDate": "November 11, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/bvlos-drone-operations-securing-mission-critical-data-with-x-mask-pro-industrial-grade-encrypted-memory-cards/",
+      "description": "",
+      "headline": "BVLOS Drone Operations: Securing Mission-Critical Data with X-Mask Pro Industrial-Grade Encrypted Memory Cards",
+      "link": "https://www.flexxon.com/bvlos-drone-operations-securing-mission-critical-data-with-x-mask-pro-industrial-grade-encrypted-memory-cards/",
+      "pre_extracted": false,
+      "pubDate": "October 21, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/how-flexxons-static-memory-solutions-help-financial-institutions-achieve-eu-dora-compliance-and-strengthen-resilience/",
+      "description": "",
+      "headline": "How Flexxon\u2019s Static Memory Solutions Help Financial Institutions Achieve EU DORA Compliance and Strengthen Resilience",
+      "link": "https://www.flexxon.com/how-flexxons-static-memory-solutions-help-financial-institutions-achieve-eu-dora-compliance-and-strengthen-resilience/",
+      "pre_extracted": false,
+      "pubDate": "October 19, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/best-emmc-storage-guide/",
+      "description": "",
+      "headline": "Choosing the Right eMMC Storage for IoT, Automotive & Industrial Use | Flexxon",
+      "link": "https://www.flexxon.com/best-emmc-storage-guide/",
+      "pre_extracted": false,
+      "pubDate": "September 9, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/sg-100-women-in-tech-list-2025-celebrating-our-ip-champion-may-chng/",
+      "description": "",
+      "headline": "SG 100 Women in Tech List 2025: Celebrating Our IP Champion, May Chng",
+      "link": "https://www.flexxon.com/sg-100-women-in-tech-list-2025-celebrating-our-ip-champion-may-chng/",
+      "pre_extracted": false,
+      "pubDate": "September 1, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Connectingdna Global",
+      "dedup_key": "https://connectingdna.com/my/bio-profile-kit/zh/",
+      "description": "Page updated in the sitemap of Connectingdna Global's own website connectingdna.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Zh",
+      "link": "https://connectingdna.com/my/bio-profile-kit/zh/",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "source": "connectingdna.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Connectingdna Global",
+      "dedup_key": "https://connectingdna.com/my/bio-profile-kit/ms/",
+      "description": "Page updated in the sitemap of Connectingdna Global's own website connectingdna.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Ms",
+      "link": "https://connectingdna.com/my/bio-profile-kit/ms/",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "source": "connectingdna.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Connectingdna Global",
+      "dedup_key": "https://connectingdna.com/my/bio-profile-kit/",
+      "description": "Page updated in the sitemap of Connectingdna Global's own website connectingdna.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Bio Profile Kit",
+      "link": "https://connectingdna.com/my/bio-profile-kit/",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "source": "connectingdna.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Constructor.io",
+      "dedup_key": "https://constructor.com/solutions/offsite-discovery",
+      "description": "New page listed in the sitemap of Constructor.io's own website constructor.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Offsite Discovery",
+      "link": "https://constructor.com/solutions/offsite-discovery",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "source": "constructor.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Constructor.io",
+      "dedup_key": "https://constructor.com/solutions/furniture-and-home-goods-ecommerce-search-and-product-discovery",
+      "description": "Page updated in the sitemap of Constructor.io's own website constructor.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Furniture And Home Goods Ecommerce Search And Product Discovery",
+      "link": "https://constructor.com/solutions/furniture-and-home-goods-ecommerce-search-and-product-discovery",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "source": "constructor.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Constructor.io",
+      "dedup_key": "https://constructor.com/solutions/department-and-general-merchandise-ecommerce-search-and-product-discovery",
+      "description": "Page updated in the sitemap of Constructor.io's own website constructor.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Department And General Merchandise Ecommerce Search And Product Discovery",
+      "link": "https://constructor.com/solutions/department-and-general-merchandise-ecommerce-search-and-product-discovery",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "source": "constructor.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Constructor.io",
+      "dedup_key": "https://constructor.com/blog/how-personalization-engines-enhance-customer-experience",
+      "description": "Page updated in the sitemap of Constructor.io's own website constructor.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How Personalization Engines Enhance Customer Experience",
+      "link": "https://constructor.com/blog/how-personalization-engines-enhance-customer-experience",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "source": "constructor.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Constructor.io",
+      "dedup_key": "https://constructor.com/blog/25-use-cases-for-ai-in-ecommerce",
+      "description": "Page updated in the sitemap of Constructor.io's own website constructor.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "25 Use Cases For Ai In Ecommerce",
+      "link": "https://constructor.com/blog/25-use-cases-for-ai-in-ecommerce",
+      "pubDate": "2026-12-11T00:00:00+00:00",
+      "source": "constructor.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/sg/blog/how-qapita-helped-nium-navigate-esop-modifications",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How Qapita Helped Nium Navigate Esop Modifications",
+      "link": "https://www.qapita.com/sg/blog/how-qapita-helped-nium-navigate-esop-modifications",
+      "pubDate": "2026-12-11T15:30:38+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/sg/blog/driving-innovation-in-indonesias-tech-ecosystem",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Driving Innovation In Indonesias Tech Ecosystem",
+      "link": "https://www.qapita.com/sg/blog/driving-innovation-in-indonesias-tech-ecosystem",
+      "pubDate": "2026-12-11T15:30:38+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/in/blog/why-digitizing-esops-is-a-must-for-companies",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Why Digitizing Esops Is A Must For Companies",
+      "link": "https://www.qapita.com/in/blog/why-digitizing-esops-is-a-must-for-companies",
+      "pubDate": "2026-12-11T15:30:38+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/in/blog/why-cap-tables-hard-to-manage-in-spreadsheets",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-11). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Why Cap Tables Hard To Manage In Spreadsheets",
+      "link": "https://www.qapita.com/in/blog/why-cap-tables-hard-to-manage-in-spreadsheets",
+      "pubDate": "2026-12-11T15:30:38+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "StaffAny",
+      "dedup_key": "https://www.staffany.com/payroll-software-singapore/",
+      "description": "Page updated in the sitemap of StaffAny's own website staffany.com (lastmod 2026-12-08). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Payroll Software Singapore",
+      "link": "https://www.staffany.com/payroll-software-singapore/",
+      "pubDate": "2026-12-08T00:00:00+00:00",
+      "source": "staffany.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Carousell",
+      "dedup_key": "ipos://trademark/40202633004W/pending-under-examination",
+      "description": "IPOS trade mark 40202633004W (Trade Mark). Status: Pending (Under Examination) (as of 2026-12-10); filed 2026-12-10; published n/a; register updated 2026-12-10. Goods/services: Computer software applications, downloadable; Application software; Computer software; Computer chatbot software for simulating conversations; Computer chatbot software using artificial intelligence for simulating conversations; \u2026",
+      "headline": "Carousell files trademark '40202633004W' (class 9, 35, 38, 42)",
+      "link": "https://data.gov.sg/api/action/datastore_search?resource_id=d_6145acb2130bf781165258e76a584383&filters=%7B%22applicationNumber%22%3A%2240202633004W%22%7D",
+      "pubDate": "2026-12-10",
+      "source": "IPOS (data.gov.sg)",
+      "source_kind": "ipos"
+    }
+  ],
+  "companies": {
+    "Ailytics": "NUS GRIP-incubated Singapore deep-tech startup. Drop unrelated companies sharing the same name.",
+    "Carousell": "Singapore-headquartered online classifieds and consumer marketplace platform; the group also operates OneShift, Mudah, and Cho Tot.",
+    "Connectingdna Global": "BLOCK71 Singapore-resident genomics / ancestry / DNA-connection startup. Drop unrelated 'connecting DNA' / ancestry-genealogy vendor mentions unless the article explicitly references this BLOCK71 SG entity.",
+    "Constructor.io": "BLOCK71 Silicon Valley-affiliated US enterprise-eCommerce search and product-discovery platform (NLP + ML ranking, personalized search/browse/recommendations) used by Sephora, Petco, Bonobos, Target Australia. Drop items about unrelated 'constructor pattern' programming content or construction firms.",
+    "Dana": "BLOCK71 Indonesia portfolio startup. Drop unrelated companies sharing the same name.",
+    "Flexxon": "BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng. Drop items that only mention generic flash-storage or unrelated 'X-PHY' physics content.",
+    "Qapita": "BLOCK71 Silicon Valley-listed Singapore-headquartered equity-management platform (cap-table, ESOP administration, secondary-share workflows) founded 2019 by Ravi Ravulaparthi (CEO), Lakshman Gupta (COO) and Vamsee Mohan (CTO); serves ~2,700 SEA/India companies. Carta challenger now powering Schwab Private Issuer Equity Services in the US. Drop unrelated Qatar/Q-brands.",
+    "StaffAny": "BLOCK71 Jakarta-listed Singapore HR-tech startup (founded by four NUS alumni) running a workforce-management app for hourly workers in F&B / retail \u2014 drag-and-drop rostering, time tracking, availability, payroll/accounting integration. ~100K+ shifts and ~700K hours tracked at the S$1M seed milestone; lead investor FreakOut Holdings; angels include ex-Zopim founders Lim Qing Ru, Kwok Yang Bin and Royston Tay plus Kenji Niwa."
+  },
+  "fetch_failed": [],
+  "generated_at": "2026-12-12T09:02:03+00:00",
+  "jina_recovered": [
+    "https://www.theedgesingapore.com/latest-news-echobox.rss",
+    "https://www.vietnam.vn/en/category/khoa-hoc-cong-nghe"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    },
+    {
+      "company": "spacejot",
+      "hint": "Blog listing on Spacejot's web app. Each post is rendered with an h3 headline that links to /blog/<slug>, with the publication date (e.g. 'Jul 06, 2024') displayed adjacent to the title. Resolve relative links against https://www.spacejot.app/.",
+      "label": "blog",
+      "url": "https://www.spacejot.app/blog"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 24,
+    "companies_matched": 8,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 0,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 1,
+    "jina_candidates": 0,
+    "jina_recovered": 2,
+    "llm_fetch_required": 4,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 83,
+    "sitemap_candidates": 13,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 5
+  }
+}

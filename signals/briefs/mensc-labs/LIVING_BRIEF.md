@@ -17,6 +17,7 @@ _Last material event: 2026-12-11 — Launched a menstrual-blood analysis service
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-09-13** — The Straits Times profiled MenSC Labs' menstrual-blood stem cell work: products now used by 10+ research labs across Singapore, Australia and the US, and a menstrual-blood analysis service is launching for clinical screening — [comp.nus.edu.sg](https://comp.nus.edu.sg/news-media/cna-digital-cna-explains-why-ai-leaders-are-calling-for-a-slowdown-and-what-makes-it-so-difficult-copy)

@@ -1,5 +1,5 @@
 # Ailytics — LIVING BRIEF
-_Last updated: 2026-12-02 15:30 UTC_
+_Last updated: 2026-12-12 09:36 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -20,6 +20,7 @@ _Last material event: 2026-11-30 — Obayashi Singapore confirmed a US$2M strate
 _Total disclosed: $2.7M._
 
 ## Recent signals
+- **2026-12-11** — Released Ailyssa Go 1.6.6 on the App Store — [App Store](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
 - **2026-12-02** — Daily Synapse covered the US$7.4M Series A, noting the deliberately unglamorous strategy of selling software for existing CCTV rather than pushing new hardware — [dailysynapse.com](https://dailysynapse.com/news/ailytics-funding-industrial-vision-ai-expansion)
   - Summary: Daily Synapse's coverage of Ailytics' Series A emphasizes the company's strategy of selling vision AI software that works with cameras sites already own, rather than pushing proprietary hardware. The article frames the US$7.4M round as backing a "deliberately unglamorous bet" on industrial safety, with Tin Men Capital leading and existing investors participating. The piece notes Ailytics' growth from 70 projects to 400+ deployments across 15 countries and its focus on heavy industries including construction, manufacturing, and logistics.
   - Counterparties: Tin Men Capital (lead investor)

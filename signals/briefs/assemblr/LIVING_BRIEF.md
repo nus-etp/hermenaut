@@ -22,6 +22,7 @@ _No disclosed funding._
   - Summary: A recent census of AI video startups included Assemblr among the key players in the space. The report highlighted the company's AI-powered video creation platform, which serves marketers, educators, and content creators with templates, stock assets, and AI-driven editing tools.
 
 ## Older signals
+_none_
 
 ## Open questions
 - How many active users does Assemblr serve?

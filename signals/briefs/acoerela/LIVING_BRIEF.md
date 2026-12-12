@@ -17,6 +17,7 @@ _Last material event: 2026-12-11 — Featured by NUS in a report on exosome dete
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-07-27** — A third-party study labelled fetal-stem-cell extracellular vesicles with Acoerela's Aco-600 "according to the manufacturer's protocol" — the first use of the dye outside the co-founders' Sapienza/NUS groups seen this run — [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447577/)

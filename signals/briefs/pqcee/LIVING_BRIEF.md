@@ -17,6 +17,7 @@ _Last material event: 2026-12-11 — Extended its universal digital identity pla
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-10-15** — pQCee was featured by the Universal Digital initiative as a key player in digital identity verification — [universaldigital.com](https://www.universaldigital.com/pqcee-feature)

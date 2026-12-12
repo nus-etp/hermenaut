@@ -17,8 +17,10 @@ _Last material event: 2026-12-09 — Awarded a grant from the Bezos Earth Fund_
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
+_none_
 
 ## Open questions
 - What is the specific carbon capture technology Qarbotech is developing — direct air capture, point-source capture, or something else?

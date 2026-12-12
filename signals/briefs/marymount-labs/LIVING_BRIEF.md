@@ -18,6 +18,7 @@ _Last material event: 2026-12-11 — Extended its WhatsApp Companion platform wi
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-10-01** — The Peak's feature on Singapore's longevity economy profiles Marymount Labs as a maker of "AI-powered care workers" pitched at expanding care capacity without matching headcount growth, one of 10 startups in SUSS Entrepreneurship's ELDEX Asia 2026 cohort — [thepeakmagazine.com.sg](https://www.thepeakmagazine.com.sg/lifestyle/eldex-asia-2026-suss)

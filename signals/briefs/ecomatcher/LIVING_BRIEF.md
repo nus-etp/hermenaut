@@ -26,13 +26,12 @@ _No disclosed funding._
   - Numbers: 1,000 trees planted since July 2026; 1% of revenue allocated to tree planting
   - Quote: "We believe that environmental contribution should not be separate from business activity. By dedicating part of the revenue generated from our long-standing client relationships to tree planting, we can grow both business and forests together." — Kensuke Nakamura, CEO, Glocal Insight
 - **2026-11-27** — Shipped TreeCorder 6.7.3 to the iOS App Store, a routine point release of its tree-data capture app, with no release notes published — [apps.apple.com](https://apps.apple.com/us/app/treecorder/id1514362967)
+
+## Older signals
 - **2026-11-11** — EcoMatcher launched a Japanese-language platform, expanding its tree-planting and forest-management services into the Japanese market — [prtimes.jp](https://prtimes.jp/main/html/rd/p/000000003.000194244.html) (Also reported by: [straightpress.jp](https://straightpress.jp/company_news/detail?pr=000000003.000194244))
   - Summary: EcoMatcher announced the launch of its Japanese-language platform, marking the company's entry into the Japanese market. The platform extends EcoMatcher's blockchain-tracked tree-planting and forest-management services — including its TreeCorder data-capture app and TreeManager cloud system — to Japanese users and corporate clients. The move follows the company's established presence in Southeast Asia and Hong Kong, with Verra and Gold Standard carbon-certified TREES+ projects.
   - Counterparties: Verra (carbon certification), Gold Standard (carbon certification)
   - Numbers: ~50,000 customers globally
-
-## Older signals
-_none_
 
 ## Open questions
 - How does the Japanese expansion fit with the company's existing operations in Southeast Asia and Hong Kong — is it a standalone entity or an extension of the same platform?

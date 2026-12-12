@@ -1,9 +1,9 @@
 # FingerDance — LIVING BRIEF
-_Last updated: 2026-12-09 03:05 UTC_
+_Last updated: 2026-12-12 09:36 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-FingerDance is a Singapore social-impact deep-tech startup building SiLViA (Sign Language Virtual Assistant), an AI-powered platform that converts audio announcements into sign language in real time. It partnered with SBS Transit to deploy SiLViA at Chinatown MRT Station, achieving a 99.7% translation success rate and winning the 2025 Global Rail Innovation Award. The company is now adapting SiLViA for international deployment, starting with Abu Dhabi using Emirati Sign Language, and has expanded to Beijing and Shanghai. The Zero Project profile from December 2026 clarifies the business model: usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments — a hybrid SaaS model rather than pure transit-operator licensing. By 2026, FingerDance's work had reached more than 500,000 people.
+FingerDance is a Singapore social-impact deep-tech startup building SiLViA (Sign Language Virtual Assistant), an AI-powered platform that converts audio announcements into sign language in real time. It partnered with SBS Transit to deploy SiLViA at Chinatown MRT Station, achieving a 99.7% translation success rate and winning the 2025 Global Rail Innovation Award. The company is now adapting SiLViA for international deployment, starting with Abu Dhabi using Emirati Sign Language, and has expanded to Beijing and Shanghai. The Zero Project profile from December 2026 clarifies the business model: usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments — a hybrid SaaS model rather than pure transit-operator licensing. By 2026, FingerDance's work had reached more than 500,000 people. The company is part of YZi Labs' EASY Residency Season 2 cohort, with an undisclosed investment attached.
 
 _Last material event: 2026-12-03 — Zero Project profile confirmed usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments as the commercial model_
 
@@ -57,4 +57,3 @@ _No disclosed funding._
 
 ## Open questions
 - What capital did YZi Labs commit through EASY Residency Season 2, and on what instrument — SAFE, equity, or programme grant?
-- How does the Beijing and Shanghai presence work — are these local partners, direct operations, or government-funded deployments?
