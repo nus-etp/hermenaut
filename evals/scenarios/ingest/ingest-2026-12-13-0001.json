@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/patsnap/careers.patsnap.com",
+  "created_by": "write_scenarios@run 49078382255",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.48",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Senior Account Executive - Life Sciences (US Remote) — Sales - Life Sciences' for Patsnap",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-13-0001",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "Patsnap"
+      ],
+      "source": "Patsnap",
+      "title": "Senior Account Executive - Life Sciences (US Remote) — Sales - Life Sciences",
+      "url": "https://careers.patsnap.com/o/senior-account-executive-life-sciences-us-remote-1"
+    },
+    "companies": {
+      "Patsnap": {
+        "description": "Singapore-headquartered IP intelligence and innovation analytics SaaS company."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-13",
+    "judge": "jev",
+    "judge_confidence": 0.88,
+    "kind": "judge_disagreement",
+    "run_id": "49078382255",
+    "source": "2026-12-13.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

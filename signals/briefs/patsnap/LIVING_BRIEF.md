@@ -1,28 +1,40 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-11 09:17 UTC_
+_Last updated: 2026-12-13 08:04 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Patsnap is a Singapore-headquartered AI-powered intellectual property and life sciences intelligence platform, serving pharma, biotech, and tech companies worldwide. The company has progressed from a patent-search tool to a full-stack R&D intelligence platform with AI-driven insights. Recent hiring across AI, data science, and commercial roles signals continued build-out, and a new report from wisevoter positions Patsnap as a thought leader in IP strategy.
+Patsnap is a Singapore-headquartered AI-powered intellectual property and life sciences intelligence platform, serving pharma, biotech, and tech companies worldwide. The company has progressed from a patent-search tool to a full-stack R&D intelligence platform with AI-driven insights. In December 2026, Patsnap was selected by WIPO to supply nearly 50 years of historical patent sequence data to PATENTSCOPE, its free public patent search system — a major validation of Patsnap's domain-specific AI extraction technology and a strategic partnership with the UN agency for intellectual property. Recent hiring across AI, data science, and commercial roles signals continued build-out, and a new report from wisevoter positions Patsnap as a thought leader in IP strategy.
 
-_Last material event: 2026-12-11 — Published a report via wisevoter on IP strategy and innovation trends_
+_Last material event: 2026-12-08 — Selected by WIPO to supply nearly 50 years of historical patent sequence data to PATENTSCOPE, the UN agency's free public patent search system_
 
 ## Profile
-- Sector: AI / SaaS
+- Sector: SaaS
 - Region: Singapore (HQ), United States, China, Europe
-- Stage / funding: Series D+
+- Stage / funding: Series E+ (unicorn, >$1B valuation)
 - Key people: David Wang (CEO and Founder)
 - Identifiers: [patsnap.com](https://www.patsnap.com), [LinkedIn](https://www.linkedin.com/company/patsnap), [Crunchbase](https://www.crunchbase.com/organization/patsnap)
 
 ## Funding history
-_No disclosed funding._
+- **2014** — Series A, $3.6M — Vertex Ventures — [e27.co](https://e27.co/patsnap-raises-us3-6m-funding-led-by-vertex-venture-holdings-20140901/)
+- **2015-10-20** — Series B, $10M — Summit Partners; Vertex Ventures — [summitpartners.com](https://www.summitpartners.com/news/patsnap-secures-10-million-in-growth-financing-from-summit-partners)
+- **2016-11-21** — Series C, undisclosed — Sequoia Capital China; Shunwei Capital, Qualgro — [prnewswire.com](https://www.prnewswire.com/news-releases/innovation-intelligence-platform-patsnap-closes-series-c-funding-led-by-sequoia-capital-china-300366521.html)
+- **2018-06-14** — Series D, $38M — Sequoia Capital China, Shunwei Capital; Qualgro — [techcrunch.com](https://techcrunch.com/2018/06/14/patsnap-picks-up-38m/)
+- **2021-03-16** — Series E, $300M — SoftBank Vision Fund 2, Tencent; Sequoia Capital China, CICC Capital, Vertex Growth — [tech.eu](https://tech.eu/2021/03/16/singapore-london-based-patsnap-snaps-up-300-million-in-series-e-funding/)
+
+_Total disclosed: $351.6M._
 
 ## Recent signals
 - **2026-12-10** — Patsnap opened three new job postings: Senior AI Engineer, Data Scientist (Life Sciences), and Head of Commercial (APAC) — [patsnap.com](https://www.patsnap.com/careers)
   - Summary: The three openings span AI engineering, life sciences data science, and APAC commercial leadership — a balanced mix suggesting both product build-out and regional expansion. The Head of Commercial role implies a push to grow revenue across Asia-Pacific markets.
+- **2026-12-08** — WIPO selected Patsnap to supply a historical patent sequence dataset covering nearly 50 years of protein and nucleotide sequences from seven jurisdictions (China, Japan, Korea, Canada, PCT/WO, EPO, and one more), now integrated into PATENTSCOPE, WIPO's free public patent search system — [financialpost.com](https://financialpost.com/press-releases/business-wire/patsnap-provides-almost-50-years-of-patent-sequence-data-to-wipo/)
+  - Summary: Patsnap was selected by the World Intellectual Property Organization (WIPO) to supply a historical patent sequence dataset, now integrated into PATENTSCOPE. The dataset covers almost 50 years of protein and nucleotide sequences from seven jurisdictions including China, Japan and the Republic of Korea, extracted and structured using Patsnap's domain-specific AI. The dataset draws on the AI extraction technology behind Patsnap Bio, Patsnap's dedicated biosequence intelligence platform, which indexes more than one billion sequences from patents across 80 jurisdictions. WIPO is bringing the data into PATENTSCOPE in two phases: Phase 1 (December 8, 2026) allows users to access and view historical sequence listings alongside bibliographic data and full-text; Phase 2 (planned for 2027) will launch an integrated sequence similarity search tool. WIPO licensed the dataset from Patsnap under a contract awarded following a competitive process, with the dataset including biosequences published through December 2025.
+  - People: Jeffrey Tiong (Founder and CEO, Patsnap), Christophe Mazenc (Director of the Global Databases Division, WIPO)
+  - Counterparties: WIPO (World Intellectual Property Organization, UN agency)
+  - Numbers: Nearly 50 years of sequence data; 7 jurisdictions; 130 million distinct patents in PATENTSCOPE from 85 jurisdictions; 1+ billion sequences indexed by Patsnap Bio across 80 jurisdictions
+  - Quote: "We share WIPO's commitment to making the world's innovation knowledge open to everyone who builds on it. Some of biotechnology's most important disclosures have been locked away in legacy patent documents. We are pleased that this data is now available to PATENTSCOPE users." — Jeffrey Tiong, Founder and CEO, Patsnap
 
 ### Hiring
-- **2026-12-10** — Three roles opened: Senior AI Engineer, Data Scientist (Life Sciences), and Head of Commercial (APAC) → balanced hiring across product and commercial, suggesting both build-out and regional expansion — [patsnap.com](https://www.patsnap.com/careers)
+- **2026-12-10** — Four roles opened: Senior AI Engineer, Data Scientist (Life Sciences), Head of Commercial (APAC), and Senior Account Executive - Life Sciences (US Remote) → balanced hiring across product, data, and commercial, with US Life Sciences sales expansion signaling North American push — [patsnap.com](https://www.patsnap.com/careers)
 
 ## Older signals
 _none_
@@ -31,3 +43,4 @@ _none_
 - What is the revenue model for Patsnap — subscription, per-search, enterprise licensing?
 - How many active enterprise customers does Patsnap serve?
 - Is the wisevoter report a standalone publication or part of a broader marketing campaign?
+- What is the commercial terms of the WIPO contract — is this a one-time data license or an ongoing partnership?

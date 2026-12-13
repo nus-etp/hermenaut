@@ -1,11 +1,11 @@
 # Green COP — LIVING BRIEF
-_Last updated: 2026-12-12 09:36 UTC_
+_Last updated: 2026-12-13 08:04 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Green COP is an NUS GRIP-incubated Singapore deep-tech startup building sustainable biofuels from biowaste. The company closed an undisclosed seed round in February 2024 with Ken Energy as lead investor and appointed Teo Teng Seng as Chairman. It also placed in the top 3 of the PIER71 Smart Port Challenge 2022. In February 2026, Green COP completed Phase 1 of its pre-commercial collaboration with IOI at a Kluang facility, validating its pretreatment and fermentation technologies, and consolidated R&D at a new advanced facility in Singapore. The September 2026 Tier B recognition under the Zhejiang Starlit South Lake talent program and the establishment of a Jiaxing joint venture with YIT mark Green COP's first explicit entry into the Chinese market, with eligibility for up to RMB 5 million in project funding. The company is also engaging with Breakthrough Energy Fellows.
+Green COP is an NUS GRIP-incubated Singapore deep-tech startup building sustainable biofuels from biowaste. The company closed an undisclosed seed round in February 2024 with Ken Energy as lead investor and appointed Teo Teng Seng as Chairman. It also placed in the top 3 of the PIER71 Smart Port Challenge 2022. In February 2026, Green COP completed Phase 1 of its pre-commercial collaboration with IOI at a Kluang facility, validating its pretreatment and fermentation technologies, and consolidated R&D at a new advanced facility in Singapore. The September 2026 Tier B recognition under the Zhejiang Starlit South Lake talent program and the establishment of a Jiaxing joint venture with YIT mark Green COP's first explicit entry into the Chinese market, with eligibility for up to RMB 5 million in project funding. The company is also engaging with Breakthrough Energy Fellows. In December 2026, Green COP won two awards at Macau's 929 Challenge — Second Prize in the Startup Category and the Sustainability Impact Award — and unveiled its AI Production Intelligence initiative, marking a significant technology roadmap advancement.
 
-_Last material event: 2026-09-28 — Received Tier B recognition under Zhejiang Starlit South Lake talent program and incorporated Jiaxing Luyuan Biotechnology joint venture with YIT, marking first China market entry_
+_Last material event: 2026-12-09 — Won Second Prize and Sustainability Impact Award at Macau's 929 Challenge; unveiled AI Production Intelligence initiative for biobutanol manufacturing_
 
 ## Profile
 - Sector: Climate tech
@@ -19,6 +19,12 @@ _Last material event: 2026-09-28 — Received Tier B recognition under Zhejiang 
 - **2024-02** — Seed, undisclosed — Ken Energy — [e27.co](https://e27.co/green-cop-secures-investment-to-launch-a-pilot-biofuels-plant-20240214/)
 
 ## Recent signals
+- **2026-12-09** — Green COP won Second Prize in the Startup Category and the Sustainability Impact Award at the 2026 929 Challenge in Macau, competing through its China joint venture, and unveiled its AI Production Intelligence initiative for optimizing biobutanol production from agricultural waste — [greencop.sg](https://www.greencop.sg/news-1/green-cop-wins-two-awards-at-macaus-929-challenge-unveils-ai-production-intelligence-initiative)
+  - Summary: Green COP competed at the 2026 929 Challenge through its China joint venture, Jiaxing Luyuan Biotechnology Co., Ltd., formed with the Yangtze Delta Region Institute of Tsinghua University, Zhejiang. The international startup competition, now in its sixth year, drew a record 511 teams with 16 reaching the finals at AIE Expo 2026, organized by AEIMCP and co-organized by Forum Macao and the Sino-Lusophone Association for Sustainability, with support from Macau's Economic and Technological Development Bureau. The recognition highlights Green COP's technology for converting agricultural residues into sustainable biobutanol and valuable bio-based chemicals. At the competition, Green COP also publicly unveiled its AI Production Intelligence initiative for the first time, aiming to address a key challenge in industrial bio-manufacturing: maintaining consistent production performance despite variations in agricultural feedstocks, biochemical processes and operating conditions. AI-driven process optimization has been part of Green COP's technology roadmap for nearly two years, with valuable process data and knowledge accumulated during its 16-month pilot supporting its development. The company has developed an initial laboratory reactor dashboard and Digital Twin prototype, laying the foundation for its proprietary AI Production Intelligence platform.
+  - People: Dr. Hanson Lee (CEO, Green COP)
+  - Counterparties: Jiaxing Luyuan Biotechnology Co., Ltd. (China joint venture), Yangtze Delta Region Institute of Tsinghua University, Zhejiang (YIT), AEIMCP (competition organizer), Macau's Economic and Technological Development Bureau (DSEDT)
+  - Numbers: 511 teams competed; 16 reached finals; Second Prize in Startup Category; Sustainability Impact Award
+  - Quote: "The recognition highlights Green COP's innovative technology for converting agricultural residues into sustainable biobutanol and valuable bio-based chemicals, supporting the transition towards a circular and low-carbon economy." — Green COP press release
 - **2026-12-03** — Five new climate tech startups including Green COP joined the latest Breakthrough Energy Fellows – Southeast Asia cohort — [startupsg.gov.sg](https://startupsg.gov.sg/news/13498724/five-new-climate-tech-startups-join-breakthrough-energy-fellows-southeast-asia-in-latest-cohort)
 
 ## Older signals
@@ -38,3 +44,4 @@ _Last material event: 2026-09-28 — Received Tier B recognition under Zhejiang 
 - What is the scope of the Jiaxing joint venture — is it a manufacturing facility, R&D centre, or commercial distribution arm?
 - What is the current burn rate and timeline for the next funding round?
 - What are the next steps in the IOI collaboration after Phase 1 — is there a Phase 2 planned, and what would it entail?
+- How far along is the AI Production Intelligence platform — is it still a prototype or has it moved to pilot testing?

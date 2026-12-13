@@ -1,0 +1,305 @@
+{
+  "candidates": [
+    {
+      "company": "Patsnap",
+      "dedup_key": "recruitee://patsnap/2827093",
+      "description": "",
+      "headline": "Senior Account Executive - Life Sciences (US Remote) \u2014 Sales - Life Sciences",
+      "link": "https://careers.patsnap.com/o/senior-account-executive-life-sciences-us-remote-1",
+      "provider": "recruitee",
+      "pubDate": "2026-11-13",
+      "source": "Patsnap \u00b7 careers",
+      "source_kind": "ats_jobs"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/press/addlly-ai-joins-hp-garage-2-0-to-expand-generative-engine-optimization-suite-for-corporate-clients/",
+      "description": "",
+      "headline": "Addlly AI Joins HP Garage 2.0 to Expand Generative Engine Optimization Suite for Corporate Clients",
+      "link": "https://addlly.ai/press/addlly-ai-joins-hp-garage-2-0-to-expand-generative-engine-optimization-suite-for-corporate-clients/",
+      "pre_extracted": true,
+      "pubDate": "",
+      "source": "Addlly AI \u00b7 press",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/press/addlly-ai-launches-asias-first-ai-agents-to-help-ai-search-visibility/",
+      "description": "",
+      "headline": "Addlly AI Launches Asia\u2019s First GEO AI Agents to Help Brands Dominate AI Search Visibility",
+      "link": "https://addlly.ai/press/addlly-ai-launches-asias-first-ai-agents-to-help-ai-search-visibility/",
+      "pre_extracted": true,
+      "pubDate": "",
+      "source": "Addlly AI \u00b7 press",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/press/addlly-ai-secures-seed-funding/",
+      "description": "",
+      "headline": "Addlly AI Secures Seed Funding to Scale AI Agents for 360-Degree Content Creation",
+      "link": "https://addlly.ai/press/addlly-ai-secures-seed-funding/",
+      "pre_extracted": true,
+      "pubDate": "",
+      "source": "Addlly AI \u00b7 press",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/press/addlly-ai-finalist-asean-digital-awards-2025/",
+      "description": "",
+      "headline": "Addlly AI Emerges as Finalist for Prestigious ASEAN Digital Awards 2025, Second Time Running",
+      "link": "https://addlly.ai/press/addlly-ai-finalist-asean-digital-awards-2025/",
+      "pre_extracted": true,
+      "pubDate": "",
+      "source": "Addlly AI \u00b7 press",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/emmc-vs-ssd-vs-ufs-storage-comparison-guide/",
+      "description": "",
+      "headline": "eMMC vs SSD vs UFS: Storage Comparison Guide | Flexxon",
+      "link": "https://www.flexxon.com/emmc-vs-ssd-vs-ufs-storage-comparison-guide/",
+      "pre_extracted": false,
+      "pubDate": "August 19, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/why-is-nand-flash-technology-the-unsung-hero-of-the-iot-market/",
+      "description": "",
+      "headline": "Why is NAND flash technology the unsung hero of the IOT market?",
+      "link": "https://www.flexxon.com/why-is-nand-flash-technology-the-unsung-hero-of-the-iot-market/",
+      "pre_extracted": false,
+      "pubDate": "August 11, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/flash-memory-summit-2025-fms25/",
+      "description": "",
+      "headline": "Flash Memory Summit 2025 (FMS25)",
+      "link": "https://www.flexxon.com/flash-memory-summit-2025-fms25/",
+      "pre_extracted": false,
+      "pubDate": "June 12, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/x-phy-inc-restructuring-announcement/",
+      "description": "",
+      "headline": "X-PHY\u00ae Inc Restructuring Announcement",
+      "link": "https://www.flexxon.com/x-phy-inc-restructuring-announcement/",
+      "pre_extracted": false,
+      "pubDate": "February 6, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/flexxon-equips-memory-hardware-with-autonomous-cybersecurity-function/",
+      "description": "",
+      "headline": "Newsweek Interview: Flexxon Equips Memory Hardware With Autonomous Cybersecurity Function",
+      "link": "https://www.flexxon.com/flexxon-equips-memory-hardware-with-autonomous-cybersecurity-function/",
+      "pre_extracted": false,
+      "pubDate": "December 16, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/flexxon-partners-with-farnell-global-to-enhance-global-distribution-of-industrial-memory-storage-solutions/",
+      "description": "",
+      "headline": "Flexxon Partners with Farnell Global to Enhance Global Distribution of Industrial Memory Storage Solutions",
+      "link": "https://www.flexxon.com/flexxon-partners-with-farnell-global-to-enhance-global-distribution-of-industrial-memory-storage-solutions/",
+      "pre_extracted": false,
+      "pubDate": "December 11, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/flexxon-expands-eastern-europe-presence-with-sc-zone-consulting-partnership/",
+      "description": "",
+      "headline": "Flexxon Expands Eastern Europe Presence with SC Zone Consulting Partnership",
+      "link": "https://www.flexxon.com/flexxon-expands-eastern-europe-presence-with-sc-zone-consulting-partnership/",
+      "pre_extracted": false,
+      "pubDate": "November 13, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/emmc-and-its-applications-in-the-medical-field/",
+      "description": "",
+      "headline": "eMMC and its applications in the Medical Field",
+      "link": "https://www.flexxon.com/emmc-and-its-applications-in-the-medical-field/",
+      "pre_extracted": false,
+      "pubDate": "October 24, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Green COP",
+      "dedup_key": "https://www.greencop.sg/news-1/green-cop-wins-two-awards-at-macaus-929-challenge-unveils-ai-production-intelligence-initiative",
+      "description": "",
+      "headline": "Green COP Wins Two Awards at Macau's 929 Challenge, Unveils AI Production Intelligence Initiative",
+      "link": "https://www.greencop.sg/news-1/green-cop-wins-two-awards-at-macaus-929-challenge-unveils-ai-production-intelligence-initiative",
+      "pre_extracted": true,
+      "pubDate": "",
+      "source": "Green COP \u00b7 press",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/cara-daftar-ulang-snbp/",
+      "description": "Selamat! Kamu telah dinyatakan lolos SNBP 2027! Eits tapi tunggu sebentar! Kamu masih perlu melewati proses daftar ulang sebelum resmi dinyatakan jadi mahasiswa sebuah perguruan tinggi. Proses ini tidak hanya bertujuan untuk meyakinkan pihak PTN kalau kamu memang benar-benar mengambil jurusan dan PTN tersebut, tetapi juga penting untuk menentukan nominal Uang Kuliah Tunggal (UKT) yang [&#8230;]",
+      "headline": "Kamu Lolos SNBP 2027? Yuk, Cek Panduan Lengkap Daftar Ulang dan Cara Mengisi UKT!",
+      "link": "https://skuling.id/cara-daftar-ulang-snbp/",
+      "pubDate": "Sun, 13 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/yoga-studio-profit-calculator/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-12). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Yoga Studio Profit Calculator",
+      "link": "https://vibefam.com/yoga-studio-profit-calculator/",
+      "pubDate": "2026-12-12T18:07:49+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/yoga-studio-management-software/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-12). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Yoga Studio Management Software",
+      "link": "https://vibefam.com/yoga-studio-management-software/",
+      "pubDate": "2026-12-12T18:07:49+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/trust/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-12). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Trust",
+      "link": "https://vibefam.com/trust/",
+      "pubDate": "2026-12-12T18:07:49+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/thanks-member/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-12). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Thanks Member",
+      "link": "https://vibefam.com/thanks-member/",
+      "pubDate": "2026-12-12T18:07:49+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/swim-school-software/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-12). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Swim School Software",
+      "link": "https://vibefam.com/swim-school-software/",
+      "pubDate": "2026-12-12T18:07:49+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Addlly AI": "BLOCK71 Singapore-resident GenAI content-marketing startup (co-founders Tina Chopra (CEO) and Ronie Ganguly) operating a 'zero-prompt' AI content-creation suite \u2014 1-Click Blog Writer, AI Social Media Post Generator, multi-language Asian-market support; ASEAN Digital Awards 2025 Silver. Drop generic AI-marketing-tools coverage unless it names Addlly.",
+    "Flexxon": "BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng. Drop items that only mention generic flash-storage or unrelated 'X-PHY' physics content.",
+    "Green COP": "NUS GRIP-incubated Singapore deep-tech startup. Drop unrelated mentions ('green' + 'COP' summit/conference of parties).",
+    "Patsnap": "Singapore-headquartered IP intelligence and innovation analytics SaaS company.",
+    "Skuling": "BLOCK71 Yogyakarta-resident Indonesian edutech startup building a gamified web learning platform \u2014 leaderboards, social discussion, performance analytics \u2014 targeting Indonesian primary/secondary education accessibility and engagement gaps. ~110,000 users across 502 of 514 Indonesian cities. Founded by Yudha Pratama Situmorang (Boston University Questrom MBA'24); 2024 Poets & Quants Most Disruptive MBA Startup. Drop generic 'schooling' / education-tech mentions.",
+    "Vibefam": "BLOCK71 Singapore-resident community / wellness / events startup ('vibe' + 'fam'). Drop unrelated namesakes unless the article explicitly references this BLOCK71 SG entity."
+  },
+  "fetch_failed": [
+    {
+      "error": "not well-formed (invalid token): line 1, column 119",
+      "kind": "firehose",
+      "url": "https://acv.vc/feed/"
+    },
+    {
+      "company": "RetireGenie",
+      "error": "not well-formed (invalid token): line 1, column 119",
+      "kind": "rss",
+      "url": "https://www.retiregenie.com/feed/"
+    }
+  ],
+  "generated_at": "2026-12-13T07:17:23+00:00",
+  "jina_recovered": [
+    "https://anatics.io/feed/",
+    "https://carbonherald.com/feed/",
+    "https://manpack.sg/feed/",
+    "https://mycl.bio/feed/",
+    "https://qarbotech.com/feed/",
+    "https://www.asianscientist.com/feed/",
+    "https://www.biospectrumasia.com/",
+    "https://www.digitalnewsasia.com/rss.xml",
+    "https://www.frontier-enterprise.com/feed/",
+    "https://www.roplus.sg/category/news/feed/",
+    "https://www.roplus.sg/feed/",
+    "https://www.theedgesingapore.com/latest-news-echobox.rss"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "HiCura",
+      "hint": "WordPress (Yoast SEO) press-release page on hicuramedical.com. Each item is a row containing a publisher logo/thumbnail, a bolded headline (in <strong> tags rather than h2/h3), a short description, and a 'View Article' link to an external publisher URL. No explicit per-item date elements; dates only appear inline within some headlines (e.g. '2023'). Resolve relative links against https://hicuramedical.com/.",
+      "label": "press",
+      "url": "https://hicuramedical.com/press-release/"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    },
+    {
+      "company": "spacejot",
+      "hint": "Blog listing on Spacejot's web app. Each post is rendered with an h3 headline that links to /blog/<slug>, with the publication date (e.g. 'Jul 06, 2024') displayed adjacent to the title. Resolve relative links against https://www.spacejot.app/.",
+      "label": "blog",
+      "url": "https://www.spacejot.app/blog"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 20,
+    "companies_matched": 6,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 2,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 12,
+    "llm_fetch_required": 5,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 79,
+    "sitemap_candidates": 5,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 4
+  }
+}
