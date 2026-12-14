@@ -22,10 +22,6 @@ _Last material event: 2026-10-15 — Won the 2026 SWC Asia Finale, competing for
 _Total disclosed: $1.2M._
 
 ## Recent signals
-- **2026-11-16** — Featured in 3D Printing Industry for "Crafting a Smarter Future", a profile piece recapping the company's trajectory from NUS research lab to AI dermatology startup — [3dprintingindustry.com](https://www.3dprintingindustry.com/news/crafting-a-smarter-future-496372/)
-  - Summary: 3D Printing Industry published a profile of Craft Health, tracing the company's evolution from an NUS research project to a Singapore-based AI dermatology startup. The piece recaps the founding story of co-founders Jie Yang and Dr. Wenjing Yang, the company's AI-powered skin analysis tool, and its community of over 200,000 users. The article does not disclose new product launches, funding rounds, or clinical validation milestones.
-  - People: Jie Yang (Co-Founder & CEO), Dr. Wenjing Yang (Co-Founder & Chief Medical Officer)
-  - Numbers: 200,000+ community members
 
 ## Older signals
 - **2026-10-15** — Craft Health won the 2026 SWC Asia Finale, competing for a US$1M investment prize at the San Francisco Grand Finale — [craft-health.com](https://www.craft-health.com/news/2026/10/15/craft-health-wins-the-2026-swc-asia-finale)

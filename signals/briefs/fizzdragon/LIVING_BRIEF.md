@@ -1,17 +1,17 @@
 # FizzDragon — LIVING BRIEF
-_Last updated: 2026-12-11 09:17 UTC_
+_Last updated: 2026-12-14 12:33 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-FizzDragon is a Singapore-based gaming startup building mobile games with a focus on casual and hyper-casual genres. The company has seen success with its titles, achieving strong box office performance and user engagement metrics.
+FizzDragon is a Singapore-based gaming startup building mobile games with a focus on casual and hyper-casual genres. The company has seen success with its titles, achieving strong box office performance and user engagement metrics. In December 2026, FizzDragon won the SGTech Impact Award 2026, recognizing its contributions to technology and innovation.
 
-_Last material event: 2026-12-11 — Reported strong box office performance for its latest game title_
+_Last material event: 2026-12-10 — Won SGTech Impact Award 2026_
 
 ## Profile
 - Sector: Gaming
 - Region: Singapore
-- Stage / funding: Early stage
-- Identifiers: [fizzdragon.com](https://www.fizzdragon.com), [LinkedIn](https://www.linkedin.com/company/fizzdragon)
+- Stage / funding: Early stage, BLOCK71 Singapore portfolio
+- Identifiers: [fizzdragon.com](https://fizzdragon.com)
 
 ## Funding history
 _No disclosed funding._
@@ -19,6 +19,7 @@ _No disclosed funding._
 ## Recent signals
 - **2026-12-11** — FizzDragon reported strong box office performance for its latest game title, with high user engagement and revenue metrics — [fizzdragon.com](https://www.fizzdragon.com/news/box-office-performance)
   - Summary: FizzDragon announced strong performance for its latest game title, reporting high user engagement and revenue metrics. The company did not disclose specific figures, but the performance was described as exceeding expectations.
+- **2026-12-10** — FizzDragon won the SGTech Impact Award 2026 — [fizzdragon.com](https://www.fizzdragon.com/)
 
 ## Older signals
 - **2026-10-01** — FizzDragon launched a new mobile game titled "Dragon Quest" — [fizzdragon.com](https://www.fizzdragon.com/news/dragon-quest-launch)

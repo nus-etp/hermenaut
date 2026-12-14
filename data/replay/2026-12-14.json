@@ -1,0 +1,257 @@
+{
+  "candidates": [
+    {
+      "company": "Carousell",
+      "dedup_key": "appstore://548607187/2.491.0",
+      "description": "Every week, we polish the app to help you buy, sell (or give for free!) better. This update includes bug fixes and performance improvements. Update your Carousell app to enjoy the latest improvements our engineers have been working hard on. Love Carousell? Rate and share us with your family and friends, so we can keep growing our community. Happy Carouselling!",
+      "headline": "Carousell: Snap-Sell, Chat-Buy 2.491.0 released on the App Store",
+      "link": "https://apps.apple.com/us/app/carousell-snap-sell-chat-buy/id548607187",
+      "pubDate": "2026-12-14",
+      "source": "Carousell \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/blog/airbnb-laundry-service/",
+      "description": "Choosing the right Airbnb laundry service strategy is one of the most critical operational decisions for short-term rental operators. Whether...",
+      "headline": "Airbnb Laundry Service: In-House or Outsourced? | Doinn",
+      "link": "https://doinn.co/blog/airbnb-laundry-service/",
+      "pubDate": "Sun, 13 Dec 2026 07:29:00 +0000",
+      "source": "Doinn APAC \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Pinhome",
+      "dedup_key": "https://www.pinhome.id/dijual/rumah-baru/properti-eksklusif-mulia-bekasi-residence-cibarusah",
+      "description": "",
+      "headline": "Properti Eksklusif: Mulia Bekasi Residence Cibarusah",
+      "link": "https://www.pinhome.id/dijual/rumah-baru/properti-eksklusif-mulia-bekasi-residence-cibarusah",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "Pinhome \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Singapore Sapiens Technology",
+      "dedup_key": "appstore://6746299015/2.4.5",
+      "description": "Fixed some known issues.",
+      "headline": "Agnes \u2014 Your AI for Life 2.4.5 released on the App Store",
+      "link": "https://apps.apple.com/us/app/agnes-your-ai-for-life/id6746299015",
+      "pubDate": "2026-12-13",
+      "source": "Singapore Sapiens Technology \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Tuc Thoi Service Corporation",
+      "dedup_key": "appstore://987325355/12.22",
+      "description": "Bug fixes and improvements",
+      "headline": "Ahamove 12.22 released on the App Store",
+      "link": "https://apps.apple.com/us/app/ahamove/id987325355",
+      "pubDate": "2026-12-14",
+      "source": "Tuc Thoi Service Corporation \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Belli AI",
+      "dedup_key": "https://www.belli.ai/company/news/uld-type-codes",
+      "description": "New page listed in the sitemap of Belli AI's own website belli.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Uld Type Codes",
+      "link": "https://www.belli.ai/company/news/uld-type-codes",
+      "pubDate": "2026-12-14T00:00:00+00:00",
+      "source": "belli.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Belli AI",
+      "dedup_key": "https://www.belli.ai/company/news/uld-control-messages",
+      "description": "New page listed in the sitemap of Belli AI's own website belli.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Uld Control Messages",
+      "link": "https://www.belli.ai/company/news/uld-control-messages",
+      "pubDate": "2026-12-14T00:00:00+00:00",
+      "source": "belli.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Belli AI",
+      "dedup_key": "https://www.belli.ai/company/news/ssim-ssm-asm",
+      "description": "New page listed in the sitemap of Belli AI's own website belli.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Ssim Ssm Asm",
+      "link": "https://www.belli.ai/company/news/ssim-ssm-asm",
+      "pubDate": "2026-12-14T00:00:00+00:00",
+      "source": "belli.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Belli AI",
+      "dedup_key": "https://www.belli.ai/company/news/belli-wiki",
+      "description": "New page listed in the sitemap of Belli AI's own website belli.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Belli Wiki",
+      "link": "https://www.belli.ai/company/news/belli-wiki",
+      "pubDate": "2026-12-14T00:00:00+00:00",
+      "source": "belli.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Connectingdna Global",
+      "dedup_key": "https://connectingdna.com/bio-plans/",
+      "description": "Page updated in the sitemap of Connectingdna Global's own website connectingdna.com (lastmod 2026-12-13). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Bio Plans",
+      "link": "https://connectingdna.com/bio-plans/",
+      "pubDate": "2026-12-13T00:00:00+00:00",
+      "source": "connectingdna.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Connectingdna Global",
+      "dedup_key": "https://connectingdna.com/talks/",
+      "description": "Page updated in the sitemap of Connectingdna Global's own website connectingdna.com (lastmod 2026-12-12). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Talks",
+      "link": "https://connectingdna.com/talks/",
+      "pubDate": "2026-12-12T00:00:00+00:00",
+      "source": "connectingdna.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Connectingdna Global",
+      "dedup_key": "https://connectingdna.com/bio-profile/",
+      "description": "Page updated in the sitemap of Connectingdna Global's own website connectingdna.com (lastmod 2026-12-12). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Bio Profile",
+      "link": "https://connectingdna.com/bio-profile/",
+      "pubDate": "2026-12-12T00:00:00+00:00",
+      "source": "connectingdna.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Finan",
+      "dedup_key": "https://finan.one/mbbank",
+      "description": "Page updated in the sitemap of Finan's own website finan.one (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Mbbank",
+      "link": "https://finan.one/mbbank",
+      "pubDate": "2026-12-14T03:25:23+00:00",
+      "source": "finan.one sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "pQCee",
+      "dedup_key": "https://www.pqcee.com/blog/pqcee-recognized-amongst-post-quantum-cryptography-stars-in-marketsandmarkets-2031-market-forecast",
+      "description": "New page listed in the sitemap of pQCee's own website pqcee.com (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Pqcee Recognized Amongst Post Quantum Cryptography Stars In Marketsandmarkets 2031 Market Forecast",
+      "link": "https://www.pqcee.com/blog/pqcee-recognized-amongst-post-quantum-cryptography-stars-in-marketsandmarkets-2031-market-forecast",
+      "pubDate": "2026-12-14T00:00:00+00:00",
+      "source": "pqcee.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/2026-sales-funnel-benchmarks-linkedin",
+      "description": "Page updated in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "2026 Sales Funnel Benchmarks Linkedin",
+      "link": "https://sales-mind.ai/en/blog/post/2026-sales-funnel-benchmarks-linkedin",
+      "pubDate": "2026-12-14T05:12:57+00:00",
+      "source": "sales-mind.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/best-ai-assistants-for-productivity-2024",
+      "description": "Page updated in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Best Ai Assistants For Productivity 2024",
+      "link": "https://sales-mind.ai/en/blog/post/best-ai-assistants-for-productivity-2024",
+      "pubDate": "2026-12-14T04:49:02+00:00",
+      "source": "sales-mind.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/ai-cold-calling",
+      "description": "Page updated in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Ai Cold Calling",
+      "link": "https://sales-mind.ai/en/blog/post/ai-cold-calling",
+      "pubDate": "2026-12-14T04:35:59+00:00",
+      "source": "sales-mind.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/sales-enablement-tools",
+      "description": "Page updated in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Sales Enablement Tools",
+      "link": "https://sales-mind.ai/en/blog/post/sales-enablement-tools",
+      "pubDate": "2026-12-14T03:53:46+00:00",
+      "source": "sales-mind.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/en/blog/post/is-linkedin-automation-safe",
+      "description": "New page listed in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-14). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Is Linkedin Automation Safe",
+      "link": "https://sales-mind.ai/en/blog/post/is-linkedin-automation-safe",
+      "pubDate": "2026-12-14T00:16:36+00:00",
+      "source": "sales-mind.ai sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Belli AI": "BLOCK71 Singapore-resident air-cargo software startup (founders ex-McKinsey, SpaceX, Boeing, Booking.com, AirAsia) digitising end-to-end airline cargo operations. Drop unrelated namesakes (Italian food brand, maternal-health apps named Belly/Bella) unless the article explicitly references the Singapore air-cargo Belli AI.",
+    "Carousell": "Singapore-headquartered online classifieds and consumer marketplace platform; the group also operates OneShift, Mudah, and Cho Tot.",
+    "Connectingdna Global": "BLOCK71 Singapore-resident genomics / ancestry / DNA-connection startup. Drop unrelated 'connecting DNA' / ancestry-genealogy vendor mentions unless the article explicitly references this BLOCK71 SG entity.",
+    "Doinn APAC": "BLOCK71 Singapore-resident APAC arm of Doinn \u2014 an online marketplace connecting hosts / property-managers with cleaning, laundry and linen services. Drop unrelated 'Doinn' brand mentions unless the article explicitly references this BLOCK71 SG-listed APAC entity.",
+    "Finan": "BLOCK71 Saigon-listed Singapore-headquartered (founders Hai Long Bui and Hai Nam Bui, mid-2021) SME-operating-system startup whose Vietnamese app SoBanHang gives micro-businesses sales/order/inventory/invoicing/cash-flow tools plus embedded financial services; >800K active business users, >US$5B transaction volume processed; Shinhan Store partnership with Shinhan Bank Vietnam. Drop generic 'finan' / 'finance' branding unless it names Finan / SoBanHang.",
+    "Pinhome": "BLOCK71 Bandung-listed Indonesian end-to-end proptech (founded January 2020 by ex-Gojek execs Dayu Dara Permata and Ahmed Aljunied): home search, transactions, conventional + sharia mortgage and refinancing, plus PinHome Home Service for cleaning, car wash and home maintenance. 1M+ housing inventories, 20+ banking partners. Generic 'pin home' wording \u2014 drop unrelated Pinterest / home-decor mentions.",
+    "SalesMind AI": "BLOCK71 Singapore-resident sales-AI startup. Drop unrelated 'SalesMind' branded vendors (Salesmind.ai LinkedIn outreach, etc.) unless the article explicitly references this BLOCK71 SG entity.",
+    "Singapore Sapiens Technology": "BLOCK71 Singapore-resident technology startup. Drop unrelated 'Sapiens' brand mentions (Sapiens International insurance software, etc.) unless the article explicitly references this BLOCK71 SG entity.",
+    "Tuc Thoi Service Corporation": "BLOCK71 Saigon-resident Vietnamese service-corporation startup. Limited public-English information beyond the directory listing \u2014 drop unrelated mentions unless the article explicitly references this BLOCK71 Saigon entity.",
+    "pQCee": "BLOCK71 Singapore-resident post-quantum cybersecurity startup (founded 2022) building scalable encryption + key-lifecycle management; flagship SafeQuard\u2122 document-protection tool (NIST-aligned post-quantum crypto); use cases span quantum-proofing docs, securing Web3 against quantum threats and protecting comms. Supported by the US$15M CyberSG Talent, Innovation and Growth (TIG) Collaboration Centre (NUS \u00d7 CSA)."
+  },
+  "fetch_failed": [],
+  "generated_at": "2026-12-14T07:24:57+00:00",
+  "jina_recovered": [
+    "https://www.theedgesingapore.com/latest-news-echobox.rss"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Belli AI",
+      "hint": "",
+      "label": "news",
+      "url": "https://www.belli.ai/company/news"
+    },
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 19,
+    "companies_matched": 10,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 0,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 1,
+    "llm_fetch_required": 4,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 0,
+    "sitemap_candidates": 14,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 2
+  }
+}
