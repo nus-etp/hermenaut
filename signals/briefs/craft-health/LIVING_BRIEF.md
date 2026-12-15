@@ -22,6 +22,7 @@ _Last material event: 2026-10-15 — Won the 2026 SWC Asia Finale, competing for
 _Total disclosed: $1.2M._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-10-15** — Craft Health won the 2026 SWC Asia Finale, competing for a US$1M investment prize at the San Francisco Grand Finale — [craft-health.com](https://www.craft-health.com/news/2026/10/15/craft-health-wins-the-2026-swc-asia-finale)

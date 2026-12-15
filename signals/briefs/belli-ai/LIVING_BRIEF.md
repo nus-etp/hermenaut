@@ -1,5 +1,5 @@
 # Belli AI — LIVING BRIEF
-_Last updated: 2026-12-07 00:07 UTC_
+_Last updated: 2026-12-15 14:35 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -19,6 +19,8 @@ _Last material event: 2026-11-18 — Won US$50,000 at The Pitch by Deel, a globa
 _Total disclosed: $2.4M._
 
 ## Recent signals
+- **2026-12-15** — Belli AI published a case study on using Claude AI to build a 3D model of a cargo warehouse, demonstrating the company's exploration of generative AI for cargo operations visualization — [belli.ai](https://www.belli.ai/news/how-we-built-a-3d-cargo-warehouse-with-claude)
+- **2026-12-11** — Belli AI's Yanhao moderated an air-cargo panel discussion in Shenzhen, extending the company's presence in the Chinese market — [belli.ai](https://www.belli.ai/news/yanhao-moderated-a-cargo-panel-in-shenzhen)
 - **2026-11-18** — Won US$50,000 at The Pitch by Deel, a global startup tournament with a $15M prize pool — [belli.ai](https://www.belli.ai/company/news/jeff-pitches-belli-at-the-pitch-by-deel) (Also reported by: [belli.app](https://belli.app/company/news/jeff-pitches-belli-at-the-pitch-by-deel))
   - Summary: Belli AI's co-founder and CEO Jeff Pan won US$50,000 at The Pitch by Deel, a global startup tournament with a $15M prize pool. Pan presented Belli's airline cargo software alongside co-founder Alex Khor in separate editions of the competition. The win adds to Belli's competition track record, which includes second place at the Vercel AI Accelerator Demo Day and the 2026 SWC Asia Finale championship.
   - People: Jeff Pan (Co-Founder & CEO), Alex Khor (Co-Founder)

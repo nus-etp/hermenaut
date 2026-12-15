@@ -1,5 +1,5 @@
 # BioActivX — LIVING BRIEF
-_Last updated: 2026-11-28 01:17 UTC_
+_Last updated: 2026-12-15 14:35 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -36,5 +36,4 @@ _none_
   - Quote: "We wanted to create a new generation of skin substitutes that is not only clinically effective, but also practical, scalable and accessible." — Dr Peili Teo, co-founder, BioActivX
 
 ## Open questions
-- Which route to market does BioActivX plan for first launch — hospital tenders, distributors, or direct sales?
-- What are the scope and commercial terms of the NovaTech distribution collaboration for defence and field-care settings?
+_none open_

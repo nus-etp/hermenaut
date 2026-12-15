@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_drop/carousell/data.gov.sg",
+  "created_by": "write_scenarios@run 49548269128",
+  "expected": {
+    "company": "Carousell",
+    "reason": "jev material=0.59",
+    "verdict": "keep"
+  },
+  "goal": "Keep 'Carousell trademark 'R' (class 35): Registered' for Carousell",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-15-0005",
+  "input": {
+    "candidate": {
+      "description": "IPOS trade mark 40202253763X (Trade Mark). Status: Registered (as of 2022-08-22); filed 2022-08-22; published 2023-03-21; register updated 2026-12-14. Goods/services: Retail services; Online retail services; The bringing together, for the benefit of others, of a variety of goods (excluding the transport thereof), enabling customers to conveniently view and purchase those goods from a retail outlet; The bringing together, for the benefit of others, of a variety of goods (excluding the transport thereof), enabling customers to conveniently view and purchase those goods from a general merchandise web site in the global communications network; Online wholesale services; …",
+      "matched": [
+        "Carousell"
+      ],
+      "source": "IPOS (data.gov.sg)",
+      "title": "Carousell trademark 'R' (class 35): Registered",
+      "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_6145acb2130bf781165258e76a584383&filters=%7B%22applicationNumber%22%3A%2240202253763X%22%7D"
+    },
+    "companies": {
+      "Carousell": {
+        "description": "Singapore-headquartered online classifieds and consumer marketplace platform; the group also operates OneShift, Mudah, and Cho Tot."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-15",
+    "judge": "jev",
+    "judge_confidence": 0.72,
+    "kind": "judge_disagreement",
+    "run_id": "49548269128",
+    "source": "2026-12-15.jsonl",
+    "verdict_pipeline": "drop"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

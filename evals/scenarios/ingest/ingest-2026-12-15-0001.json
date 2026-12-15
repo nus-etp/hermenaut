@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/ecomatcher/apps.apple.com",
+  "created_by": "write_scenarios@run 49548269128",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.65",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'EcoMatcher 5.7.2.1 released on the App Store' for EcoMatcher",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-15-0001",
+  "input": {
+    "candidate": {
+      "description": "What’s new in this update? > Choose your language your way: Set the app’s language from your iPhone Settings, separate from your device language. > Faster sign-in: Using Facebook or Apple account in one tap. > TreeChat now greets you with a first message to help you start the conversation. > Advanced setting for specific region and security updates",
+      "matched": [
+        "EcoMatcher"
+      ],
+      "source": "EcoMatcher",
+      "title": "EcoMatcher 5.7.2.1 released on the App Store",
+      "url": "https://apps.apple.com/us/app/ecomatcher/id1491332441"
+    },
+    "companies": {
+      "EcoMatcher": {
+        "description": "BLOCK71 Bandung-listed Hong Kong-headquartered B-Corp (founded 2016 by Bas Fransen) operating a blockchain-tracked tree-planting / forest-management platform — TreeCorder data-capture app, TreeManager cloud system, Verra/Gold Standard carbon-certified TREES+ projects (partnership with VNV Advisory). Corporate customers include Grab and Procter & Gamble; ~50,000 customers globally. Drop generic 'eco' / matching-engine mentions."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-15",
+    "judge": "jev",
+    "judge_confidence": 0.82,
+    "kind": "judge_disagreement",
+    "run_id": "49548269128",
+    "source": "2026-12-15.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
