@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/idle-logic/apps.apple.com",
+  "created_by": "write_scenarios@run 49748060248",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.73",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Idle: AI Salon & Spa Booking 2.0.1 released on the App Store' for Idle Logic",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-16-0002",
+  "input": {
+    "candidate": {
+      "description": "Improvements and bug fixes.",
+      "matched": [
+        "Idle Logic"
+      ],
+      "source": "Idle Logic",
+      "title": "Idle: AI Salon & Spa Booking 2.0.1 released on the App Store",
+      "url": "https://apps.apple.com/us/app/idle-ai-salon-spa-booking/id6824047018"
+    },
+    "companies": {
+      "Idle Logic": {
+        "description": "BLOCK71 Singapore-resident startup. Limited public-English information beyond the directory listing — drop unrelated 'Idle Logic' brand mentions unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-16",
+    "judge": "jev",
+    "judge_confidence": 0.78,
+    "kind": "judge_disagreement",
+    "run_id": "49748060248",
+    "source": "2026-12-16.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

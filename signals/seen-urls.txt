@@ -6748,3 +6748,6 @@ appstore://1234455868/12.23
 https://prtimes.jp/main/html/rd/p/000000008.000194244.html
 https://www.businesstimes.com.sg/companies-markets/robotics-startup-hivebotics-raises-us6-million-series-round-led-vertex-ventures
 https://www.straitstimes.com/singapore/health/singapore-medtech-start-up-launches-synthetic-skin-substitute
+https://constructor.com/blog/how-agentic-ai-is-changing-product-discovery
+appstore://6824047018/2.0.1
+appstore://1084953997/11.13.8

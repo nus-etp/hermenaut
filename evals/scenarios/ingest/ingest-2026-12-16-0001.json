@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/constructor.io/constructor.com",
+  "created_by": "write_scenarios@run 49748060248",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.1",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'How Agentic AI Is Changing Product Discovery' for Constructor.io",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-16-0001",
+  "input": {
+    "candidate": {
+      "description": "Written by Aqib Khan, Director of AI &amp; Agents, Constructor, and Asa Steen, Senior Commerce Advisor, Avensia",
+      "matched": [
+        "Constructor.io"
+      ],
+      "source": "Constructor.io",
+      "title": "How Agentic AI Is Changing Product Discovery",
+      "url": "https://constructor.com/blog/how-agentic-ai-is-changing-product-discovery"
+    },
+    "companies": {
+      "Constructor.io": {
+        "description": "BLOCK71 Silicon Valley-affiliated US enterprise-eCommerce search and product-discovery platform (NLP + ML ranking, personalized search/browse/recommendations) used by Sephora, Petco, Bonobos, Target Australia. Drop items about unrelated 'constructor pattern' programming content or construction firms."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-16",
+    "judge": "jev",
+    "judge_confidence": 0.9,
+    "kind": "judge_disagreement",
+    "run_id": "49748060248",
+    "source": "2026-12-16.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

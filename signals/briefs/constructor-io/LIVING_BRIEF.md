@@ -1,5 +1,5 @@
 # Constructor.io — LIVING BRIEF
-_Last updated: 2026-12-08 06:26 UTC_
+_Last updated: 2026-12-16 08:53 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -20,6 +20,11 @@ _Last material event: 2026-12-07 — Made Discovery MCP available so external AI
 _Total disclosed: $55.0M._
 
 ## Recent signals
+- **2026-12-15** — Published a collaborative post with Avensia arguing that agentic AI's real value in commerce is reducing friction between shopper intent and confident purchase, not just adding a chat interface; cited a US retailer where agent users convert at 2x the rate of standard search — [constructor.com](https://constructor.com/blog/how-agentic-ai-is-changing-product-discovery)
+  - Summary: Constructor and Avensia co-authored a post framing agentic AI as an evolution of product discovery rather than a replacement for search or merchandising. Three use cases were highlighted: turning broad shopper intent into useful results, making large assortments easier to understand, and resolving uncertainty on the product page. The post cites an August 2025 Constructor-Shopify survey: 64% of shoppers have tried generative AI tools (up from 51% in 2024), 58% are comfortable using AI for shopping help, and 60% would use an AI agent for product discovery. A major US retailer reported agent users converting at twice the rate of standard search, though the post cautioned that selection bias may inflate the gap.
+  - People: Aqib Khan (Director of AI & Agents, Constructor), Asa Steen (Senior Commerce Advisor, Avensia)
+  - Counterparties: Avensia (co-author / commerce consultancy), Shopify (survey partner)
+  - Numbers: 64% of shoppers have tried generative AI tools (up from 51% in 2024); 58% comfortable using AI for shopping help; 60% would use an AI agent for product discovery; 38% have already used an AI shopping agent; 2x conversion rate for agent users vs standard search (one US retailer)
 - **2026-12-07** — Opened Discovery MCP so external AI assistants can pull Constructor's ranked product results instead of crawling catalogs, and added UCP support so agents can find the endpoint — [constructor.com](https://constructor.com/blog/discovery-mcp-site-search-ai-agents)
   - Summary: Constructor published a post saying Discovery MCP is available now: an AI assistant sends a shopper's request to Constructor's Commerce Reasoning Engine and gets back a ranked product list that carries the retailer's relevance settings, merchandising rules and stock data, rather than scraping product pages and guessing. It also said it supports UCP (Universal Commerce Protocol) so agents can discover that the MCP server exists without a bespoke integration per assistant. Constructor positions MCP as the layer after AEO — the catalog gets understood, then the merchandising strategy is applied inside the assistant.
   - Counterparties: UCP / Universal Commerce Protocol (agent-discovery standard)

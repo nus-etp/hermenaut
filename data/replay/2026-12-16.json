@@ -1,0 +1,338 @@
+{
+  "candidates": [
+    {
+      "company": "Constructor.io",
+      "dedup_key": "https://constructor.com/blog/how-agentic-ai-is-changing-product-discovery",
+      "description": "Written by Aqib Khan, Director of AI &amp; Agents, Constructor, and Asa Steen, Senior Commerce Advisor, Avensia",
+      "headline": "How Agentic AI Is Changing Product Discovery | Constructor",
+      "link": "https://constructor.com/blog/how-agentic-ai-is-changing-product-discovery",
+      "pubDate": "Tue, 15 Dec 2026 16:17:13 GMT",
+      "source": "Constructor.io \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/role-of-worm-technology-in-pos-and-fiscal-law/",
+      "description": "",
+      "headline": "Role of WORM technology in POS and Fiscal law",
+      "link": "https://www.flexxon.com/role-of-worm-technology-in-pos-and-fiscal-law/",
+      "pre_extracted": false,
+      "pubDate": "September 13, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/new-dimension-to-security-storage-devices-with-xsign/",
+      "description": "",
+      "headline": "Flexxon adds new dimension to security storage devices with Xsign",
+      "link": "https://www.flexxon.com/new-dimension-to-security-storage-devices-with-xsign/",
+      "pre_extracted": false,
+      "pubDate": "September 11, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/3d-nand-challenges-for-industrial-applications/",
+      "description": "",
+      "headline": "3D NAND vs 2D NAND \u2013 Challenges in Industrial Applications",
+      "link": "https://www.flexxon.com/3d-nand-challenges-for-industrial-applications/",
+      "pre_extracted": false,
+      "pubDate": "August 25, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/from-viruses-to-ai-powered-mischief-cybersecurity-across-the-decades/",
+      "description": "",
+      "headline": "From Viruses to AI-Powered Mischief \u2013 Cybersecurity across the decades",
+      "link": "https://www.flexxon.com/from-viruses-to-ai-powered-mischief-cybersecurity-across-the-decades/",
+      "pre_extracted": false,
+      "pubDate": "August 22, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/beyond-the-cloud-entering-the-web3-0-horizon-for-greater-security/",
+      "description": "",
+      "headline": "Beyond the Cloud: Entering the Web3.0 horizon for greater security",
+      "link": "https://www.flexxon.com/beyond-the-cloud-entering-the-web3-0-horizon-for-greater-security/",
+      "pre_extracted": false,
+      "pubDate": "August 22, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/product-reviews-flexxon-worm-microsd-and-raspberry-pi-fxadv-ii-memory-storage-solution/",
+      "description": "",
+      "headline": "Product Reviews: Flexxon WORM MicroSD and Raspberry Pi FxAdv II memory storage solution",
+      "link": "https://www.flexxon.com/product-reviews-flexxon-worm-microsd-and-raspberry-pi-fxadv-ii-memory-storage-solution/",
+      "pre_extracted": false,
+      "pubDate": "August 21, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/cybersecurity-malaysia-signs-mou-with-flexxon-and-ai-msp-to-bring-intelligent-hardware-security-solutions-to-malaysia/",
+      "description": "",
+      "headline": "CyberSecurity Malaysia Signs MoU with Flexxon and AI MSP to Bring Intelligent Hardware Security Solutions to Malaysia",
+      "link": "https://www.flexxon.com/cybersecurity-malaysia-signs-mou-with-flexxon-and-ai-msp-to-bring-intelligent-hardware-security-solutions-to-malaysia/",
+      "pre_extracted": false,
+      "pubDate": "August 7, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/can-the-us-led-multinational-counterattack-stop-ransomwares-gold-rush/",
+      "description": "",
+      "headline": "Can The US-Led Multinational Counterattack Stop Ransomware\u2019s Gold Rush?",
+      "link": "https://www.flexxon.com/can-the-us-led-multinational-counterattack-stop-ransomwares-gold-rush/",
+      "pre_extracted": false,
+      "pubDate": "June 11, 2024",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Idle Logic",
+      "dedup_key": "appstore://6824047018/2.0.1",
+      "description": "Improvements and bug fixes.",
+      "headline": "Idle: AI Salon & Spa Booking 2.0.1 released on the App Store",
+      "link": "https://apps.apple.com/us/app/idle-ai-salon-spa-booking/id6824047018",
+      "pubDate": "2026-12-15",
+      "source": "Idle Logic \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "uHoo",
+      "dedup_key": "appstore://1084953997/11.13.8",
+      "description": "Bug fixes on Analytics and Data-summary views",
+      "headline": "uHoo 11.13.8 released on the App Store",
+      "link": "https://apps.apple.com/us/app/uhoo/id1084953997",
+      "pubDate": "2026-12-16",
+      "source": "uHoo \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/edge-grant-digital-marketing/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-15). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Edge Grant Digital Marketing",
+      "link": "https://addlly.ai/edge-grant-digital-marketing/",
+      "pubDate": "2026-12-15T09:21:28+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/podcast/",
+      "description": "New page listed in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-13). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Podcast",
+      "link": "https://addlly.ai/podcast/",
+      "pubDate": "2026-12-13T15:56:37+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Constructor.io",
+      "dedup_key": "https://constructor.com/blog/how-optimized-product-search-enhances-your-retail-media-network-strategy",
+      "description": "Page updated in the sitemap of Constructor.io's own website constructor.com (lastmod 2026-12-15). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "How Optimized Product Search Enhances Your Retail Media Network Strategy",
+      "link": "https://constructor.com/blog/how-optimized-product-search-enhances-your-retail-media-network-strategy",
+      "pubDate": "2026-12-15T00:00:00+00:00",
+      "source": "constructor.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Ecoworks",
+      "dedup_key": "https://www.ecoworks.sg/find-stations-2/",
+      "description": "Page updated in the sitemap of Ecoworks's own website ecoworks.sg (lastmod 2026-12-16). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Find Stations 2",
+      "link": "https://www.ecoworks.sg/find-stations-2/",
+      "pubDate": "2026-12-16T02:38:45+00:00",
+      "source": "ecoworks.sg sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/support/x-mask/",
+      "description": "New page listed in the sitemap of Flexxon's own website flexxon.com. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "X Mask",
+      "link": "https://www.flexxon.com/support/x-mask/",
+      "pubDate": "2026-12-16T08:00:34+00:00",
+      "source": "flexxon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/support/x-mask-pro/",
+      "description": "New page listed in the sitemap of Flexxon's own website flexxon.com. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "X Mask Pro",
+      "link": "https://www.flexxon.com/support/x-mask-pro/",
+      "pubDate": "2026-12-16T08:00:34+00:00",
+      "source": "flexxon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/support/worm-usb/",
+      "description": "New page listed in the sitemap of Flexxon's own website flexxon.com. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Worm Usb",
+      "link": "https://www.flexxon.com/support/worm-usb/",
+      "pubDate": "2026-12-16T08:00:34+00:00",
+      "source": "flexxon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/support/worm-memory-card/",
+      "description": "New page listed in the sitemap of Flexxon's own website flexxon.com. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Worm Memory Card",
+      "link": "https://www.flexxon.com/support/worm-memory-card/",
+      "pubDate": "2026-12-16T08:00:34+00:00",
+      "source": "flexxon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/support/worm-android-app/",
+      "description": "New page listed in the sitemap of Flexxon's own website flexxon.com. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Worm Android App",
+      "link": "https://www.flexxon.com/support/worm-android-app/",
+      "pubDate": "2026-12-16T08:00:34+00:00",
+      "source": "flexxon.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "MeMove",
+      "dedup_key": "https://www.memove.sg/manage/device/hello",
+      "description": "Page updated in the sitemap of MeMove's own website memove.sg (lastmod 2026-12-10). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Hello",
+      "link": "https://www.memove.sg/manage/device/hello",
+      "pubDate": "2026-12-10T00:00:00+00:00",
+      "source": "memove.sg sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/sg/blog/complete-guide-to-esops-in-singapore",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-16). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Complete Guide To Esops In Singapore",
+      "link": "https://www.qapita.com/sg/blog/complete-guide-to-esops-in-singapore",
+      "pubDate": "2026-12-16T07:52:05+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/in/blog/when-does-esop-valuation-trigger",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-16). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "When Does Esop Valuation Trigger",
+      "link": "https://www.qapita.com/in/blog/when-does-esop-valuation-trigger",
+      "pubDate": "2026-12-16T07:52:05+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/in/blog/what-is-form-sh-6-register-of-employee-stock-options",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-16). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Form Sh 6 Register Of Employee Stock Options",
+      "link": "https://www.qapita.com/in/blog/what-is-form-sh-6-register-of-employee-stock-options",
+      "pubDate": "2026-12-16T07:52:05+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/in/blog/esop-employee-communication-strategy",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-16). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Esop Employee Communication Strategy",
+      "link": "https://www.qapita.com/in/blog/esop-employee-communication-strategy",
+      "pubDate": "2026-12-16T07:52:05+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Qapita",
+      "dedup_key": "https://www.qapita.com/in/blog/whether-esops-mean-money-right-after-grant",
+      "description": "Page updated in the sitemap of Qapita's own website qapita.com (lastmod 2026-12-16). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Whether Esops Mean Money Right After Grant",
+      "link": "https://www.qapita.com/in/blog/whether-esops-mean-money-right-after-grant",
+      "pubDate": "2026-12-16T07:20:09+00:00",
+      "source": "qapita.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Thinklery",
+      "dedup_key": "https://thinklery.com/pages/pre-order-terms",
+      "description": "New page listed in the sitemap of Thinklery's own website thinklery.com. Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Pre Order Terms",
+      "link": "https://thinklery.com/pages/pre-order-terms",
+      "pubDate": "2026-12-16T08:00:34+00:00",
+      "source": "thinklery.com sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Addlly AI": "BLOCK71 Singapore-resident GenAI content-marketing startup (co-founders Tina Chopra (CEO) and Ronie Ganguly) operating a 'zero-prompt' AI content-creation suite \u2014 1-Click Blog Writer, AI Social Media Post Generator, multi-language Asian-market support; ASEAN Digital Awards 2025 Silver. Drop generic AI-marketing-tools coverage unless it names Addlly.",
+    "Constructor.io": "BLOCK71 Silicon Valley-affiliated US enterprise-eCommerce search and product-discovery platform (NLP + ML ranking, personalized search/browse/recommendations) used by Sephora, Petco, Bonobos, Target Australia. Drop items about unrelated 'constructor pattern' programming content or construction firms.",
+    "Ecoworks": "BLOCK71 Singapore-resident sustainability / cleantech startup. Drop unrelated 'Ecoworks' brand mentions (US construction-decarbonisation vendor, German renewable-energy firm share the name) unless the article explicitly references this BLOCK71 SG entity.",
+    "Flexxon": "BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng. Drop items that only mention generic flash-storage or unrelated 'X-PHY' physics content.",
+    "Idle Logic": "BLOCK71 Singapore-resident startup. Limited public-English information beyond the directory listing \u2014 drop unrelated 'Idle Logic' brand mentions unless the article explicitly references this BLOCK71 SG entity.",
+    "MeMove": "BLOCK71 Social Impact Hub-resident Singapore mobility/rehab venture (limited public-English information beyond the directory and a Facebook presence). Drop unrelated 'M:Move' / mobility-app branding unless the article references this BLOCK71 SIH entity. Likely focused on assistive-mobility for elderly / accessibility.",
+    "Qapita": "BLOCK71 Silicon Valley-listed Singapore-headquartered equity-management platform (cap-table, ESOP administration, secondary-share workflows) founded 2019 by Ravi Ravulaparthi (CEO), Lakshman Gupta (COO) and Vamsee Mohan (CTO); serves ~2,700 SEA/India companies. Carta challenger now powering Schwab Private Issuer Equity Services in the US. Drop unrelated Qatar/Q-brands.",
+    "Thinklery": "BLOCK71 Singapore-resident edtech / children's learning-products startup, formerly Spaceytales (ACRA rename to Thinklery Group; UEN 202405942H; spaceytales.com now redirects to thinklery.com). Drop unrelated namesakes unless the article explicitly references Thinklery or Spaceytales.",
+    "uHoo": "BLOCK71 Japan portfolio startup. Drop unrelated companies sharing the same name."
+  },
+  "fetch_failed": [],
+  "generated_at": "2026-12-16T08:18:03+00:00",
+  "jina_recovered": [
+    "https://vir.com.vn/rss_feed/",
+    "https://www.theedgesingapore.com/latest-news-echobox.rss"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 27,
+    "companies_matched": 9,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 0,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 2,
+    "llm_fetch_required": 3,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 61,
+    "sitemap_candidates": 16,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 1
+  }
+}
