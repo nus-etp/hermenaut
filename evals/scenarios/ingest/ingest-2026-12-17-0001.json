@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_drop/patsnap/patsnap.com",
+  "created_by": "write_scenarios@run 50156239385",
+  "expected": {
+    "company": "Patsnap",
+    "reason": "jev material=0.85",
+    "verdict": "keep"
+  },
+  "goal": "Keep 'Patsnap Receives Kipi Presidents Award For Ai Powered Ip Rd Innovation' for Patsnap",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-17-0001",
+  "input": {
+    "candidate": {
+      "description": "New page listed in the sitemap of Patsnap's own website patsnap.com (lastmod 2026-12-17). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "Patsnap"
+      ],
+      "source": "patsnap.com sitemap",
+      "title": "Patsnap Receives Kipi Presidents Award For Ai Powered Ip Rd Innovation",
+      "url": "https://www.patsnap.com/resources/blog/press_release/patsnap-receives-kipi-presidents-award-for-ai-powered-ip-rd-innovation"
+    },
+    "companies": {
+      "Patsnap": {
+        "description": "Singapore-headquartered IP intelligence and innovation analytics SaaS company."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-17",
+    "judge": "jev",
+    "judge_confidence": 0.74,
+    "kind": "judge_disagreement",
+    "run_id": "50156239385",
+    "source": "2026-12-17.jsonl",
+    "verdict_pipeline": "drop"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

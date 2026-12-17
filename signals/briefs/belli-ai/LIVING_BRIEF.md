@@ -30,10 +30,10 @@ _Total disclosed: $2.4M._
   - Summary: Belli AI placed second at the Vercel AI Accelerator Demo Day, presenting "Bookable Cargo" — a new concept for the air-cargo market. The presentation followed the company's earlier inclusion as a named alumni with signed enterprise customers in Vercel's 2026 AI Accelerator recap.
   - People: Jeff Pan (Co-Founder & CEO)
   - Counterparties: Vercel (accelerator host)
-- **2026-11-16** — Belli AI won an award at TechGala Singapore 2026 — [belli.ai](https://belli.ai/company/news/belli-wins-techgala-singapore-2026) (Also reported by: [belli.app](https://belli.app/company/news/belli-wins-techgala-singapore-2026))
-  - Summary: Belli AI was recognised at TechGala Singapore 2026, adding to its run of competition and award wins in late 2026. The company's news page celebrates the win alongside its earlier successes at The Pitch by Deel and the Vercel AI Accelerator Demo Day.
 
 ## Older signals
+- **2026-11-16** — Belli AI won an award at TechGala Singapore 2026 — [belli.ai](https://belli.ai/company/news/belli-wins-techgala-singapore-2026) (Also reported by: [belli.app](https://belli.app/company/news/belli-wins-techgala-singapore-2026))
+  - Summary: Belli AI was recognised at TechGala Singapore 2026, adding to its run of competition and award wins in late 2026. The company's news page celebrates the win alongside its earlier successes at The Pitch by Deel and the Vercel AI Accelerator Demo Day.
 - **2026-11-06** — Belli pitched as one of ten finalists at the Startup World Cup Grand Finale in San Francisco and did not win; ZymoChem took the US$1M investment prize — [belli.ai](https://www.belli.ai/company/news/belli-pitches-in-the-top-10-at-the-startup-world-cup-2026-grand-finale)
   - Summary: Belli reached the top ten of the Startup World Cup, Pegasus Tech Ventures' competition that ran more than 200 regional rounds across 60-plus countries in 2026, pitching on 6 November at the Hilton San Francisco Union Square as its Hong Kong representative. The regional champions were cut to ten on 4 November; ZymoChem won the US$1M investment prize, with LainTech second and Kauche third. Belli's pitch opened on a handwritten load-and-trim sheet and a manual build-up checklist to argue that airline cargo still runs on paper.
   - Counterparties: Pegasus Tech Ventures (competition organiser)
