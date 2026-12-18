@@ -13,6 +13,7 @@ import {
   metrics,
   sourcesBySlug,
 } from '~/lib/data'
+import { absoluteUrl, companyShareImage } from '~/lib/share'
 import { companyFeed, REPOSITORY_URL } from '~/lib/site'
 import { BriefHeader } from '../../_components/brief-header'
 import { BriefInfographic } from '../../_components/brief-infographic'
@@ -38,9 +39,26 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const company = companyBySlug.get(slug)
   if (!company) return {}
   const feed = hasChangeFeed(slug) ? companyFeed(slug) : undefined
+  const title = `${company.name} · hermenaut`
+  const description = company.thesis ?? (company.description || undefined)
+  const image = companyShareImage(company)
   return {
-    title: `${company.name} · hermenaut`,
-    description: company.thesis ?? (company.description || undefined),
+    title,
+    description,
+    robots: company.hasBrief ? undefined : { index: false, follow: true },
+    openGraph: {
+      type: 'article',
+      title,
+      description,
+      url: absoluteUrl(`/c/${slug}/`),
+      images: [{ url: image, alt: `${company.name} on hermenaut` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [image],
+    },
     alternates: feed
       ? {
           types: {
