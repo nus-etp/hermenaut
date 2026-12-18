@@ -17,6 +17,7 @@ import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 import { buildFeedFiles } from './feeds.mjs'
+import { buildWeeks } from './weekly.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const REPO_ROOT = resolve(__dirname, '../../../..')
@@ -1116,6 +1117,10 @@ writeFileSync(
 writeFileSync(
   join(OUT_DATA_DIR, 'editions.generated.json'),
   JSON.stringify({ signalTypes: SIGNAL_TYPE_PRIORITY, editions }),
+)
+writeFileSync(
+  join(OUT_DATA_DIR, 'weekly.generated.json'),
+  JSON.stringify(buildWeeks(editions)),
 )
 
 rmSync(OUT_PUBLIC_FEEDS, { recursive: true, force: true })
