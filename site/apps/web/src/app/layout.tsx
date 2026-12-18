@@ -5,7 +5,8 @@ import '~/app/globals.css'
 
 import { cx } from '~/lib/cn'
 import { playpenSans, sourceSans } from '~/lib/fonts'
-import { WATCHLIST_FEED } from '~/lib/site'
+import { DEFAULT_SHARE_IMAGE } from '~/lib/share'
+import { SITE_URL, WATCHLIST_FEED } from '~/lib/site'
 import { Footer } from './_components/footer'
 import { Header } from './_components/header'
 import { ClientProviders } from './provider'
@@ -15,12 +16,21 @@ const SITE_DESCRIPTION =
   'A daily market sheet of Southeast Asian climate and deep-tech companies, kept current by an autonomous agent over the NUSX watchlist.'
 
 export const metadata: Metadata = {
+  metadataBase: new URL(`${SITE_URL}/`),
   title: SITE_NAME,
   description: SITE_DESCRIPTION,
   openGraph: {
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
     siteName: SITE_NAME,
+    type: 'website',
+    images: [DEFAULT_SHARE_IMAGE],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: SITE_NAME,
+    description: SITE_DESCRIPTION,
+    images: [DEFAULT_SHARE_IMAGE],
   },
   alternates: {
     types: {
