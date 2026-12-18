@@ -4,13 +4,19 @@ import { format, parseISO } from 'date-fns'
 
 import type { Edition, Mover } from '~/lib/data'
 import { cx } from '~/lib/cn'
-import { allEditions, latestEdition, SIGNAL_TYPES } from '~/lib/data'
+import {
+  allEditions,
+  latestEdition,
+  latestWeek,
+  SIGNAL_TYPES,
+} from '~/lib/data'
 import { isQuietSignalType } from '~/lib/site'
 import { EditionDate } from '../_components/edition-date'
 import { EditionSignalTape } from '../_components/edition-signal-tape'
 import { editionHref, EditionStrip } from '../_components/edition-strip'
 import { sheetHeadClassName } from '../_components/sheet-table'
 import { Tape } from '../_components/tape'
+import { weekHref } from '../_components/weekly-strip'
 
 export const metadata: Metadata = {
   title: 'Today · hermenaut',
@@ -146,6 +152,7 @@ export default function TodayPage() {
   const latest = latestEdition()
   const months = groupByMonth(editions)
   const oldest = editions.at(-1)
+  const week = latestWeek()
 
   return (
     <div className="flex flex-col gap-6 pb-8">
@@ -166,6 +173,14 @@ export default function TodayPage() {
             )}{' '}
             · newest first · days with no signals publish no edition
           </p>
+          {week && (
+            <Link
+              href={weekHref(week.key)}
+              className="text-link hover:text-ink inline-flex min-h-11 items-center text-sm font-semibold underline sm:ml-auto sm:min-h-8"
+            >
+              Weekly roundup · week of {week.label}
+            </Link>
+          )}
         </div>
 
         <table className="w-full border-collapse">

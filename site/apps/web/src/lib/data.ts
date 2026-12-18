@@ -6,6 +6,7 @@ import fundingJson from '~/data/funding.generated.json'
 import metaJson from '~/data/meta.generated.json'
 import metricsJson from '~/data/metrics.generated.json'
 import sourcesJson from '~/data/sources.generated.json'
+import weeklyJson from '~/data/weekly.generated.json'
 
 export {
   UNCLASSIFIED_SECTOR,
@@ -150,6 +151,46 @@ export interface Edition {
   movers: Mover[]
 }
 
+export interface WeeklyMover {
+  slug?: string
+  name: string
+  sector?: string
+  signalCount: number
+  materialCount: number
+  daysMoved: number
+  signalTypeCounts: Partial<Record<SignalType, number>>
+}
+
+export interface WeeklySignal {
+  slug?: string
+  name: string
+  date: string
+  headline: string
+  sourceLabel?: string
+  url?: string
+}
+
+export interface WeeklyNotableGroup {
+  type: SignalType
+  signals: WeeklySignal[]
+}
+
+export interface Week {
+  key: string
+  start: string
+  end: string
+  label: string
+  summary: string
+  editionDates: string[]
+  companiesMoved: number
+  signalCount: number
+  signalTypeCounts: Partial<Record<SignalType, number>>
+  topMovers: WeeklyMover[]
+  notable: WeeklyNotableGroup[]
+  prevKey?: string
+  nextKey?: string
+}
+
 export interface SectorTagCount {
   tag: string
   count: number
@@ -217,6 +258,23 @@ export function latestEdition(): Edition | undefined {
 
 export function getEdition(date: string): Edition | undefined {
   return editionByDate.get(date)
+}
+
+const weeksNewestFirst = [...(weeklyJson as Week[])].sort((a, b) =>
+  a.key < b.key ? 1 : -1,
+)
+const weekByKey = new Map(weeksNewestFirst.map((week) => [week.key, week]))
+
+export function allWeeks(): Week[] {
+  return weeksNewestFirst
+}
+
+export function latestWeek(): Week | undefined {
+  return weeksNewestFirst[0]
+}
+
+export function getWeek(key: string): Week | undefined {
+  return weekByKey.get(key)
 }
 
 const slugsWithChangeFeed = new Set(
