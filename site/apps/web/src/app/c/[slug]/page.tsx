@@ -22,6 +22,7 @@ import {
   BriefRecord,
   BriefSources,
 } from '../../_components/brief-side'
+import { JsonLd, organizationJsonLd } from '../../_components/json-ld'
 import { Markdown } from '../../_components/markdown'
 
 interface Params {
@@ -68,6 +69,7 @@ export default async function CompanyPage({ params }: Params) {
 
   return (
     <article className="pb-4">
+      {brief ? <JsonLd data={organizationJsonLd(company)} /> : null}
       <BriefHeader
         company={company}
         companyMetrics={companyMetrics}

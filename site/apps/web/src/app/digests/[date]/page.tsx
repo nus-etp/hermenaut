@@ -5,6 +5,7 @@ import { format, parseISO } from 'date-fns'
 import { allEditions, getEdition, SIGNAL_TYPES } from '~/lib/data'
 import { EditionMovers } from '../../_components/edition-movers'
 import { EditionStrip } from '../../_components/edition-strip'
+import { editionJsonLd, JsonLd } from '../../_components/json-ld'
 
 interface Params {
   params: Promise<{ date: string }>
@@ -32,6 +33,7 @@ export default async function EditionPage({ params }: Params) {
 
   return (
     <article className="flex flex-col gap-5 pb-8">
+      <JsonLd data={editionJsonLd(edition)} />
       <EditionStrip edition={edition} titleAs="h1" />
       <EditionMovers movers={edition.movers} signalOrder={SIGNAL_TYPES} />
     </article>
