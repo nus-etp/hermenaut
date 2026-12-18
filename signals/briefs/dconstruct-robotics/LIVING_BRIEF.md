@@ -1,5 +1,5 @@
 # dConstruct Robotics — LIVING BRIEF
-_Last updated: 2026-12-18 09:10 UTC_
+_Last updated: 2026-12-18 22:42 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -19,7 +19,7 @@ _No disclosed funding._
 
 ## Recent signals
 ### Hiring
-- **2026-12-18** — Fifteen roles now open since mid-November across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend, cloud infrastructure), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/information-technology/ai-robotics-systems-engineer-dconstruct-robotics-30a42df74737c283b2e20e7ebcfbb543)
+- **2026-12-18** — Seventeen roles now open since mid-November across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend, cloud infrastructure), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/information-technology/ai-robotics-systems-engineer-dconstruct-robotics-30a42df74737c283b2e20e7ebcfbb543)
 
 ## Older signals
 - **2026-12-11** — dConstruct Robotics opened 13 new job postings across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/engineering/robotics-engineer-dconstruct-robotics-adf8061c97bf2d33790b89ea1f325d90)

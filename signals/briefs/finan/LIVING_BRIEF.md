@@ -1,5 +1,5 @@
 # Finan — LIVING BRIEF
-_Last updated: 2026-12-18 09:10 UTC_
+_Last updated: 2026-12-18 22:42 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -19,7 +19,7 @@ _Last material event: 2026-12-11 — Shipped iOS build 4.0.42, adding in-app tax
 _Total disclosed: $3.8M._
 
 ## Recent signals
-- **2026-12-17** — SoBanHang shipped iOS build 4.0.45, continuing the weekly release cadence that has seen ten builds since late October — [apps.apple.com](https://apps.apple.com/us/app/s%E1%BB%95-b%C3%A1n-h%C3%A0ng-qu%E1%BA%A3n-l%C3%BD-to%C3%A0n-di%E1%BB%87n/id1560099589)
+- **2026-12-17** — SoBanHang shipped iOS build 4.0.45, continuing the weekly release cadence — [apps.apple.com](https://apps.apple.com/us/app/s%E1%BB%95-b%C3%A1n-h%C3%A0ng-qu%E1%BA%A3n-l%C3%BD-to%C3%A0n-di%E1%BB%87n/id1560099589)
 - **2026-12-11** — Finan shipped iOS build 4.0.42, adding in-app tax estimation and store-deals feed — [apps.apple.com](https://apps.apple.com/us/app/s%E1%BB%95-b%C3%A1n-h%C3%A0ng-qu%E1%BA%A3n-l%C3%BD-to%C3%A0n-di%E1%BB%87n/id1560099589)
   - Summary: Build 4.0.42 is a feature release, adding in-app tax estimation and a store-deals feed. The version history on the listing shows where the product is moving: build 4.0.40 on 11 November added an in-app tax estimator, a store-deals feed, in-app purchase of a payment speaker, and safer offline selling that syncs orders and cash once connectivity returns. A roughly weekly cadence since 20 October reads as an actively maintained client, with the November feature work pointing at tax compliance and low-connectivity retail rather than new banking integrations.
   - Numbers: build 4.0.42 (2026-12-11); 4.0.40 feature release (2026-11-11); 10 builds since 2026-10-20; App Store rating 4.7 from 260 ratings
@@ -28,7 +28,7 @@ _Total disclosed: $3.8M._
 - **2026-11-26** — SoBanHang shipped iOS build 4.0.42, a bug-fix release inside a run of ten App Store builds since 20 October — [apps.apple.com](https://apps.apple.com/us/app/s%E1%BB%95-b%C3%A1n-h%C3%A0ng-qu%E1%BA%A3n-l%C3%BD-to%C3%A0n-di%E1%BB%87n/id1560099589)
   - Summary: Build 4.0.42 is maintenance only, but the version history on the listing shows where the product is moving: build 4.0.40 on 11 November added an in-app tax estimator, a store-deals feed, in-app purchase of a payment speaker, and safer offline selling that syncs orders and cash once connectivity returns. A roughly weekly cadence since 20 October reads as an actively maintained client, with the November feature work pointing at tax compliance and low-connectivity retail rather than new banking integrations.
   - Numbers: build 4.0.42 (2026-11-26); 4.0.40 feature release (2026-11-11); 10 builds since 2026-10-20; App Store rating 4.7 from 260 ratings
-- **2026-08-25** — Hong Leong Bank Vietnam's banking services are live inside SoBanHang, launched at a joint Ho Chi Minh City event for a voice-driven "Multitasking AI Assistant" that books orders, reconciles HLB account balances and preps period tax returns — [vietnam.vn](https://vietnam.vn/en/trai-nghiem-tro-ly-ai-da-nhiem-tieu-thuong-go-duoc-nut-that-van-hanh-kinh-doanh)
+- **2026-08-25** — Hong Leong Bank Vietnam's banking services are live inside SoBanHang, launched at a joint Ho Chi Minh City event for a voice-driven "Multitasking AI Assistant" that books orders, reconciles HLB account balances and preps period tax returns — [vietnam.vn](https://vietnam.vn/en/trai-nghiem-tro-ly-ai-da-nhiem-tieu-thuong-go-duoc-nut-that-van-hanh-kinh-doanh) (Also reported by: [vietnam.vn](https://www.vietnam.vn/en/vpbank-finan-va-mastercard-hop-tac-ra-mat-dong-the-ghi-no-phi-vat-ly))
   - Summary: Hong Leong Bank Vietnam (HLB) and SoBanHang staged a "Multitasking AI Assistant" launch in Ho Chi Minh City on 20 August 2026, reported by Báo Tiền Phong on 25 August. The assistant takes Vietnamese voice commands — a spoken order creates the order, deducts inventory, applies the discount and posts to the receivables ledger — and reconciles balance changes from the linked HLB account against real-time revenue and expenditure, flagging invoice discrepancies, chasing overdue debts and helping compile period tax returns. HLB frames the tie-up as banking embedded in the seller's existing sales-management app rather than a separate product, and the article sets out a longer-term plan to turn transparent sales data into a credit record that unlocks unsecured lending for household businesses — evidence that May's Hong Leong-led investment came with a broader strategic partnership, not just capital.
   - People: Fred Lim (Director of Digital Commercialization, Hong Leong Bank Berhad)
   - Counterparties: Hong Leong Bank Vietnam (banking partner and lead investor)

@@ -1,11 +1,11 @@
 # LittleLives — LIVING BRIEF
-_Last updated: 2026-12-11 09:17 UTC_
+_Last updated: 2026-12-18 22:42 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-LittleLives is a Singapore-based preschool SaaS provider (founded 2011 by Sun Ho, NUS Computing alumna) servicing ~1,000 schools across Singapore, Malaysia, China, Vietnam, and Cambodia with a holistic school-management platform for early-childhood centres. The company continues to ship updates to its iOS apps, with recent builds adding features like AI classroom assistants and parent-facing tools.
+LittleLives is a Singapore-based preschool SaaS provider (founded 2011 by Sun Ho, NUS Computing alumna) servicing ~1,000 schools across Singapore, Malaysia, China, Vietnam, and Cambodia with a holistic school-management platform for early-childhood centres. The company continues to ship updates to its iOS apps, with recent builds adding features like AI classroom assistants and parent-facing tools. A data breach in June 2026 exposed pupil and parent data at two Singapore preschool providers via a compromised vendor account — the incident has since been analysed by third-party security researchers.
 
-_Last material event: 2026-12-11 — Shipped version 1.5.22 of LittleLives for Parents on the App Store_
+_Last material event: 2026-12-18 — Third-party analysis of the June 2026 data breach published by SGAI Studio, detailing the attack vector and vendor fixes_
 
 ## Profile
 - Sector: SaaS / EdTech
@@ -18,6 +18,12 @@ _Last material event: 2026-12-11 — Shipped version 1.5.22 of LittleLives for P
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-18** — SGAI Studio published a detailed analysis of the LittleLives data breach: a compromised vendor account exposed pupil and parent data at two Singapore pre-school providers in June 2026, with the article outlining the attack vector and vendor fixes to copy — [sgai.sg](https://www.sgai.sg/en/blog/littlelives-data-breach-2026)
+  - Summary: Jay Qin of SGAI Studio analysed the June 2026 LittleLives breach, confirming the attack vector was unauthorised access to a vendor account — not a system-wide compromise. LittleLives made the breach public on 1 June 2026. Affected data included pupil names and ID details, class and centre information, parent/guardian contacts, and invoice/fee information. Banking details were not exposed (confirmed for PCF Sparkletots), and pupil photos and developmental records were hosted on a separate system and not accessed. No evidence other LittleLives clients' data was affected. The article outlines vendor fixes organisations should copy.
+  - People: Jay Qin (author, SGAI Studio)
+  - Counterparties: PCF Sparkletots (affected client), PDPC (regulator)
+  - Numbers: Two Singapore pre-school providers affected; breach disclosed 2026-06-01
+- **2026-12-18** — LittleLives shipped version 1.2.35 of UU School and 1.5.22 of UU Parents on the App Store, routine builds of its school-management and parent-facing clients — [apps.apple.com](https://apps.apple.com/us/app/uu-school/id6846873366)
 - **2026-12-11** — LittleLives shipped version 1.5.22 of LittleLives for Parents on the App Store, a routine build of the parent-facing client — [apps.apple.com](https://apps.apple.com/us/app/littlelives-for-parents/id6752276737)
 
 ## Older signals
@@ -34,7 +40,7 @@ _No disclosed funding._
   - Numbers: MoU signed 2026-11-05; release published 2026-11-20; ~200 attendees; 100 founders/CEOs/principals
 - **2026-06-26** — LittleLives — Preschool SaaS company profile — [sg.linkedin.com](https://sg.linkedin.com/company/littlelives)
 - **2026-06-26** — LittleLives careers — Join the team — [littlelives-talent.freshteam.com](https://littlelives-talent.freshteam.com/jobs)
-- **2026-06-07** — CyberInsure.sg analyses the LittleLives data breach, attributing it to a compromised user account; notes photos and developmental records were hosted separately and not accessed — [cyberinsure.sg](https://cyberinsure.sg/2026/after-the-littlelives-incident-urgent-cybersecurity-actions-for-singapore-preschools-and-smes)
+- **2026-06-07** — CyberInsure.sg analyses the LittleLives data breach, attributing it to a compromised user account; notes photos and developmental records were hosted separately and not accessed — [cyberinsure.sg](https://cyberinsure.sg/2026/after-the-littlelives-incident-urgent-cybersecurity-actions-for-singapore-preschools-and-smes) (Also reported by: [sgai.sg](https://www.sgai.sg/en/blog/littlelives-data-breach-2026))
 - **2026-06-07** — No banking details leaked in PCF Sparkletots data security incident, per follow-up report — [straitstimes.com](https://www.straitstimes.com/singapore/no-banking-details-leaked-in-pcf-sparkletots-pre-school-data-security-incident)
 - **2026-06-02** — LittleLives confirms unauthorised system access affecting two Singapore preschool clients — [littlelives.com](https://www.littlelives.com/id/community-events/press/security-announcement) (Also reported by: [littlelives.com](https://www.littlelives.com/community-events/press/security-announcement))
   - Summary: LittleLives identified unauthorised access to certain systems and, with external forensic support, assessed that the incident is limited to data of two Singapore preschool providers. The company is working with affected organisations, authorities, and external experts. No evidence other clients were affected.
@@ -47,3 +53,4 @@ _No disclosed funding._
 - Is LittleLives generating revenue, and at what scale?
 - Does the ECDA Sandbox project with Presbyterian Preschool Services convert into a paid network-wide rollout once the 12 months end?
 - Do the ASEAN CPD and bridging modules carry any LittleLives revenue share, or is the SEGi MoU purely a curriculum collaboration?
+- What security measures has LittleLives implemented since the June 2026 breach, and has the PDPC issued any enforcement action?

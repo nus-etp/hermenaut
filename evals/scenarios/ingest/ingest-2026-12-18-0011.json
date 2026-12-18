@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/littlelives/apps.apple.com",
+  "created_by": "write_scenarios@run 50387067401",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.47",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'UU School 1.2.35 released on the App Store' for LittleLives",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-18-0011",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "LittleLives"
+      ],
+      "source": "LittleLives",
+      "title": "UU School 1.2.35 released on the App Store",
+      "url": "https://apps.apple.com/us/app/uu-school/id6846873366"
+    },
+    "companies": {
+      "LittleLives": {
+        "description": "BLOCK71 Jakarta-listed Singapore preschool SaaS (founded 2011 by Sun Ho, NUS Computing alumna) running a holistic school-management system for early-childhood centres — attendance, time-in/out, temperature/height/weight, child portfolios, log books, fees, parent communication; ~1,000 schools across Singapore, Malaysia, China, Vietnam, Cambodia; MOE/ECDA-accredited, AECES Top Preschool Software. Made strategic acquisition of Illume Technology. Drop generic 'small / little lives' branding unless it names this entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-18",
+    "judge": "jev",
+    "judge_confidence": 0.76,
+    "kind": "judge_disagreement",
+    "run_id": "50387067401",
+    "source": "2026-12-18.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

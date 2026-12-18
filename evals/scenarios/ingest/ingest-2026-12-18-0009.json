@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/neu-battery-materials/mycareersfuture.gov.sg",
+  "created_by": "write_scenarios@run 50387067401",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.65",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Process Development Scientist (Optimisation and Scale-up) — Sciences / Laboratory / R&D' for NEU Battery Materials",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-18-0009",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "NEU Battery Materials"
+      ],
+      "source": "NEU Battery Materials",
+      "title": "Process Development Scientist (Optimisation and Scale-up) — Sciences / Laboratory / R&D",
+      "url": "https://www.mycareersfuture.gov.sg/job/sciences/process-development-scientist-neu-battery-materials-8152a1e715de4e4f51b9742732066738"
+    },
+    "companies": {
+      "NEU Battery Materials": {
+        "description": ""
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-18",
+    "judge": "jev",
+    "judge_confidence": 0.8,
+    "kind": "judge_disagreement",
+    "run_id": "50387067401",
+    "source": "2026-12-18.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

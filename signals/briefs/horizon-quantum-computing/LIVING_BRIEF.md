@@ -1,5 +1,5 @@
 # Horizon Quantum Computing — LIVING BRIEF
-_Last updated: 2026-12-13 08:04 UTC_
+_Last updated: 2026-12-18 22:42 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -23,6 +23,7 @@ _Last material event: 2026-11-09 — Announced successful pulse-level integratio
 _Total disclosed: $22.2M._
 
 ## Recent signals
+- **2026-12-18** — IPOS register shows a new patent application (Pending, Published): "SYSTEMS AND METHODS FOR PERFORMING QUANTUM COMPUTATIONS" (application 11202503329S) — [data.gov.sg](https://data.gov.sg/api/action/datastore_search?resource_id=d_cb395225d1dcf91cc795f83e572c5e0e&filters=%7B%22applicationNumber%22%3A%2211202503329S%22%7D)
 - **2026-12-09** — datacenterdynamics.com reported on Rigetti quantum computer deployment at Horizon Quantum's Singapore HQ; the first system is based on Rigetti's nine-qubit Novera processor and Quantum Machines' OPX1000 controller, with the testbed designed to host multiple quantum computers from different vendors — [datacenterdynamics.com](https://datacenterdynamics.com/en/news/rigetti-quantum-computer-to-be-deployed-at-horizon-quantum-hq-in-singapore/)
   - Summary: The article covers Horizon Quantum's establishment of a quantum testbed at its Singapore headquarters, with the first system based on Rigetti Computing's nine-qubit Novera quantum processor and OPX1000 controller from Quantum Machines. The integrated system was expected to be installed by early 2025 according to the article's content, though the piece was published December 9, 2026 — suggesting the article may be covering an older announcement. The testbed is designed to host multiple quantum computers from different vendors, and by acquiring its own hardware, Horizon gains full control over both hardware and software stacks, integrating quantum computing hardware with its Triple Alpha software stack. Joe Fitzsimons said tight integration between hardware and software is "the shortest path to truly useful quantum computing." The article also covers Rigetti's separate deployment of a 32-qubit Aspen computer in the UK at Oxford Instruments NanoScience.
   - People: Joe Fitzsimons (Founder and CEO, Horizon Quantum Computing), Subodh Kulkarni (CEO, Rigetti Computing), Dr. Itamar Sivan (Co-founder and CEO, Quantum Machines)

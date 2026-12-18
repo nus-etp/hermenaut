@@ -1,5 +1,5 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-18 09:10 UTC_
+_Last updated: 2026-12-18 22:42 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -28,7 +28,6 @@ _Total disclosed: $351.6M._
   - Summary: The three openings span AI engineering, life sciences data science, and APAC commercial leadership — a balanced mix suggesting both product build-out and regional expansion. The Head of Commercial role implies a push to grow revenue across Asia-Pacific markets.
 
 ### Hiring
-- **2026-11-24** — Six roles opened since mid-December: Product Support Specialist, Sales Development Representative (Graduates), AI Solutions Engineer (R&D), Senior AI Engineer, Data Scientist (Life Sciences), Head of Commercial (APAC) → broad hiring across support, sales, AI engineering, and regional commercial leadership, consistent with post-WIPO partnership build-out — [careers.patsnap.com](https://careers.patsnap.com/o/product-support-specialist)
 
 ## Older signals
 - **2026-12-08** — WIPO selected Patsnap to supply a historical patent sequence dataset covering nearly 50 years of protein and nucleotide sequences from seven jurisdictions (China, Japan, Korea, Canada, PCT/WO, EPO, and one more), now integrated into PATENTSCOPE, WIPO's free public patent search system — [financialpost.com](https://financialpost.com/press-releases/business-wire/patsnap-provides-almost-50-years-of-patent-sequence-data-to-wipo/)

@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/aircity/apps.apple.com",
+  "created_by": "write_scenarios@run 50387067401",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.62",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Euler 1.0.1 released on the App Store' for AirCity",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-18-0010",
+  "input": {
+    "candidate": {
+      "description": "Cập nhật bản vá lỗi và hoàn thiện tính năng",
+      "matched": [
+        "AirCity"
+      ],
+      "source": "AirCity",
+      "title": "Euler 1.0.1 released on the App Store",
+      "url": "https://apps.apple.com/us/app/euler/id6844413088"
+    },
+    "companies": {
+      "AirCity": {
+        "description": "BLOCK71 Saigon-resident Vietnamese AI/IoT smart-building management startup (founded late-2021 via Antler Singapore by three co-founders, seed-funded US$85K by Antler). Reduces residential operating staff (e.g., 10→3 per 1,000 rooms) and building op-costs up to 40% via AI maintenance prediction; 30+ clients, ~1,500 paid units across 60 locations in 5 cities; 2023 Smart City Award (IOC). Distinct from air-quality-monitoring vendors like tMonitor — drop pollution / AQI articles unless they name AirCity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-18",
+    "judge": "jev",
+    "judge_confidence": 0.84,
+    "kind": "judge_disagreement",
+    "run_id": "50387067401",
+    "source": "2026-12-18.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
