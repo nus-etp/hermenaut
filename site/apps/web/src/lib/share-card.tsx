@@ -182,43 +182,41 @@ function CardFooter({ footnote }: { footnote?: string }) {
 
 export function renderShareCard(content: ShareCardContent) {
   return new ImageResponse(
-    (
+    <div
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        width: '100%',
+        height: '100%',
+        backgroundColor: COLORS.paper,
+        padding: 36,
+      }}
+    >
       <div
         style={{
           display: 'flex',
           flexDirection: 'column',
-          width: '100%',
-          height: '100%',
-          backgroundColor: COLORS.paper,
-          padding: 36,
+          flex: 1,
+          backgroundColor: COLORS.field,
+          padding: '56px 64px 40px',
+          boxShadow: '0 6px 18px rgba(30, 43, 60, 0.18)',
         }}
       >
         <div
           style={{
             display: 'flex',
-            flexDirection: 'column',
             flex: 1,
-            backgroundColor: COLORS.field,
-            padding: '56px 64px 40px',
-            boxShadow: '0 6px 18px rgba(30, 43, 60, 0.18)',
+            alignItems: 'flex-start',
+            overflow: 'hidden',
+            paddingBottom: 24,
           }}
         >
-          <div
-            style={{
-              display: 'flex',
-              flex: 1,
-              alignItems: 'flex-start',
-              overflow: 'hidden',
-              paddingBottom: 24,
-            }}
-          >
-            <CardText content={content} />
-            <Mascot />
-          </div>
-          <CardFooter footnote={content.footnote} />
+          <CardText content={content} />
+          <Mascot />
         </div>
+        <CardFooter footnote={content.footnote} />
       </div>
-    ),
+    </div>,
     SHARE_CARD_SIZE,
   )
 }

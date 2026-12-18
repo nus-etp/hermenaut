@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 
 import {
   allEditions,
+  allWeeks,
   companies,
   latestEdition,
   metricsDataAsOf,
@@ -28,6 +29,7 @@ function staticEntries(): SitemapEntry[] {
     entry('/', latestDate),
     entry('/metrics/', metricsDataAsOf),
     entry('/digests/', latestDate),
+    entry('/weekly/', latestDate),
     entry('/about/'),
   ]
 }
@@ -38,6 +40,12 @@ function editionEntries(): SitemapEntry[] {
   )
 }
 
+function weekEntries(): SitemapEntry[] {
+  return allWeeks().map((week) =>
+    entry(`/weekly/${week.key}/`, [...week.editionDates].sort().at(-1)),
+  )
+}
+
 function companyEntries(): SitemapEntry[] {
   return companies
     .filter((company) => company.hasBrief)
@@ -45,5 +53,10 @@ function companyEntries(): SitemapEntry[] {
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [...staticEntries(), ...editionEntries(), ...companyEntries()]
+  return [
+    ...staticEntries(),
+    ...editionEntries(),
+    ...weekEntries(),
+    ...companyEntries(),
+  ]
 }

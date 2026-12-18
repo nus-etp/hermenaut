@@ -13,8 +13,10 @@ export function generateStaticParams() {
 }
 
 function companyEyebrow(company: Company) {
-  return [company.sector, company.region].filter(Boolean).join(' · ') ||
+  return (
+    [company.sector, company.region].filter(Boolean).join(' · ') ||
     'Watchlist company'
+  )
 }
 
 function companyFootnote(company: Company) {

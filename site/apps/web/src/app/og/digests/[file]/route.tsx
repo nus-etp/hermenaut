@@ -34,7 +34,11 @@ export async function GET(
   if (!edition) return new Response('Not found', { status: 404 })
   return renderShareCard({
     eyebrow: `Daily digest · ${format(parseISO(edition.date), 'd MMM yyyy')}`,
-    title: pluralize(edition.companiesMoved, 'company moved', 'companies moved'),
+    title: pluralize(
+      edition.companiesMoved,
+      'company moved',
+      'companies moved',
+    ),
     subtitle: topMoverNames(edition),
     footnote: pluralize(edition.signalCount, 'signal', 'signals'),
   })
