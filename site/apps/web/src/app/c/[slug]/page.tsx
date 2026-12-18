@@ -44,6 +44,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return {
     title,
     description,
+    robots: company.hasBrief ? undefined : { index: false, follow: true },
     openGraph: {
       type: 'article',
       title,
