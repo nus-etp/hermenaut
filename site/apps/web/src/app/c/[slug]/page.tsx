@@ -25,6 +25,7 @@ import {
 } from '../../_components/brief-side'
 import { JsonLd, organizationJsonLd } from '../../_components/json-ld'
 import { Markdown } from '../../_components/markdown'
+import { ShareEmbed } from '../../_components/share-embed'
 
 interface Params {
   params: Promise<{ slug: string }>
@@ -114,6 +115,7 @@ export default async function CompanyPage({ params }: Params) {
           className="flex min-w-0 flex-col gap-8"
         >
           <BriefRecord company={company} now={now} />
+          <ShareEmbed company={company} />
           <BriefFunding rounds={rounds} />
           <BriefSources sources={sources} />
         </aside>
