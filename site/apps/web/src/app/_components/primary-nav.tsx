@@ -24,6 +24,11 @@ const navItems: NavItem[] = [
     matches: (pathname) => pathname.startsWith('/digests'),
   },
   {
+    href: '/weekly/',
+    label: 'Weekly',
+    matches: (pathname) => pathname.startsWith('/weekly'),
+  },
+  {
     href: '/metrics/',
     label: 'Metrics',
     matches: (pathname) => pathname.startsWith('/metrics'),

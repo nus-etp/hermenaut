@@ -16,7 +16,9 @@ import {
 import { dirname, join, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
+import { buildBadgeFiles } from './badges.mjs'
 import { buildFeedFiles } from './feeds.mjs'
+import { buildWeeks } from './weekly.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
 const REPO_ROOT = resolve(__dirname, '../../../..')
@@ -28,6 +30,7 @@ const APP_ROOT = resolve(__dirname, '..')
 const OUT_DATA_DIR = join(APP_ROOT, 'src/data')
 const OUT_PUBLIC_BRIEFS = join(APP_ROOT, 'public/briefs')
 const OUT_PUBLIC_FEEDS = join(APP_ROOT, 'public/feeds')
+const OUT_PUBLIC_BADGES = join(APP_ROOT, 'public/badges')
 
 mkdirSync(OUT_DATA_DIR, { recursive: true })
 mkdirSync(OUT_PUBLIC_BRIEFS, { recursive: true })
@@ -1117,6 +1120,10 @@ writeFileSync(
   join(OUT_DATA_DIR, 'editions.generated.json'),
   JSON.stringify({ signalTypes: SIGNAL_TYPE_PRIORITY, editions }),
 )
+writeFileSync(
+  join(OUT_DATA_DIR, 'weekly.generated.json'),
+  JSON.stringify(buildWeeks(editions)),
+)
 
 rmSync(OUT_PUBLIC_FEEDS, { recursive: true, force: true })
 const feedFiles = buildFeedFiles(editions)
@@ -1129,6 +1136,13 @@ for (const [path, content] of feedFiles) {
   )
 }
 
+rmSync(OUT_PUBLIC_BADGES, { recursive: true, force: true })
+mkdirSync(OUT_PUBLIC_BADGES, { recursive: true })
+const badgeFiles = buildBadgeFiles(normalized)
+for (const [path, content] of badgeFiles) {
+  writeFileSync(join(OUT_PUBLIC_BADGES, path), content)
+}
+
 console.log(
-  `[build-data] ${meta.totalCompanies} companies, ${meta.totalBriefs} briefs, ${meta.totalDigests} digests, ${feedFiles.size} change feeds`,
+  `[build-data] ${meta.totalCompanies} companies, ${meta.totalBriefs} briefs, ${meta.totalDigests} digests, ${feedFiles.size} change feeds, ${badgeFiles.size} badges`,
 )

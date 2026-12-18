@@ -13,6 +13,7 @@ import {
   metrics,
   sourcesBySlug,
 } from '~/lib/data'
+import { absoluteUrl, companyShareImage } from '~/lib/share'
 import { companyFeed, REPOSITORY_URL } from '~/lib/site'
 import { BriefHeader } from '../../_components/brief-header'
 import { BriefInfographic } from '../../_components/brief-infographic'
@@ -22,7 +23,9 @@ import {
   BriefRecord,
   BriefSources,
 } from '../../_components/brief-side'
+import { JsonLd, organizationJsonLd } from '../../_components/json-ld'
 import { Markdown } from '../../_components/markdown'
+import { ShareEmbed } from '../../_components/share-embed'
 
 interface Params {
   params: Promise<{ slug: string }>
@@ -37,9 +40,26 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const company = companyBySlug.get(slug)
   if (!company) return {}
   const feed = hasChangeFeed(slug) ? companyFeed(slug) : undefined
+  const title = `${company.name} · hermenaut`
+  const description = company.thesis ?? (company.description || undefined)
+  const image = companyShareImage(company)
   return {
-    title: `${company.name} · hermenaut`,
-    description: company.thesis ?? (company.description || undefined),
+    title,
+    description,
+    robots: company.hasBrief ? undefined : { index: false, follow: true },
+    openGraph: {
+      type: 'article',
+      title,
+      description,
+      url: absoluteUrl(`/c/${slug}/`),
+      images: [{ url: image, alt: `${company.name} on hermenaut` }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [image],
+    },
     alternates: feed
       ? {
           types: {
@@ -68,6 +88,7 @@ export default async function CompanyPage({ params }: Params) {
 
   return (
     <article className="pb-4">
+      {brief ? <JsonLd data={organizationJsonLd(company)} /> : null}
       <BriefHeader
         company={company}
         companyMetrics={companyMetrics}
@@ -94,6 +115,7 @@ export default async function CompanyPage({ params }: Params) {
           className="flex min-w-0 flex-col gap-8"
         >
           <BriefRecord company={company} now={now} />
+          <ShareEmbed company={company} />
           <BriefFunding rounds={rounds} />
           <BriefSources sources={sources} />
         </aside>
