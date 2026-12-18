@@ -1,5 +1,5 @@
 # ConcreteAI — LIVING BRIEF
-_Last updated: 2026-11-01 21:16 UTC_
+_Last updated: 2026-12-18 09:10 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -17,7 +17,7 @@ _Last material event: 2026-08-04 — Selected as an APAC Pitch Day finalist in t
 _Total disclosed: $0.6M._
 
 ## Recent signals
-_none_
+- **2026-12-16** — NUS News profiles ConcreteAI's mission to cut concrete testing time and save costs on construction sites — [news.nus.edu.sg](https://news.nus.edu.sg/singapore-startup-concreteai-seeks-to-cut-concrete-testing-time-and-save-costs/)
 
 ## Older signals
 - **2026-10-09** — Tech in Asia coverage of ConcreteAI's IoT approach to replacing century-old concrete cube testing, putting the company at 60+ projects across four markets with LTA, Changi Airport Group and CDL among its clients — [techinasia.com](https://www.techinasia.com/replacing-centuryold-concrete-tests-iot)

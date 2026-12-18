@@ -26,12 +26,12 @@ _Total disclosed: $2.4M._
   - People: Jeff Pan (Co-Founder & CEO), Alex Khor (Co-Founder)
   - Counterparties: Deel (tournament host)
   - Numbers: US$50,000 prize; $15M total prize pool
+
+## Older signals
 - **2026-11-17** — Took second place at the Vercel AI Accelerator Demo Day with a pitch for Bookable Cargo, a new concept for the air-cargo market — [belli.ai](https://www.belli.ai/company/news/belli-at-vercel-ai-accelerator-demo-day)
   - Summary: Belli AI placed second at the Vercel AI Accelerator Demo Day, presenting "Bookable Cargo" — a new concept for the air-cargo market. The presentation followed the company's earlier inclusion as a named alumni with signed enterprise customers in Vercel's 2026 AI Accelerator recap.
   - People: Jeff Pan (Co-Founder & CEO)
   - Counterparties: Vercel (accelerator host)
-
-## Older signals
 - **2026-11-16** — Belli AI won an award at TechGala Singapore 2026 — [belli.ai](https://belli.ai/company/news/belli-wins-techgala-singapore-2026) (Also reported by: [belli.app](https://belli.app/company/news/belli-wins-techgala-singapore-2026))
   - Summary: Belli AI was recognised at TechGala Singapore 2026, adding to its run of competition and award wins in late 2026. The company's news page celebrates the win alongside its earlier successes at The Pitch by Deel and the Vercel AI Accelerator Demo Day.
 - **2026-11-06** — Belli pitched as one of ten finalists at the Startup World Cup Grand Finale in San Francisco and did not win; ZymoChem took the US$1M investment prize — [belli.ai](https://www.belli.ai/company/news/belli-pitches-in-the-top-10-at-the-startup-world-cup-2026-grand-finale)

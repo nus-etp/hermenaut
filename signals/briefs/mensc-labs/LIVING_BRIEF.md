@@ -1,5 +1,5 @@
 # MenSC Labs — LIVING BRIEF
-_Last updated: 2026-12-11 09:17 UTC_
+_Last updated: 2026-12-18 09:10 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -20,6 +20,7 @@ _No disclosed funding._
 _none_
 
 ## Older signals
+- **2026-11-05** — MenSC Labs presented its work to Dr Jill Biden at the FemTech Association Asia Roundtable — [linkedin.com](https://www.linkedin.com/feed/update/urn:li:activity:7524229717990887424)
 - **2026-09-13** — The Straits Times profiled MenSC Labs' menstrual-blood stem cell work: products now used by 10+ research labs across Singapore, Australia and the US, and a menstrual-blood analysis service is launching for clinical screening — [comp.nus.edu.sg](https://comp.nus.edu.sg/news-media/cna-digital-cna-explains-why-ai-leaders-are-calling-for-a-slowdown-and-what-makes-it-so-difficult-copy)
   - Summary: The Straits Times featured MenSC Labs, the femtech startup co-founded by NUS Business Analytics alumnus Kyle Lao with life-sciences specialist Immanuella Indradjaja, who set the company up in November 2024 to work with stem cells from menstrual blood for women's health. Its products are now used by more than 10 research labs in Singapore, Australia and the United States, and the company is launching a menstrual blood analysis service to help clinicians screen for conditions such as endometriosis, with longer-term ambitions to develop regenerative treatments for Asherman's syndrome and premature ovarian insufficiency. The founders said they have raised just under $100,000 so far, including a grant from NUS Enterprise.
   - People: Kyle Lao (Co-founder), Immanuella Indradjaja (Co-founder)

@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/zoala/apps.apple.com",
+  "created_by": "write_scenarios@run 50249528435",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.68",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Zoala 2.51.0 released on the App Store' for Zoala",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-18-0006",
+  "input": {
+    "candidate": {
+      "description": "Introducing our latest app update! We've made important bug fixes and improvements to the app. Enjoy the update!",
+      "matched": [
+        "Zoala"
+      ],
+      "source": "Zoala",
+      "title": "Zoala 2.51.0 released on the App Store",
+      "url": "https://apps.apple.com/us/app/zoala/id1629544700"
+    },
+    "companies": {
+      "Zoala": {
+        "description": "BLOCK71 Singapore-resident startup. Limited public-English information beyond the directory listing — drop unrelated 'Zoala' brand mentions unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-18",
+    "judge": "jev",
+    "judge_confidence": 0.96,
+    "kind": "judge_disagreement",
+    "run_id": "50249528435",
+    "source": "2026-12-18.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

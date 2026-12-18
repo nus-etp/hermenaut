@@ -1,7 +1,7 @@
 # Feed health
 
-_Last checked: 2026-12-17 (UTC)_  
-1 dead · 1 empty · 15 stale · 173 sources tracked  (dead = ≥3 consecutive failures; empty = ATS board with zero postings on ≥3 consecutive reads; stale = no new items in >45 days)
+_Last checked: 2026-12-18 (UTC)_  
+1 dead · 1 empty · 16 stale · 173 sources tracked  (dead = ≥3 consecutive failures; empty = ATS board with zero postings on ≥3 consecutive reads; stale = no new items in >45 days)
 
 Dead **firehose/rss** feeds are auto-recovered each run via the Parallel reader fallback in `collect-candidates.py`; a dead feed below is one even the reader couldn't reach, or a kind (`github_org`/`ats_jobs`) the Markdown fallback doesn't cover. Prune or replace those in `data/feeds.json` / `data/companies.json`.
 
@@ -9,13 +9,13 @@ Dead **firehose/rss** feeds are auto-recovered each run via the Parallel reader 
 
 | Feed | Kind | Fails | Last status | Jina-recoverable | Last error | URL |
 | --- | --- | --- | --- | --- | --- | --- |
-| The Edge Singapore | firehose | 13 | 403 | True | HTTP 403 | https://www.theedgesingapore.com/latest-news-echobox.rss |
+| The Edge Singapore | firehose | 14 | 403 | True | HTTP 403 | https://www.theedgesingapore.com/latest-news-echobox.rss |
 
 ## Empty ATS boards
 
 | Board | Kind | Empty reads | Last status | URL |
 | --- | --- | --- | --- | --- |
-| BEEX · careers | ats_jobs/mycareersfuture | 8 | 200 | https://api.mycareersfuture.gov.sg/v2/jobs?uen=201834961K&limit=100 |
+| BEEX · careers | ats_jobs/mycareersfuture | 9 | 200 | https://api.mycareersfuture.gov.sg/v2/jobs?uen=201834961K&limit=100 |
 
 ## Stale feeds
 
@@ -26,8 +26,8 @@ Dead **firehose/rss** feeds are auto-recovered each run via the Parallel reader 
 | The Moonbeam Co · blog | rss | 60 | 2026-10-18T19:22:42+00:00 | https://themoonbeam.co/feed/ |
 | Helios Applied Systems · news | rss | 60 | 2026-10-18T19:22:23+00:00 | https://www.heliosappliedsys.com/feed/ |
 | StaffAny · blog | rss | 60 | 2026-10-18T19:22:41+00:00 | https://www.staffany.com/feed/ |
-| Cento Ventures | firehose | 50 | 2026-10-27T21:11:27+00:00 | https://www.cento.vc/feed/ |
-| Mycotech · news | rss | 48 | 2026-10-29T21:44:04+00:00 | https://mycl.bio/feed/ |
+| Cento Ventures | firehose | 51 | 2026-10-27T21:11:27+00:00 | https://www.cento.vc/feed/ |
+| Mycotech · news | rss | 49 | 2026-10-29T21:44:04+00:00 | https://mycl.bio/feed/ |
 | AirCity · blog | html_scrape | 47 | 2026-10-31T10:24:36+00:00 | https://aircity.ai/blog |
 | insightic · blog | html_scrape | 47 | 2026-10-31T10:25:09+00:00 | https://insightic.io/blog |
 | lalia · press | html_scrape | 47 | 2026-10-31T10:25:10+00:00 | https://read.lalia.com.sg/press |
@@ -36,3 +36,4 @@ Dead **firehose/rss** feeds are auto-recovered each run via the Parallel reader 
 | seamless · blog | html_scrape | 47 | 2026-10-31T10:25:47+00:00 | https://www.seamless.sg/blog |
 | seamless · news | html_scrape | 47 | 2026-10-31T10:25:47+00:00 | https://www.seamless.sg/news |
 | Uniad · blog | html_scrape | 47 | 2026-10-31T10:25:58+00:00 | https://www.uniad.app/SG/blog |
+| Zoala · blog | rss | 46 | 2026-11-01T21:06:04+00:00 | https://zoala.co/feed/ |

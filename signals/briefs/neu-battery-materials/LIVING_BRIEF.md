@@ -1,5 +1,5 @@
 # NEU Battery Materials — LIVING BRIEF
-_Last updated: 2026-11-03 00:25 UTC_
+_Last updated: 2026-12-18 09:10 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -22,7 +22,7 @@ _Total disclosed: $4.3M._
 
 ## Recent signals
 ### Hiring
-- **2026-10-16** — Two October openings, a research scientist and a process engineer, are both technical and plant-side — consistent with ramping the 1,300 t/yr Tuas line rather than building a commercial team — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/engineering/process-engineer-neu-battery-materials-43dc28095fea4206f000d4c291563d2c)
+- **2026-11-20** — Three technical roles opened since October: a Process Development Scientist (optimisation and scale-up), a research scientist and a process engineer — all plant-side, consistent with ramping the 1,300 t/yr Tuas line rather than building a commercial team — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/sciences/process-development-scientist-neu-battery-materials-8152a1e715de4e4f51b9742732066738)
 
 ## Older signals
 - **2026-10-13** — NEU closed an oversubscribed US$7.6M round co-led by Shift4Good and SGInnovate, off its newly commissioned 1,300 t/yr Singapore LFP recycling plant, to ramp battery-grade lithium output and fund international expansion — [neumaterials.com](https://www.neumaterials.com/news/neu-battery-materials-closes-funding-round-to-scale-lfp-recycling-and-strengthen-lithium-supply-chain-resilience) (Also reported by: [techinasia.com](https://www.techinasia.com/news/neu-battery-materials-raises-76m-scale-lfp-recycling), [businesstimes.com.sg](https://www.businesstimes.com.sg/esg/singapore-lithium-battery-recycling-startup-neu-battery-materials-raises-us7-6-million), [e27.co](https://e27.co/neu-battery-materials-bags-us7-6m-to-mine-lithium-from-the-worlds-least-loved-battery-20261013/), [prnewswire.com](https://www.prnewswire.com/news-releases/neu-battery-materials-closes-oversubscribed-us7-6-million-funding-round-to-scale-lfp-recycling-and-strengthen-lithium-supply-chain-resilience-302905285.html), [straitstimes.com](https://www.straitstimes.com/singapore/environment/singapore-firm-neu-battery-materials-secures-us7-6m-to-scale-up-lithium-recycling-expand-overseas), [kr-asia.com](https://kr-asia.com/deals-in-brief-neu-battery-materials-raises-usd-7-6-million-onebyzero-secures-series-a-funding-12-china-investments-and-more))

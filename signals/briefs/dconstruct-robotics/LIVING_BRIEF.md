@@ -1,5 +1,5 @@
 # dConstruct Robotics — LIVING BRIEF
-_Last updated: 2026-12-11 09:17 UTC_
+_Last updated: 2026-12-18 09:10 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -18,12 +18,11 @@ _Last material event: 2026-12-11 — Opened 13 new job postings across engineeri
 _No disclosed funding._
 
 ## Recent signals
-- **2026-12-11** — dConstruct Robotics opened 13 new job postings across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/engineering/robotics-engineer-dconstruct-robotics-adf8061c97bf2d33790b89ea1f325d90)
-
 ### Hiring
-- **2026-12-11** — Thirteen roles opened since 12 November across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/engineering/robotics-engineer-dconstruct-robotics-adf8061c97bf2d33790b89ea1f325d90)
+- **2026-12-18** — Fifteen roles now open since mid-November across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend, cloud infrastructure), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/information-technology/ai-robotics-systems-engineer-dconstruct-robotics-30a42df74737c283b2e20e7ebcfbb543)
 
 ## Older signals
+- **2026-12-11** — dConstruct Robotics opened 13 new job postings across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/engineering/robotics-engineer-dconstruct-robotics-adf8061c97bf2d33790b89ea1f325d90)
 - **2026-11-11** — dConstruct Plus launched Digital Forest at JTC's Punggol Digital District, pairing in-district ad screens and commerce with robotic delivery and a Gushcloud creator-content tie-up — [dconstruct.ai](https://www.dconstruct.ai/news/dconstruct-launches-digital-forest)
   - Summary: dConstruct Plus, the creative and ecosystem arm of dConstruct Robotics, launched Digital Forest with JTC as a combined interactive-advertising, digital-content, commerce and robotics platform inside Punggol Digital District. Phase one puts digital screens at district locations including the Nexus and the hawker centre, with the platform exploring product discovery through ad content and robot delivery to points across the district. A separate partnership with Gushcloud International will explore KOL content and livestreaming; the release names no contract value, screen count or tenant commitments.
   - Counterparties: JTC (district partner), Gushcloud International (creator-content partner)

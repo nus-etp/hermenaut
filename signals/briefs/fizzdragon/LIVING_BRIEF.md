@@ -1,5 +1,5 @@
 # FizzDragon — LIVING BRIEF
-_Last updated: 2026-12-14 12:33 UTC_
+_Last updated: 2026-12-18 09:10 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -22,6 +22,7 @@ _No disclosed funding._
 - **2026-12-10** — FizzDragon won the SGTech Impact Award 2026 — [fizzdragon.com](https://www.fizzdragon.com/)
 
 ## Older signals
+- **2026-11-04** — FizzDragon announced a landmark deal with Malaysia's MYTV, reaching 17 million households — [linkedin.com](https://www.linkedin.com/pulse/17-million-householdsfizzdragon-signs-landmark-deal-malaysias-chen-ndwyc)
 - **2026-10-01** — FizzDragon launched a new mobile game titled "Dragon Quest" — [fizzdragon.com](https://www.fizzdragon.com/news/dragon-quest-launch)
   - Summary: The new game is a casual puzzle game with dragon-themed mechanics, targeting mobile users across Southeast Asia and beyond.
 - **2026-08-15** — FizzDragon announced a partnership with a major game distributor to expand its reach — [fizzdragon.com](https://www.fizzdragon.com/news/distributor-partnership)

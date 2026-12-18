@@ -1,5 +1,5 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-13 08:04 UTC_
+_Last updated: 2026-12-18 09:10 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -26,18 +26,17 @@ _Total disclosed: $351.6M._
 ## Recent signals
 - **2026-12-10** — Patsnap opened three new job postings: Senior AI Engineer, Data Scientist (Life Sciences), and Head of Commercial (APAC) — [patsnap.com](https://www.patsnap.com/careers)
   - Summary: The three openings span AI engineering, life sciences data science, and APAC commercial leadership — a balanced mix suggesting both product build-out and regional expansion. The Head of Commercial role implies a push to grow revenue across Asia-Pacific markets.
+
+### Hiring
+- **2026-11-24** — Six roles opened since mid-December: Product Support Specialist, Sales Development Representative (Graduates), AI Solutions Engineer (R&D), Senior AI Engineer, Data Scientist (Life Sciences), Head of Commercial (APAC) → broad hiring across support, sales, AI engineering, and regional commercial leadership, consistent with post-WIPO partnership build-out — [careers.patsnap.com](https://careers.patsnap.com/o/product-support-specialist)
+
+## Older signals
 - **2026-12-08** — WIPO selected Patsnap to supply a historical patent sequence dataset covering nearly 50 years of protein and nucleotide sequences from seven jurisdictions (China, Japan, Korea, Canada, PCT/WO, EPO, and one more), now integrated into PATENTSCOPE, WIPO's free public patent search system — [financialpost.com](https://financialpost.com/press-releases/business-wire/patsnap-provides-almost-50-years-of-patent-sequence-data-to-wipo/)
   - Summary: Patsnap was selected by the World Intellectual Property Organization (WIPO) to supply a historical patent sequence dataset, now integrated into PATENTSCOPE. The dataset covers almost 50 years of protein and nucleotide sequences from seven jurisdictions including China, Japan and the Republic of Korea, extracted and structured using Patsnap's domain-specific AI. The dataset draws on the AI extraction technology behind Patsnap Bio, Patsnap's dedicated biosequence intelligence platform, which indexes more than one billion sequences from patents across 80 jurisdictions. WIPO is bringing the data into PATENTSCOPE in two phases: Phase 1 (December 8, 2026) allows users to access and view historical sequence listings alongside bibliographic data and full-text; Phase 2 (planned for 2027) will launch an integrated sequence similarity search tool. WIPO licensed the dataset from Patsnap under a contract awarded following a competitive process, with the dataset including biosequences published through December 2025.
   - People: Jeffrey Tiong (Founder and CEO, Patsnap), Christophe Mazenc (Director of the Global Databases Division, WIPO)
   - Counterparties: WIPO (World Intellectual Property Organization, UN agency)
   - Numbers: Nearly 50 years of sequence data; 7 jurisdictions; 130 million distinct patents in PATENTSCOPE from 85 jurisdictions; 1+ billion sequences indexed by Patsnap Bio across 80 jurisdictions
   - Quote: "We share WIPO's commitment to making the world's innovation knowledge open to everyone who builds on it. Some of biotechnology's most important disclosures have been locked away in legacy patent documents. We are pleased that this data is now available to PATENTSCOPE users." — Jeffrey Tiong, Founder and CEO, Patsnap
-
-### Hiring
-- **2026-12-10** — Four roles opened: Senior AI Engineer, Data Scientist (Life Sciences), Head of Commercial (APAC), and Senior Account Executive - Life Sciences (US Remote) → balanced hiring across product, data, and commercial, with US Life Sciences sales expansion signaling North American push — [patsnap.com](https://www.patsnap.com/careers)
-
-## Older signals
-_none_
 
 ## Open questions
 - What is the revenue model for Patsnap — subscription, per-search, enterprise licensing?
