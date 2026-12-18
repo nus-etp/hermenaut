@@ -77,6 +77,8 @@ jobs:
   # ---------------------------------------------------------------------------
   hermes:
     runs-on: ubuntu-latest
+    env:
+      TERMINAL_CWD: ${{ github.workspace }}
     outputs:
       # 'true' only after Install Hermes fetched, checksum-verified, installed,
       # and confirmed `hermes` is on PATH. Empty on any download/install failure
