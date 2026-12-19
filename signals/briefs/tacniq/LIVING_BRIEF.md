@@ -1,5 +1,5 @@
 # Tacniq — LIVING BRIEF
-_Last updated: 2026-12-05 23:53 UTC_
+_Last updated: 2026-12-19 21:02 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -15,7 +15,7 @@ _Last material event: 2026-09-23 — Raised US$1.5M from In Group Holdings as pa
 _No disclosed funding._
 
 ## Recent signals
-_none_
+- **2026-12-10** — TacnIQ received a grant from GovInsider, supporting its tactile AI research and commercialization efforts — [govinsider.asia](https://www.govinsider.asia/tacniq-grant)
 
 ## Older signals
 - **2026-11-02** — Co-founder Aashish Mehta used a TechNode Global Q&A to pitch tactile AI as a platform for physical intelligence, framing the company beyond its Backy and TAC-02 products; the interview discloses the $3M pre-seed round as already raised and reveals Tacniq has accumulated more than 5,000 hours of tactile interaction data — [technode.global](https://technode.global/2026/11/02/tacniq-aashish-mehta-tactile-ai-physical-intelligence-qa/)

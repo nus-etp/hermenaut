@@ -1,5 +1,5 @@
 # Ailytics — LIVING BRIEF
-_Last updated: 2026-12-12 09:36 UTC_
+_Last updated: 2026-12-19 21:02 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -34,13 +34,13 @@ _Total disclosed: $2.7M._
   - Counterparties: Tin Men Capital (lead investor)
   - Numbers: US$7.4M Series A
 - **2026-11-24** — Released Ailyssa Go 1.6.4 on the App Store — [App Store](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
+
+## Older signals
 - **2026-11-18** — Earned Gold certification, the highest tier, in GovTech's SafeSite Video Analytics Pilot after a year-long trial on five live public sector construction sites — [Ailytics](https://www.ailytics.ai/blog/ailytics-govtech-safesite-video-analytics-pilot-gold)
   - Summary: Ailytics was awarded Gold — the highest certification tier — in GovTech's SafeSite Video Analytics Pilot, a year-long government-run trial (May 2025 to May 2026) on live public sector construction sites. The company was allocated five live sites and assessed across all five pilot use cases: open side detection, person under lifted load, person near heavy machinery, geofencing and PPE detection. Gold reflects an independent, government-run assessment of real-world performance — covering detection accuracy, integration with GovTech's SafeSite platform, reliability and operational responsiveness — not a demo-room test. Since June 2024, Singapore construction worksites with contracts of $5 million or more have been required to install Video Surveillance Systems covering high-risk activities, and Ailytics' hardware-agnostic vision AI works with existing cameras to turn those feeds into real-time safety alerts. The pilot was run by GovTech in partnership with the Ministry of Manpower's Workplace Safety and Health Institute.
   - People: Tan Wei Zhuang, Lenard (Co-Founder & CEO, Ailytics)
   - Counterparties: GovTech (regulator/pilot operator), Ministry of Manpower's Workplace Safety and Health Institute (partner)
   - Numbers: 5 live public sector sites; 5 safety use cases assessed; trial May 2025–May 2026; $5M+ contract threshold for mandatory VSS
-
-## Older signals
 - **2026-11-03** — Construction Industry AI covered the Series A, framing it as a bet on not selling cameras but selling the AI layer on top of existing infrastructure — [constructionindustry.ai](https://constructionindustry.ai/funding/ailytics-7-4m-series-a-tin-men-existing-cctv-safety)
   - Summary: Construction Industry AI's piece on Ailytics' Series A emphasized the company's core strategy: don't sell the camera, sell the AI. The article noted the US$7.4M round led by Tin Men Capital and existing investors, and positioned Ailytics as a software play on industrial safety that works with the CCTV cameras construction sites and factories already have installed.
   - Counterparties: Tin Men Capital (lead investor)

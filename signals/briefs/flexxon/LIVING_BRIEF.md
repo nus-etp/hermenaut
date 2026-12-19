@@ -1,5 +1,5 @@
 # Flexxon — LIVING BRIEF
-_Last updated: 2026-12-12 09:36 UTC_
+_Last updated: 2026-12-19 21:02 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -37,5 +37,4 @@ _No disclosed funding._
 
 ## Open questions
 - What is the timeline for the AI agent security gateway product — is it in development, pilot, or pre-release?
-- How many CyberCall awards has Flexxon received in total, and what was the scope of the first two?
 - What are the specifications and pricing of the X Mask Pro, and which industries or use cases is it initially targeting?

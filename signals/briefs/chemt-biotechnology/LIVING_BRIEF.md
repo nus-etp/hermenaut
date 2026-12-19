@@ -1,5 +1,5 @@
 # ChemT Biotechnology — LIVING BRIEF
-_Last updated: 2026-11-01 21:16 UTC_
+_Last updated: 2026-12-19 21:02 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -15,7 +15,6 @@ _Last material event: 2026-10-07 — Selected for TechCrunch Disrupt 2026's Star
 _No disclosed funding._
 
 ## Recent signals
-_none_
 
 ## Older signals
 - **2026-10-07** — Selected as one of 200 startups in TechCrunch Disrupt 2026's Startup Battlefield 200, pitching to investors and TechCrunch editors in San Francisco on 13–15 October — [chemtbio.com](https://www.chemtbio.com/news19-1)
@@ -41,4 +40,3 @@ _none_
 ## Open questions
 - What is ChemT's current commercial stage — has CelMo™ or Chemplify™ reached paying customers, and is any revenue being generated?
 - Which of the 40+ pharma/biotech/CDMO partners is ChemT closest to deployment with, and in which geographies?
-- The QuickFire pool is US$400,000 across four awardees but ChemT's individual share is undisclosed — how large is the grant against its US$5M raised to date?

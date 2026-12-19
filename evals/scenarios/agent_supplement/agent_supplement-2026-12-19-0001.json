@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/soundeye/govinsider.asia",
+  "created_by": "write_scenarios@run 50533738004",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.09",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Singapore General Hospital's virtual nursing team that works away from the bedside' for SoundEye",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-19-0001",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-11-03",
+      "matched": [
+        "SoundEye"
+      ],
+      "source": "govinsider.asia",
+      "title": "Singapore General Hospital's virtual nursing team that works away from the bedside",
+      "url": "https://govinsider.asia/intl-en/article/singapore-general-hospitals-virtual-nursing-team-that-works-away-from-the-bedside"
+    },
+    "companies": {
+      "SoundEye": {
+        "description": "BLOCK71 Social Impact Hub-resident Singapore social-enterprise deep-tech startup (A*STAR Institute of Infocomm Research origin) building wearable-free, privacy-preserving sensing for elderly fall / abnormal-event detection — Lasso combines LiDAR with sound recognition; 1,000+ deployments across airports (Changi), nursing homes, malls. NCSS Techbooster trusted vendor. Drop generic 'audio AI' / acoustic-monitoring news unless it names SoundEye."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-19",
+    "judge": "jev",
+    "judge_confidence": 0.96,
+    "kind": "judge_disagreement",
+    "run_id": "50533738004",
+    "source": "2026-12-19.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

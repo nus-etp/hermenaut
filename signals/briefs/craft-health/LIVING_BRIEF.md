@@ -1,11 +1,11 @@
 # Craft Health — LIVING BRIEF
-_Last updated: 2026-12-02 15:30 UTC_
+_Last updated: 2026-12-19 21:02 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Craft Health is a Singapore-based AI-powered dermatology startup founded in 2021 by two NUS graduate researchers, building a medical-grade skin analysis tool that runs on mobile devices. The company has won the 2026 SWC Asia Finale, secured two grants (SGInnovate seed and a US$1.2M NIES grant), and built a community of over 200,000 users. The latest signal — being featured in 3D Printing Industry for "Crafting a Smarter Future" — is a profile piece that recaps the company's trajectory but adds no new material event. The company remains in a pre-revenue, grant-funded stage with a strong research pedigree but no disclosed clinical validation or commercial deployment beyond the consumer app.
+Craft Health is a Singapore-based AI-powered dermatology startup founded in 2021 by two NUS graduate researchers, building a medical-grade skin analysis tool that runs on mobile devices. The company has won the 2026 SWC Asia Finale, secured two grants (SGInnovate seed and a US$1.2M NIES grant), and built a community of over 200,000 users. In November 2026, PharmaTher announced a North American distribution deal for Craft Health's CraftMake™ platform, marking the company's first confirmed commercial distribution partnership outside Southeast Asia.
 
-_Last material event: 2026-10-15 — Won the 2026 SWC Asia Finale, competing for a US$1M investment prize at the San Francisco Grand Finale_
+_Last material event: 2026-11-15 — PharmaTher enters North American distribution deal for CraftMake™_
 
 ## Profile
 - Sector: Health tech
@@ -25,6 +25,9 @@ _Total disclosed: $1.2M._
 _none_
 
 ## Older signals
+- **2026-11-15** — PharmaTher entered a North American distribution deal with Craft Health for CraftMake™ — [voxelematters.com](https://www.voxelmatters.com/pharmather-enters-north-american-deal-with-craft-health)
+  - Summary: PharmaTher announced a distribution partnership with Craft Health to bring its CraftMake™ platform to the North American market. This marks Craft Health's first confirmed commercial distribution deal outside Southeast Asia, expanding the company's reach beyond its Singapore and Malaysia operations.
+  - Counterparties: PharmaTher (distribution partner)
 - **2026-10-15** — Craft Health won the 2026 SWC Asia Finale, competing for a US$1M investment prize at the San Francisco Grand Finale — [craft-health.com](https://www.craft-health.com/news/2026/10/15/craft-health-wins-the-2026-swc-asia-finale)
   - Summary: Craft Health was crowned champion at the 2026 SWC Asia Finale, where it was judged on its AI-powered dermatology platform and commercial scalability. As regional champion, the team will travel to San Francisco in November 2026 for the SWC Grand Finale, competing for a US$1,000,000 investment prize. The win adds to Craft Health's competition track record, which includes the 2025 Singapore BioBank Challenge.
   - Numbers: US$1,000,000 Grand Finale investment prize; November 2026 Grand Finale

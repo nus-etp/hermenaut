@@ -1,5 +1,5 @@
 # SoundEye — LIVING BRIEF
-_Last updated: 2026-12-07 00:07 UTC_
+_Last updated: 2026-12-19 21:02 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -17,7 +17,6 @@ _Last material event: 2026-10-01 — LIGHTO deployments began in HDB homes, movi
 _No disclosed funding._
 
 ## Recent signals
-_none_
 
 ## Older signals
 - **2026-10-01** — Began LIGHTO deployments in HDB homes, extending its sensing platform from institutional care into residential public housing — [linkedin.com](https://linkedin.com/company/soundeye)

@@ -1,0 +1,308 @@
+{
+  "candidates": [
+    {
+      "company": "AirCity",
+      "dedup_key": "appstore://6848568516/1.0.0",
+      "description": "",
+      "headline": "IDICO Home Park 1.0.0 released on the App Store",
+      "link": "https://apps.apple.com/us/app/idico-home-park/id6848568516",
+      "pubDate": "2026-12-19",
+      "source": "AirCity \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "EcoMatcher",
+      "dedup_key": "https://www.ecomatcher.com/corporate-gifting-has-a-hidden-waste-problem/",
+      "description": "Walk into almost any corporate conference, trade show, or networking event, and you&#8217;ll likely leave with more than business cards: branded pens, notebooks, tote bags, water bottles, and perhaps a T-shirt. By the time you return home, you may have collected things you neither needed... \n The post  Corporate Gifting Has a Hidden Waste Problem  appeared first on  EcoMatcher .",
+      "headline": "Corporate Gifting Has a Hidden Waste Problem",
+      "link": "https://www.ecomatcher.com/corporate-gifting-has-a-hidden-waste-problem/",
+      "pubDate": "Tue, 15 Dec 2026 10:11:00 +0000",
+      "source": "EcoMatcher \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/brain-fog/",
+      "description": "Pernah nggak kamu tiba-tiba lupa mau ngomong apa padahal lagi di tengah-tengah percakapan? Meskipun tampak remeh, namun kondisi seperti ini bisa jadi ciri kalau kamu sedang mengalami kondisi yang disebut dengan brain fog.&#160; Brain fog memang bukan sebuah penyakit. Namun, kondisi ini bisa jadi membuat persiapan UTBK SNBT atau seleksi mandiri kamu jadi kurang maksimal. [&#8230;]",
+      "headline": "Apa Itu Brain Fog? Yuk, Simak Cara Mengatasinya Biar Nggak Gampang Ngantuk saat Belajar di Malam Hari!",
+      "link": "https://skuling.id/brain-fog/",
+      "pubDate": "Sat, 19 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/soal-tkp-sekolah-kedinasan-aspek-anti-radikalisme/",
+      "description": "Aspek anti-radikalisme menjadi salah satu pilar penilian yang sangat krusial dalam ujian masuk perguruan tinggi kedinasan. Sebagai calon aparatur negara yang akan mengabdi kepada bangsa, peserta dituntut untuk memiliki komitmen kebangsaan yang utuh, kesetiaan pada Pancasila dan NKRI, serta kepekaan tinggi terhadap potensi penyebaran paham radikal di lingkungan sekitar. \u200bMenguasai subtes ini membutuhkan pemahaman mendalam [&#8230;]",
+      "headline": "Soal TKP Sekolah Kedinasan Aspek Anti-Radikalisme: 10 Contoh Soal Disertai Pembahasan",
+      "link": "https://skuling.id/soal-tkp-sekolah-kedinasan-aspek-anti-radikalisme/",
+      "pubDate": "Thu, 17 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/utbk-snbt/",
+      "description": "Berbeda dengan SNBP yang penerimaannya dinilai berdasarkan nilai rapor dan prestasi, UTBK SNBT adalah jalur penerimaan mahasiswa baru di Perguruan Tinggi Negeri (PTN) melalui ujian tertulis berbasis komputer. Jalur tes berbasis komputer ini bisa diikuti bukan hanya lulusan SMA tahun 2027 saja, tetapi juga kalian yang gap year atau lulusan tahun sebelumnya pun juga bisa [&#8230;]",
+      "headline": "UTBK SNBT: Pengertian, Subtes, dan Aturan 2027",
+      "link": "https://skuling.id/utbk-snbt/",
+      "pubDate": "Wed, 16 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/literasi-ilmu-pengetahuan-utbk-2027/",
+      "description": "Salah satu perubahan yang cukup menarik perhatian dalam peluncuran SNPMB 2027 pada Selasa, 15 Desember 2026, adalah pergantian nama subtes Literasi dalam Bahasa Indonesia (LBI) menjadi Literasi Ilmu Pengetahuan (LIP). Jumlah soalnya tetap 30 soal, bukan 20 soal seperti yang sempat beredar, dan durasi keseluruhan UTBK SNBT tetap sama, yaitu 195 menit. Kini, Literasi Ilmu [&#8230;]",
+      "headline": "LBI Berubah Jadi Literasi Ilmu Pengetahuan di UTBK 2027, Kini Fokus pada Saintek dan Soshum",
+      "link": "https://skuling.id/literasi-ilmu-pengetahuan-utbk-2027/",
+      "pubDate": "Tue, 15 Dec 2026 04:42:08 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/sistem-penilaian-tkp-kedinasan/",
+      "description": "Tes Karakteristik Pribadi (TKP) sering kali menjadi batu sandungan utama bagi para peserta ujian seleksi masuk perguruan tinggi kedinasan. Berbeda dengan Tes Inteligensia Umum (TIU) atau Tes Wawasan Kebangsaan (TWK) yang memiliki jawaban benar tunggal, setiap opsi jawaban pada subtes TKP sejatinya memiliki nilai. \u200bBanyak peserta merasa sudah memilih jawaban yang paling bijak, tetapi skor [&#8230;]",
+      "headline": "Memahami Sistem Penilaian TKP Sekolah Kedinasan, Kenapa Jawaban yang Menurut Kita Benar Belum Tentu Poinnya 5? Begini Penjelasannya!",
+      "link": "https://skuling.id/sistem-penilaian-tkp-kedinasan/",
+      "pubDate": "Tue, 15 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/cara-daftar-ulang-snbp/",
+      "description": "Selamat! Kamu telah dinyatakan lolos SNBP 2027! Eits tapi tunggu sebentar! Kamu masih perlu melewati proses daftar ulang sebelum resmi dinyatakan jadi mahasiswa sebuah perguruan tinggi. Proses ini tidak hanya bertujuan untuk meyakinkan pihak PTN kalau kamu memang benar-benar mengambil jurusan dan PTN tersebut, tetapi juga penting untuk menentukan nominal Uang Kuliah Tunggal (UKT) yang [&#8230;]",
+      "headline": "Kamu Lolos SNBP 2027? Yuk, Cek Panduan Lengkap Daftar Ulang dan Cara Mengisi UKT!",
+      "link": "https://skuling.id/cara-daftar-ulang-snbp/",
+      "pubDate": "Sun, 13 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/universitas-terbaik-di-indonesia/",
+      "description": "QS World University Rankings (QS WUR) 2027 adalah edisi terbaru peringkat universitas dunia dari Quacquarelli Symonds (QS), lembaga asal Inggris, yang terbit pada 18 Juni 2026. Edisi ini menilai 1.504 universitas dan memuat 20 kampus Indonesia, turun dari 26 kampus pada edisi 2026. Universitas Indonesia (UI) kembali menjadi kampus terbaik di Indonesia di peringkat =191 [&#8230;]",
+      "headline": "15 Universitas Terbaik di Indonesia Versi QS WUR 2027",
+      "link": "https://skuling.id/universitas-terbaik-di-indonesia/",
+      "pubDate": "Sat, 12 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/nilai-tka-tinggi-tapi-nilai-rapor-rendah-bisakah-lolos-snbp/",
+      "description": "Tes Kemampuan Akademik (TKA) adalah salah satu jenis tes baru yang diperkenalkan oleh pemerintah Indonesia pada Seleksi Penerimaan Mahasiswa Baru (SPMB) tahun 2025-2026 lalu. Umumnya, soal-soal TKA dibuat lebih susah dibandingkan dengan soal ulangan harian biasa. Dengan demikian, seringkali nilai TKA lebih rendah dibandingkan dengan nilai rata-rata rapor. Namun demikian, bukan berarti jika nilai TKA [&#8230;]",
+      "headline": "Kalau Nilai TKA Tinggi Tapi Nilai Rapor Rendah, Bisakah Lolos SNBP? Simak Jawabannya Di Sini!",
+      "link": "https://skuling.id/nilai-tka-tinggi-tapi-nilai-rapor-rendah-bisakah-lolos-snbp/",
+      "pubDate": "Fri, 11 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/daftar-snbp-dan-span-ptkin-bersamaan/",
+      "description": "Sama-sama merupakan jalur masuk kuliah tanpa tes, SNBP dan SPAN-PTKIN adalah dua jalur masuk perguruan tinggi yang berbeda. Seleksi Prestasi Akademik Nasional Perguruan Tinggi Keagamaan Islam Negeri (SPAN PTKIN) adalah jalur masuk tanpa tes khusus untuk PTN Keagamaan Islam, seperti UIN.&#160; Sama seperti SNBP, siswa-siswi SMA sederajat yang ingin masuk PTN lewat jalur SPAN PTKIN [&#8230;]",
+      "headline": "Bolehkah Daftar SNBP dan SPAN PTKIN Bersamaan? Ini Jawabannya!",
+      "link": "https://skuling.id/daftar-snbp-dan-span-ptkin-bersamaan/",
+      "pubDate": "Wed, 09 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Skuling",
+      "dedup_key": "https://skuling.id/faktor-yang-mempengaruhi-kelulusan-snbp/",
+      "description": "Masuk PTN lewat jalur SNBP merupakan impian banyak orang. Karena selain tidak perlu mengikuti tes lagi, siswa-siswi yang lolos masuk PTN melalui jalur ini juga tidak perlu membayar IPI dan besaran UKT-nya juga bisa disesuaikan dengan kemampuan orang tua.&#160; SNBP dikenal sebagai \u201cjalur untung-untungan\u201d. Meskipun demikian, sebenarnya ada beberapa faktor yang cukup mempengaruhi peluang kelulusanmu [&#8230;]",
+      "headline": "7 Faktor yang Mempengaruhi Kelulusan SNBP 2027, Yuk Simak Baik-baik!",
+      "link": "https://skuling.id/faktor-yang-mempengaruhi-kelulusan-snbp/",
+      "pubDate": "Mon, 07 Dec 2026 02:00:00 +0000",
+      "source": "Skuling \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Taidii",
+      "dedup_key": "appstore://1038708557/4.43",
+      "description": "1.Optimize some interfaces 2.Optimize data loading",
+      "headline": "Posso Parent App 4.43 released on the App Store",
+      "link": "https://apps.apple.com/us/app/posso-parent-app/id1038708557",
+      "pubDate": "2026-12-17",
+      "source": "Taidii \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Taidii",
+      "dedup_key": "appstore://957294111/4.37",
+      "description": "1.Optimize some interfaces 2.Optimize data loading",
+      "headline": "Mulberry Learning Centre 4.37 released on the App Store",
+      "link": "https://apps.apple.com/us/app/mulberry-learning-centre/id957294111",
+      "pubDate": "2026-12-17",
+      "source": "Taidii \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Taidii",
+      "dedup_key": "appstore://1449692103/3.09",
+      "description": "1.Optimize some interfaces 2.Optimize data loading",
+      "headline": "Carpe Diem Singapore 3.09 released on the App Store",
+      "link": "https://apps.apple.com/us/app/carpe-diem-singapore/id1449692103",
+      "pubDate": "2026-12-17",
+      "source": "Taidii \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Taidii",
+      "dedup_key": "appstore://1596704030/2.2",
+      "description": "1.Optimize some interfaces 2.Optimize data loading",
+      "headline": "Greentree Montessori 2.2 released on the App Store",
+      "link": "https://apps.apple.com/us/app/greentree-montessori/id1596704030",
+      "pubDate": "2026-12-17",
+      "source": "Taidii \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Taidii",
+      "dedup_key": "appstore://1358582392/3.0",
+      "description": "1.Optimize some interfaces 2.Optimize data loading",
+      "headline": "Children's Cove Singapore 3.0 released on the App Store",
+      "link": "https://apps.apple.com/us/app/childrens-cove-singapore/id1358582392",
+      "pubDate": "2026-12-17",
+      "source": "Taidii \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/what-is-ai-search-visibility/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-19). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "What Is Ai Search Visibility",
+      "link": "https://addlly.ai/blog/what-is-ai-search-visibility/",
+      "pubDate": "2026-12-19T09:59:58+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/ai-search-visibility-checker-tool/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-19). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Ai Search Visibility Checker Tool",
+      "link": "https://addlly.ai/ai-search-visibility-checker-tool/",
+      "pubDate": "2026-12-19T09:49:16+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Finan",
+      "dedup_key": "https://finan.one/san-pham",
+      "description": "Page updated in the sitemap of Finan's own website finan.one (lastmod 2026-12-19). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "San Pham",
+      "link": "https://finan.one/san-pham",
+      "pubDate": "2026-12-19T18:07:09+00:00",
+      "source": "finan.one sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/yoga-studio-profit-calculator/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-19). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Yoga Studio Profit Calculator",
+      "link": "https://vibefam.com/yoga-studio-profit-calculator/",
+      "pubDate": "2026-12-19T18:07:30+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/yoga-studio-management-software/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-19). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Yoga Studio Management Software",
+      "link": "https://vibefam.com/yoga-studio-management-software/",
+      "pubDate": "2026-12-19T18:07:30+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/trust/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-19). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Trust",
+      "link": "https://vibefam.com/trust/",
+      "pubDate": "2026-12-19T18:07:30+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/thanks-member/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-19). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Thanks Member",
+      "link": "https://vibefam.com/thanks-member/",
+      "pubDate": "2026-12-19T18:07:30+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Vibefam",
+      "dedup_key": "https://vibefam.com/swim-school-software/",
+      "description": "Page updated in the sitemap of Vibefam's own website vibefam.com (lastmod 2026-12-19). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Swim School Software",
+      "link": "https://vibefam.com/swim-school-software/",
+      "pubDate": "2026-12-19T18:07:30+00:00",
+      "source": "vibefam.com sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Addlly AI": "BLOCK71 Singapore-resident GenAI content-marketing startup (co-founders Tina Chopra (CEO) and Ronie Ganguly) operating a 'zero-prompt' AI content-creation suite \u2014 1-Click Blog Writer, AI Social Media Post Generator, multi-language Asian-market support; ASEAN Digital Awards 2025 Silver. Drop generic AI-marketing-tools coverage unless it names Addlly.",
+    "AirCity": "BLOCK71 Saigon-resident Vietnamese AI/IoT smart-building management startup (founded late-2021 via Antler Singapore by three co-founders, seed-funded US$85K by Antler). Reduces residential operating staff (e.g., 10\u21923 per 1,000 rooms) and building op-costs up to 40% via AI maintenance prediction; 30+ clients, ~1,500 paid units across 60 locations in 5 cities; 2023 Smart City Award (IOC). Distinct from air-quality-monitoring vendors like tMonitor \u2014 drop pollution / AQI articles unless they name AirCity.",
+    "EcoMatcher": "BLOCK71 Bandung-listed Hong Kong-headquartered B-Corp (founded 2016 by Bas Fransen) operating a blockchain-tracked tree-planting / forest-management platform \u2014 TreeCorder data-capture app, TreeManager cloud system, Verra/Gold Standard carbon-certified TREES+ projects (partnership with VNV Advisory). Corporate customers include Grab and Procter & Gamble; ~50,000 customers globally. Drop generic 'eco' / matching-engine mentions.",
+    "Finan": "BLOCK71 Saigon-listed Singapore-headquartered (founders Hai Long Bui and Hai Nam Bui, mid-2021) SME-operating-system startup whose Vietnamese app SoBanHang gives micro-businesses sales/order/inventory/invoicing/cash-flow tools plus embedded financial services; >800K active business users, >US$5B transaction volume processed; Shinhan Store partnership with Shinhan Bank Vietnam. Drop generic 'finan' / 'finance' branding unless it names Finan / SoBanHang.",
+    "Skuling": "BLOCK71 Yogyakarta-resident Indonesian edutech startup building a gamified web learning platform \u2014 leaderboards, social discussion, performance analytics \u2014 targeting Indonesian primary/secondary education accessibility and engagement gaps. ~110,000 users across 502 of 514 Indonesian cities. Founded by Yudha Pratama Situmorang (Boston University Questrom MBA'24); 2024 Poets & Quants Most Disruptive MBA Startup. Drop generic 'schooling' / education-tech mentions.",
+    "Taidii": "BLOCK71 Suzhou-listed Singapore preschool / childcare-school-management SaaS (HQ Singapore, Suzhou ops listed twice in directory \u2014 folded here) covering attendance, billing, e-enrollment, e-forms, finance, parent-school communication; >50% private-school market share in Singapore; ECDA-approved vendor; VAMS 4S sub-second attendance / temperature device; presence in Singapore, China (Suzhou), UAE, Australia and the Philippines. Drop generic 'taid' / 'tide' branding news unless it names Taidii.",
+    "Vibefam": "BLOCK71 Singapore-resident community / wellness / events startup ('vibe' + 'fam'). Drop unrelated namesakes unless the article explicitly references this BLOCK71 SG entity."
+  },
+  "fetch_failed": [],
+  "generated_at": "2026-12-19T20:29:24+00:00",
+  "jina_recovered": [
+    "https://asiatechdaily.com/feed/",
+    "https://www.theedgesingapore.com/latest-news-echobox.rss"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 2,
+    "candidates": 25,
+    "companies_matched": 7,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 0,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 2,
+    "llm_fetch_required": 3,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 0,
+    "sitemap_candidates": 8,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 3
+  }
+}

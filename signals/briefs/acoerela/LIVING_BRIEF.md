@@ -1,5 +1,5 @@
 # Acoerela — LIVING BRIEF
-_Last updated: 2026-12-11 09:17 UTC_
+_Last updated: 2026-12-19 21:02 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -17,7 +17,6 @@ _Last material event: 2026-12-11 — Featured by NUS in a report on exosome dete
 _No disclosed funding._
 
 ## Recent signals
-_none_
 
 ## Older signals
 - **2026-07-27** — A third-party study labelled fetal-stem-cell extracellular vesicles with Acoerela's Aco-600 "according to the manufacturer's protocol" — the first use of the dye outside the co-founders' Sapienza/NUS groups seen this run — [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13447577/)
@@ -30,5 +29,4 @@ _none_
 
 ## Open questions
 - Has Acoerela raised any equity funding beyond NUS GRIP incubation support, or is the company still grant-funded?
-- Is the Beckman Coulter collaboration a development partnership, a distribution agreement, or a co-marketing arrangement?
 - Does Acoerela sell Aco-600 as a catalogue research reagent with published pricing, or supply it only through collaborations?
