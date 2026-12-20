@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/ajentik-ai/apps.apple.com",
+  "created_by": "write_scenarios@run 50676058434",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.33",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Elderwise 2.26.7 released on the App Store' for Ajentik AI",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-20-0001",
+  "input": {
+    "candidate": {
+      "description": "Sign in with Apple or Google, with fixes for account creation and Google sign-in on iPhone and iPad. This update also improves dark-mode colours and contrast across care, medication, health and assessment screens. Assessments include PHQ9 for patients and caregivers, GAD7, CGA and ICOPE Lite, with previously saved assessment history available.",
+      "matched": [
+        "Ajentik AI"
+      ],
+      "source": "Ajentik AI",
+      "title": "Elderwise 2.26.7 released on the App Store",
+      "url": "https://apps.apple.com/us/app/elderwise/id6746748329"
+    },
+    "companies": {
+      "Ajentik AI": {
+        "description": "BLOCK71 Singapore-resident agentic-AI startup (play on 'agentic'). Drop generic 'agentic AI' hype articles unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-20",
+    "judge": "jev",
+    "judge_confidence": 0.7,
+    "kind": "judge_disagreement",
+    "run_id": "50676058434",
+    "source": "2026-12-20.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

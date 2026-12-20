@@ -1,5 +1,5 @@
-# Ailytics — LIVING BRIEF
-_Last updated: 2026-12-19 21:02 UTC_
+|# Ailytics — LIVING BRIEF
+_Last updated: 2026-12-20 21:29 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -19,8 +19,8 @@ _Last material event: 2026-11-30 — Obayashi Singapore confirmed a US$2M strate
 _Total disclosed: $2.7M._
 
 ## Recent signals
-- **2026-12-11** — Released Ailyssa Go 1.6.6 on the App Store — [App Store](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
-- **2026-12-02** — Daily Synapse covered the US$7.4M Series A, noting the deliberately unglamorous strategy of selling software for existing CCTV rather than pushing new hardware — [dailysynapse.com](https://dailysynapse.com/news/ailytics-funding-industrial-vision-ai-expansion)
+- **2026-12-20** — Released Ailyssa Go 1.6.6 on the App Store — [App Store](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
+- **2026-12-11** — Daily Synapse covered the US$7.4M Series A, noting the deliberately unglamorous strategy of selling software for existing CCTV rather than pushing new hardware — [dailysynapse.com](https://dailysynapse.com/news/ailytics-funding-industrial-vision-ai-expansion)
   - Summary: Daily Synapse's coverage of Ailytics' Series A emphasizes the company's strategy of selling vision AI software that works with cameras sites already own, rather than pushing proprietary hardware. The article frames the US$7.4M round as backing a "deliberately unglamorous bet" on industrial safety, with Tin Men Capital leading and existing investors participating. The piece notes Ailytics' growth from 70 projects to 400+ deployments across 15 countries and its focus on heavy industries including construction, manufacturing, and logistics.
   - Counterparties: Tin Men Capital (lead investor)
   - Numbers: US$7.4M Series A; 400+ deployments in 15 countries
@@ -73,10 +73,10 @@ _Total disclosed: $2.7M._
   - People: Tan Wei Zhuang (CEO, Ailytics), Tetsuharu Furuta (Director & COO, Safie)
   - Counterparties: Safie (cloud video platform partner), Enterprise Singapore, Tokyo Metropolitan Government
   - Quote: "Japan is a market we deeply respect, with world-class industrial standards and a strong culture of safety, and Safie is exactly the right partner to help us earn trust there." — Tan Wei Zhuang, CEO, Ailytics
-- **2026-05-20** — Partnered with Safie for market entry into Japan, extending its AI monitoring platform beyond Southeast Asia — [ailyitics.ai](https://www.ailytics.ai/news/winning-at-the-design-ai-and-tech-awards)
-- **2026-05-20** — Won first place at the Supernova Challenge, an industry competition, validating its technology in a public forum — [ailyitics.ai](https://www.ailytics.ai/news/we-won-first-place-at-the-supernova-challenge)
-- **2026-05-20** — Featured on The Business Times in April 2026, gaining mainstream business media coverage in Singapore — [ailyitics.ai](https://www.ailytics.ai/news/april-2026-business-times-feature)
-- **2026-05-20** — Published its 2025 retrospective marking five years of operations, reflecting on growth and milestones achieved — [ailyitics.ai](https://www.ailytics.ai/news/turning-five-our-2025-retrospective)
+- **2026-05-20** — Partnered with Safie for market entry into Japan, extending its AI monitoring platform beyond Southeast Asia — [ailytics.ai](https://www.ailytics.ai/news/winning-at-the-design-ai-and-tech-awards)
+- **2026-05-20** — Won first place at the Supernova Challenge, an industry competition, validating its technology in a public forum — [ailytics.ai](https://www.ailytics.ai/news/we-won-first-place-at-the-supernova-challenge)
+- **2026-05-20** — Featured on The Business Times in April 2026, gaining mainstream business media coverage in Singapore — [ailytics.ai](https://www.ailytics.ai/news/april-2026-business-times-feature)
+- **2026-05-20** — Published its 2025 retrospective marking five years of operations, reflecting on growth and milestones achieved — [ailytics.ai](https://www.ailytics.ai/news/turning-five-our-2025-retrospective)
 
 ## Open questions
 - What valuation did the US$7.4M Series A set, and what equity did Safie and Obayashi Singapore — now identified as the previously unnamed Japanese construction investor — take for their participation?

@@ -15,6 +15,7 @@ _Last material event: 2026-10-07 — Selected for TechCrunch Disrupt 2026's Star
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-10-07** — Selected as one of 200 startups in TechCrunch Disrupt 2026's Startup Battlefield 200, pitching to investors and TechCrunch editors in San Francisco on 13–15 October — [chemtbio.com](https://www.chemtbio.com/news19-1)

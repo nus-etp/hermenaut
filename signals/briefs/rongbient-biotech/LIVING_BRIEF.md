@@ -16,6 +16,7 @@ _Last material event: none on record_
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-08-14** — Rongbient pitched at NIC Scale X Demo Day in Hanoi as one of the programme's top 10 startups, carrying its seaweed biofiltration systems, shrimp-survival feed additives and biomaterial by-products to Vietnamese and Japanese investors — [vietnam.vn](https://www.vietnam.vn/en/ket-noi-startup-viet-nam-voi-he-sinh-thai-cong-nghe-va-dau-tu-nhat-ban)

@@ -1,0 +1,127 @@
+{
+  "candidates": [
+    {
+      "company": "Ajentik AI",
+      "dedup_key": "appstore://6746748329/2.26.7",
+      "description": "Sign in with Apple or Google, with fixes for account creation and Google sign-in on iPhone and iPad. This update also improves dark-mode colours and contrast across care, medication, health and assessment screens. Assessments include PHQ9 for patients and caregivers, GAD7, CGA and ICOPE Lite, with previously saved assessment history available.",
+      "headline": "Elderwise 2.26.7 released on the App Store",
+      "link": "https://apps.apple.com/us/app/elderwise/id6746748329",
+      "pubDate": "2026-12-20",
+      "source": "Ajentik AI \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/blog/housekeeping-management/",
+      "description": "Effective housekeeping management for short-term rentals is fundamentally different from hotel operations. In a hotel, most rooms are occupied for...",
+      "headline": "Housekeeping Management for Short-Term Rentals | Doinn",
+      "link": "https://doinn.co/blog/housekeeping-management/",
+      "pubDate": "Sun, 20 Dec 2026 07:53:00 +0000",
+      "source": "Doinn APAC \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Singapore Sapiens Technology",
+      "dedup_key": "appstore://6746299015/2.4.6",
+      "description": "Fixed some known issues.",
+      "headline": "Agnes \u2014 Your AI for Life 2.4.6 released on the App Store",
+      "link": "https://apps.apple.com/us/app/agnes-your-ai-for-life/id6746299015",
+      "pubDate": "2026-12-19",
+      "source": "Singapore Sapiens Technology \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Singapore Sapiens Technology",
+      "dedup_key": "appstore://6759652398/1.2.7",
+      "description": "Fixed some known issues.",
+      "headline": "Echo - Your AI Story World 1.2.7 released on the App Store",
+      "link": "https://apps.apple.com/us/app/echo-your-ai-story-world/id6759652398",
+      "pubDate": "2026-12-19",
+      "source": "Singapore Sapiens Technology \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Taidii",
+      "dedup_key": "appstore://6504746131/2.5",
+      "description": "1.Optimize some interfaces 2.Optimize data loading",
+      "headline": "NAFA Arts 2.5 released on the App Store",
+      "link": "https://apps.apple.com/us/app/nafa-arts/id6504746131",
+      "pubDate": "2026-12-17",
+      "source": "Taidii \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Taidii",
+      "dedup_key": "appstore://1488888850/3.78",
+      "description": "1.Optimize some interfaces 2.Optimize data loading",
+      "headline": "MindChamps PreSchool 3.78 released on the App Store",
+      "link": "https://apps.apple.com/us/app/mindchamps-preschool/id1488888850",
+      "pubDate": "2026-12-17",
+      "source": "Taidii \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Addlly AI",
+      "dedup_key": "https://addlly.ai/blog/generative-engine-optimization-geo-agencies/",
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-20). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Generative Engine Optimization Geo Agencies",
+      "link": "https://addlly.ai/blog/generative-engine-optimization-geo-agencies/",
+      "pubDate": "2026-12-20T06:19:57+00:00",
+      "source": "addlly.ai sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Addlly AI": "BLOCK71 Singapore-resident GenAI content-marketing startup (co-founders Tina Chopra (CEO) and Ronie Ganguly) operating a 'zero-prompt' AI content-creation suite \u2014 1-Click Blog Writer, AI Social Media Post Generator, multi-language Asian-market support; ASEAN Digital Awards 2025 Silver. Drop generic AI-marketing-tools coverage unless it names Addlly.",
+    "Ajentik AI": "BLOCK71 Singapore-resident agentic-AI startup (play on 'agentic'). Drop generic 'agentic AI' hype articles unless the article explicitly references this BLOCK71 SG entity.",
+    "Doinn APAC": "BLOCK71 Singapore-resident APAC arm of Doinn \u2014 an online marketplace connecting hosts / property-managers with cleaning, laundry and linen services. Drop unrelated 'Doinn' brand mentions unless the article explicitly references this BLOCK71 SG-listed APAC entity.",
+    "Singapore Sapiens Technology": "BLOCK71 Singapore-resident technology startup. Drop unrelated 'Sapiens' brand mentions (Sapiens International insurance software, etc.) unless the article explicitly references this BLOCK71 SG entity.",
+    "Taidii": "BLOCK71 Suzhou-listed Singapore preschool / childcare-school-management SaaS (HQ Singapore, Suzhou ops listed twice in directory \u2014 folded here) covering attendance, billing, e-enrollment, e-forms, finance, parent-school communication; >50% private-school market share in Singapore; ECDA-approved vendor; VAMS 4S sub-second attendance / temperature device; presence in Singapore, China (Suzhou), UAE, Australia and the Philippines. Drop generic 'taid' / 'tide' branding news unless it names Taidii."
+  },
+  "fetch_failed": [],
+  "generated_at": "2026-12-20T20:52:44+00:00",
+  "jina_recovered": [
+    "https://asiatechdaily.com/feed/",
+    "https://www.theedgesingapore.com/latest-news-echobox.rss",
+    "https://www.vietnam.vn/en/category/khoa-hoc-cong-nghe"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 7,
+    "companies_matched": 5,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 0,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 3,
+    "llm_fetch_required": 3,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 0,
+    "sitemap_candidates": 1,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 2
+  }
+}

@@ -20,7 +20,6 @@ _Last material event: 2026-12-04 — Partnership with Inje University Haeundae P
 _Total disclosed: $0.4M._
 
 ## Recent signals
-
 ### Hiring
 
 ## Older signals

@@ -17,6 +17,7 @@ _Last material event: 2026-06-30 — $700K pre-seed led by Amigos Venture Capita
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-06-30** — Raised a $700K pre-seed anchored by Amigos Venture Capital to build out its document-automation AI models; proceeds go to engineering, product and AI compute — [dealstreetasia.com](https://www.dealstreetasia.com/stories/se-asia-deals-30-june-487217) (Also reported by: [technode.global](https://technode.global/2026/06/30/singapore-based-ai-startup-akro-raises-700000-pre-seed-led-by-amigos-venture-capital/))

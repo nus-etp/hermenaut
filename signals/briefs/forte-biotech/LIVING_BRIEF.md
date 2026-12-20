@@ -21,12 +21,13 @@ _Last material event: 2026-09-10 — Named a finalist for the 2026 Responsible S
 _Total disclosed: $0.2M._
 
 ## Recent signals
+_none_
+
+## Older signals
 - **2026-11-19** — Channel NewsAsia's Next Order Of Business profiled Forte Biotech's RAPID shrimp-disease kit in a 10:56 segment, framing expansion into other livestock — African swine fever tests included — as the next step — [channelnewsasia.com](https://www.channelnewsasia.com/watch/next-order-business/can-singaporean-startup-help-farmers-save-their-harvests-6553771)
   - Summary: The episode is built around whether a Singapore deep-tech company can cut losses for prawn farmers by detecting disease early, and centres on Forte's portable RAPID test kit. CNA's own description of the segment states that Forte aims to reduce farm losses and to expand beyond shrimp into other livestock, including tests in development for African swine fever. The programme runs as part of a three-company series on Singapore businesses in transformation, brought to you by Enterprise Singapore; no customer, revenue or funding figures appear in the episode listing.
   - Counterparties: Channel NewsAsia / Mediacorp (broadcaster); Enterprise Singapore (series sponsor)
   - Numbers: 10:56 runtime; aired 2026-11-19
-
-## Older signals
 - **2026-09-10** — Named a finalist for the 2026 Responsible Seafood Innovation Award (aquaculture) for RAPID Plus, its on-site shrimp-disease test that returns a result in about an hour — [globalseafood.org](https://www.globalseafood.org/advocate/responsible-seafood-innovation-award-finalist-learning-from-farm-failures-to-develop-an-on-site-rapid-test-to-detect-shrimp-diseases/)
   - Summary: Global Seafood Alliance's Responsible Seafood Advocate profiled Forte Biotech as a finalist for the 2026 Responsible Seafood Innovation Award in the aquaculture category, on the strength of RAPID Plus — a quantitative molecular diagnostic platform co-founder Kit Yong describes as "akin to a qPCR" but engineered to strip out the cost and complexity of laboratory equipment. Yong said Forte has placed around 130 machines with more than 100 customers across nine countries since commercial sales began in January 2024, with Vietnam its largest market; the company is exploring Ecuador, is developing tests for tilapia and swine, and is seeking around US$1.5M after funding the business so far on angels, grants and founder funds. The awards will be presented at the Responsible Seafood Summit in Bangkok.
   - People: Kit Yong (co-founder), Rob Fletcher (Responsible Seafood Advocate)

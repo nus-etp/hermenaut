@@ -17,6 +17,7 @@ _Last material event: 2026-10-01 — LIGHTO deployments began in HDB homes, movi
 _No disclosed funding._
 
 ## Recent signals
+_none_
 
 ## Older signals
 - **2026-10-01** — Began LIGHTO deployments in HDB homes, extending its sensing platform from institutional care into residential public housing — [linkedin.com](https://linkedin.com/company/soundeye)

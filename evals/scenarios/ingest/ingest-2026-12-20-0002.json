@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/singapore-sapiens-technology/apps.apple.com",
+  "created_by": "write_scenarios@run 50676058434",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.67",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Echo - Your AI Story World 1.2.7 released on the App Store' for Singapore Sapiens Technology",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-20-0002",
+  "input": {
+    "candidate": {
+      "description": "Fixed some known issues.",
+      "matched": [
+        "Singapore Sapiens Technology"
+      ],
+      "source": "Singapore Sapiens Technology",
+      "title": "Echo - Your AI Story World 1.2.7 released on the App Store",
+      "url": "https://apps.apple.com/us/app/echo-your-ai-story-world/id6759652398"
+    },
+    "companies": {
+      "Singapore Sapiens Technology": {
+        "description": "BLOCK71 Singapore-resident technology startup. Drop unrelated 'Sapiens' brand mentions (Sapiens International insurance software, etc.) unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-20",
+    "judge": "jev",
+    "judge_confidence": 0.86,
+    "kind": "judge_disagreement",
+    "run_id": "50676058434",
+    "source": "2026-12-20.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
