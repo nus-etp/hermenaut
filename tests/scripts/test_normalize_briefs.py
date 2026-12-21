@@ -291,3 +291,10 @@ def test_days_flag_changes_cutoff(mod) -> None:
     _, moved_tight = mod.normalize_text(_brief(recent), TODAY, 7)
     assert moved_default == 0
     assert moved_tight == 1
+
+
+@pytest.mark.parametrize("prefix", ["|", "1|", "     1|"])
+def test_strips_file_tool_prefix_from_title(mod, prefix: str):
+    clean = _brief("_none_\n")
+    normalized, _ = mod.normalize_text(prefix + clean, TODAY, 30)
+    assert normalized == clean

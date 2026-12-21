@@ -14,9 +14,11 @@ scripts, so this post-step enforces them:
      tunable via --days / --today) rotate into Older.
   3. The `_none_` placeholder is added to a section that empties out and
      removed from one that gains items.
+  4. A `|` or `<line number>|` prefix leaked onto the H1 by the agent's file
+     tools is stripped.
 
-Only the two signal sections are touched; everything else in the file
-(header, Thesis, Profile, Funding history, Open questions) is preserved
+Apart from that H1 prefix, only the two signal sections are touched;
+everything else in the file (header, Thesis, Profile, Funding history, Open questions) is preserved
 byte-for-byte. Each block's internal content is preserved byte-for-byte too —
 only block *order* and inter-block blank lines are normalized. An aggregate
 `### ` subsection (e.g. the synthesis template's `### Hiring` at the end of
@@ -52,6 +54,7 @@ PLACEHOLDER = "_none_"
 # and `**date unknown**` bullets are treated as undated, so neither needs
 # matching here.
 BULLET_DATE_RE = re.compile(r"^- \*\*(\d{4}-\d{2}-\d{2})\*\*")
+TITLE_PREFIX_ARTIFACT_RE = re.compile(r"^\s*\d*\|(?=# )")
 
 
 class UnparseableBrief(Exception):
@@ -158,7 +161,7 @@ def normalize_text(text: str, today: dt.date, days: int) -> tuple[str, int]:
     Raises UnparseableBrief when the signal sections can't be located or
     parsed — callers must skip the file untouched.
     """
-    lines = text.splitlines()
+    lines = TITLE_PREFIX_ARTIFACT_RE.sub("", text, count=1).splitlines()
     headings = [i for i, line in enumerate(lines) if line.startswith("## ")]
 
     recent_idx = [i for i in headings if lines[i] == RECENT_HEADING]
