@@ -3992,6 +3992,8 @@
     ],
     "description": "NUS GRIP-incubated Singapore startup, formerly MediVR (ACRA rename; UEN 202133771W). Started in VR medical training and now builds a generative-AI virtual-human conversation platform for interpersonal-communication training (medical simulation such as serious-illness conversation drills, customer experience, education). Drop unrelated 'Interact AI' / conversational-AI vendors sharing the name unless the article references the Singapore company or MediVR.",
     "country": "Singapore",
+    "status": "inactive",
+    "status_reason": "ACRA: Gazetted To Be Struck Off (2026-12-15 snapshot)",
     "identifiers": {
       "uen": "202133771W",
       "website": "https://www.interactai.live"
