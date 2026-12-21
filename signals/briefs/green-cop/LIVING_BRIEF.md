@@ -1,4 +1,4 @@
-|# Green COP — LIVING BRIEF
+# Green COP — LIVING BRIEF
 _Last updated: 2026-12-20 21:29 UTC_
 ![Infographic](infographic.png)
 
