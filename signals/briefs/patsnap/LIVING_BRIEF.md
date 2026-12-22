@@ -1,5 +1,5 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-18 22:42 UTC_
+_Last updated: 2026-12-22 00:45 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -24,10 +24,11 @@ _Last material event: 2026-12-08 — Selected by WIPO to supply nearly 50 years 
 _Total disclosed: $351.6M._
 
 ## Recent signals
-- **2026-12-10** — Patsnap opened three new job postings: Senior AI Engineer, Data Scientist (Life Sciences), and Head of Commercial (APAC) — [patsnap.com](https://www.patsnap.com/careers)
-  - Summary: The three openings span AI engineering, life sciences data science, and APAC commercial leadership — a balanced mix suggesting both product build-out and regional expansion. The Head of Commercial role implies a push to grow revenue across Asia-Pacific markets.
+- **2026-12-21** — Patsnap opened a new job posting for Account Manager - Life Sciences, continuing the commercial hiring across the life sciences vertical — [careers.patsnap.com](https://careers.patsnap.com/o/account-manager-life-sciences-3)
 
 ### Hiring
+- **2026-12-10** — Patsnap opened three new job postings: Senior AI Engineer, Data Scientist (Life Sciences), and Head of Commercial (APAC) — [patsnap.com](https://www.patsnap.com/careers)
+  - Summary: The three openings span AI engineering, life sciences data science, and APAC commercial leadership — a balanced mix suggesting both product build-out and regional expansion. The Head of Commercial role implies a push to grow revenue across Asia-Pacific markets.
 
 ## Older signals
 - **2026-12-08** — WIPO selected Patsnap to supply a historical patent sequence dataset covering nearly 50 years of protein and nucleotide sequences from seven jurisdictions (China, Japan, Korea, Canada, PCT/WO, EPO, and one more), now integrated into PATENTSCOPE, WIPO's free public patent search system — [financialpost.com](https://financialpost.com/press-releases/business-wire/patsnap-provides-almost-50-years-of-patent-sequence-data-to-wipo/)

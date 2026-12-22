@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/flexxon/mycareersfuture.gov.sg",
+  "created_by": "write_scenarios@run 50925434468",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.53",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Sales and Business Development Manager — Customer Service' for Flexxon",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-21-0004",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "Flexxon"
+      ],
+      "source": "Flexxon",
+      "title": "Sales and Business Development Manager — Customer Service",
+      "url": "https://www.mycareersfuture.gov.sg/job/customer-service/sales-business-development-manager-flexxon-f83a769e010a4a2b0ae744b47a68df0a"
+    },
+    "companies": {
+      "Flexxon": {
+        "description": "BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng. Drop items that only mention generic flash-storage or unrelated 'X-PHY' physics content."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-21",
+    "judge": "jev",
+    "judge_confidence": 0.88,
+    "kind": "judge_disagreement",
+    "run_id": "50925434468",
+    "source": "2026-12-21.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

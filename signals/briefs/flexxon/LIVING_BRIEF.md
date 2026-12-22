@@ -1,5 +1,5 @@
 # Flexxon — LIVING BRIEF
-_Last updated: 2026-12-19 21:02 UTC_
+_Last updated: 2026-12-22 00:45 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -24,6 +24,7 @@ _No disclosed funding._
   - Counterparties: CyberCall (Singapore government programme, prior funding)
 
 ### Hiring
+- **2026-12-21** — Four new roles opened on MyCareersFuture: Senior Product Engineer (Memory Solution), Strategic Channel Business Development Manager, Field Application Technician, and Sales and Business Development Manager → continued hiring across product engineering, field applications, and commercial channels for the memory product line, consistent with the X Mask Pro launch and X-PHY platform expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/customer-service/senior-product-engineer-memory-solution-flexxon-31f13763215a4426e86b59661d545080)
 - **2026-11-18** — Three roles opened: Senior Firmware Engineer, Senior Product Engineer (Memory Product), and Sales & Business Development Manager (Memory Solutions) → hiring across firmware, product, and commercial for the memory product line, consistent with the X Mask Pro launch and X-PHY platform expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/engineering/senior-firmware-engineer-flexxon-6e6165b215dd524187cbc378e48dde1a)
 
 ## Older signals

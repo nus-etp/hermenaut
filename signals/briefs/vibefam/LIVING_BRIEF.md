@@ -1,5 +1,5 @@
 # Vibefam — LIVING BRIEF
-_Last updated: 2026-12-18 22:42 UTC_
+_Last updated: 2026-12-22 00:45 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -17,6 +17,7 @@ _Last material event: 2026-12-11 — Announced a partnership with GXS Bank to ex
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-21** — Vibefam shipped iOS build 4.0.46, continuing the active release cadence — [apps.apple.com](https://apps.apple.com/us/app/vibefam/id1530134249)
 - **2026-12-17** — Vibefam shipped iOS build 4.0.45, continuing the active release cadence — [apps.apple.com](https://apps.apple.com/us/app/vibefam/id1530134249)
 - **2026-11-29** — Published Dopamine Movement 1.0.2 to the App Store, extending the run of separately branded client apps it pushed in late October — [App Store](https://apps.apple.com/us/app/dopamine-movement/id6821401816)
 
