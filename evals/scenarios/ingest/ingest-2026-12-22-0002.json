@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/littlelives/apps.apple.com",
+  "created_by": "write_scenarios@run 51178833722",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.57",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Little Family Room for Parents 3.0.0 released on the App Store' for LittleLives",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-22-0002",
+  "input": {
+    "candidate": {
+      "description": "Bug fixes to enhance app stability and performance.",
+      "matched": [
+        "LittleLives"
+      ],
+      "source": "LittleLives",
+      "title": "Little Family Room for Parents 3.0.0 released on the App Store",
+      "url": "https://apps.apple.com/us/app/little-family-room-for-parents/id1158542738"
+    },
+    "companies": {
+      "LittleLives": {
+        "description": "BLOCK71 Jakarta-listed Singapore preschool SaaS (founded 2011 by Sun Ho, NUS Computing alumna) running a holistic school-management system for early-childhood centres — attendance, time-in/out, temperature/height/weight, child portfolios, log books, fees, parent communication; ~1,000 schools across Singapore, Malaysia, China, Vietnam, Cambodia; MOE/ECDA-accredited, AECES Top Preschool Software. Made strategic acquisition of Illume Technology. Drop generic 'small / little lives' branding unless it names this entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-22",
+    "judge": "jev",
+    "judge_confidence": 0.84,
+    "kind": "judge_disagreement",
+    "run_id": "51178833722",
+    "source": "2026-12-22.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

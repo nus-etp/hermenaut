@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/ailytics/ailytics.ai",
+  "created_by": "write_scenarios@run 51178833722",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.23",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Turning Five Our 2025 Retrospective' for Ailytics",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-22-0001",
+  "input": {
+    "candidate": {
+      "description": "Page updated in the sitemap of Ailytics's own website ailytics.ai (lastmod 2026-12-10). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "Ailytics"
+      ],
+      "source": "ailytics.ai sitemap",
+      "title": "Turning Five Our 2025 Retrospective",
+      "url": "https://www.ailytics.ai/blog/turning-five-our-2025-retrospective"
+    },
+    "companies": {
+      "Ailytics": {
+        "description": "NUS GRIP-incubated Singapore deep-tech startup. Drop unrelated companies sharing the same name."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-22",
+    "judge": "jev",
+    "judge_confidence": 0.96,
+    "kind": "judge_disagreement",
+    "run_id": "51178833722",
+    "source": "2026-12-22.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

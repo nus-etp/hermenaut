@@ -1,5 +1,5 @@
 # LittleLives — LIVING BRIEF
-_Last updated: 2026-12-18 22:42 UTC_
+_Last updated: 2026-12-23 00:22 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -18,6 +18,7 @@ _Last material event: 2026-12-18 — Third-party analysis of the June 2026 data 
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-22** — LittleLives shipped version 3.0.0 of Little Family Room for Parents on the App Store, a major version bump of the parent-facing client — [apps.apple.com](https://apps.apple.com/us/app/little-family-room-for-parents/id1158542738)
 - **2026-12-18** — SGAI Studio published a detailed analysis of the LittleLives data breach: a compromised vendor account exposed pupil and parent data at two Singapore pre-school providers in June 2026, with the article outlining the attack vector and vendor fixes to copy — [sgai.sg](https://www.sgai.sg/en/blog/littlelives-data-breach-2026)
   - Summary: Jay Qin of SGAI Studio analysed the June 2026 LittleLives breach, confirming the attack vector was unauthorised access to a vendor account — not a system-wide compromise. LittleLives made the breach public on 1 June 2026. Affected data included pupil names and ID details, class and centre information, parent/guardian contacts, and invoice/fee information. Banking details were not exposed (confirmed for PCF Sparkletots), and pupil photos and developmental records were hosted on a separate system and not accessed. No evidence other LittleLives clients' data was affected. The article outlines vendor fixes organisations should copy.
   - People: Jay Qin (author, SGAI Studio)

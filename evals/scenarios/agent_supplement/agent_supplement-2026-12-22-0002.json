@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/ecomatcher/ecomatcher.com",
+  "created_by": "write_scenarios@run 51178833722",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.1",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'The Earth Systems Agenda: Why Businesses Must Think Beyond Carbon' for EcoMatcher",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-22-0002",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-12-09",
+      "matched": [
+        "EcoMatcher"
+      ],
+      "source": "ecomatcher.com",
+      "title": "The Earth Systems Agenda: Why Businesses Must Think Beyond Carbon",
+      "url": "https://www.ecomatcher.com/2026/12/09/the-earth-systems-agenda-why-businesses-must-think-beyond-carbon"
+    },
+    "companies": {
+      "EcoMatcher": {
+        "description": "BLOCK71 Bandung-listed Hong Kong-headquartered B-Corp (founded 2016 by Bas Fransen) operating a blockchain-tracked tree-planting / forest-management platform — TreeCorder data-capture app, TreeManager cloud system, Verra/Gold Standard carbon-certified TREES+ projects (partnership with VNV Advisory). Corporate customers include Grab and Procter & Gamble; ~50,000 customers globally. Drop generic 'eco' / matching-engine mentions."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-22",
+    "judge": "jev",
+    "judge_confidence": 0.94,
+    "kind": "judge_disagreement",
+    "run_id": "51178833722",
+    "source": "2026-12-22.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

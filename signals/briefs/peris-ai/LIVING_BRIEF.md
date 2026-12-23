@@ -1,5 +1,5 @@
 # Peris.ai — LIVING BRIEF
-_Last updated: 2026-11-15 23:22 UTC_
+_Last updated: 2026-12-23 00:22 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -19,7 +19,7 @@ _Last material event: 2026-11-05 — Won first place and the US$20,000 top prize
 _No disclosed funding._
 
 ## Recent signals
-_none_
+- **2026-12-22** — Peris.ai published three new use case pages on its website: a telco that cut response time from 30 minutes to 3.3 minutes, a mobile game company that went from zero visibility to ISO-ready in one month, and an e-commerce brand that used bug bounty to boost security — [peris.ai](https://www.peris.ai/use-cases/technology-saas/telco-cut-response-time-from-30-minutes-to-just-3-point-3-minutes)
 
 ## Older signals
 - **2026-11-05** — Peris.ai's own news post claims first place and the US$20,000 top prize among 24 startups from 12 countries at the Korea–ASEAN AI Youth Festa 2026 in Metro Manila, where it presented its BrahmaFusion orchestration platform — [peris.ai](https://www.peris.ai/news/perisai-wins-korea-asean-ai-youth-festa-2026)

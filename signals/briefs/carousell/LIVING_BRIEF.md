@@ -1,5 +1,5 @@
 # Carousell — LIVING BRIEF
-_Last updated: 2026-12-14 12:33 UTC_
+_Last updated: 2026-12-23 00:22 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -31,6 +31,9 @@ _Total disclosed: $440.6M._
 ## Recent signals
 - **2026-12-10** — Carousell Group reportedly in talks to acquire 99 Group, Singapore-based property marketplace operator; deal would double down on high-value transactions and position for a public market listing, though Carousell declined to comment and called the reports "speculations or rumours" — [marketing-interactive.com](https://www.marketing-interactive.com/carousell-buys-99co)
 - **2026-12-10** — Carousell filed trademark application '40202633004W' covering classes 9, 35, 38, and 42 — [data.gov.sg](https://data.gov.sg/api/action/datastore_search?resource_id=d_6145acb2130bf781165258e76a584383&filters=%7B%22applicationNumber%22%3A%2240202633004W%22%7D)
+- **2026-12-09** — Carousell Philippines reported that 8 in 10 items sold in 2026 were secondhand, the highest share among its five markets, with the average seller earning around ₱42,800 this year — [press.carousell.com](https://press.carousell.com/2026/12/09/from-closet-to-cash-filipinos-turn-pre-loved-items-into-extra-income-with-8-in-10-items-sold-secondhand-in-2026/)
+  - Summary: Carousell published its 2026 Year-in-Secondhand insights for the Philippines, showing 80% of items sold were secondhand — the highest share across its five markets (Philippines, Singapore, Hong Kong, Malaysia, Taiwan). The average seller earned around ₱42,800 in 2026, up from ₱39,000 in 2024. Women's Fashion was the most-transacted category, followed by Men's Fashion and Toys & Collectibles. "Coach" was the most-searched brand of the year, ahead of "iPhone", "Zara" and "Ralph Lauren". Most deals were completed by delivery (95%), with only about 5% arranged as meetups. Sunday nights at 10pm were peak chat hours.
+  - Numbers: 8 in 10 items secondhand; ₱42,800 average seller earnings (up from ₱39,000 in 2024); 95% delivery vs 5% meetup
 - **2026-12-08** — Tech in Asia reports Singapore remains the top market for secondhand transactions on Carousell in 2026 — [techinasia.com](https://www.techinasia.com/news/singapore-leads-carousells-secondhand-transactions-2026) (Also reported by: [press.carousell.com](https://press.carousell.com/2026/12/08/from-rare-cards-to-everyday-essentials-singapore-leads-the-region-in-secondhand-in-2026/))
 - **2026-12-07** — Shipped version 2.490.0 of the Carousell: Snap-Sell, Chat-Buy iOS app with no release notes disclosed — routine build — [apps.apple.com](https://apps.apple.com/us/app/carousell-snap-sell-chat-buy/id548607187)
 

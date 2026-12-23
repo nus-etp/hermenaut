@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/ecomatcher/ecomatcher.com",
+  "created_by": "write_scenarios@run 51178833722",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.09",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Corporate Gifting Has a Hidden Waste Problem' for EcoMatcher",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-22-0001",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-12-09",
+      "matched": [
+        "EcoMatcher"
+      ],
+      "source": "ecomatcher.com",
+      "title": "Corporate Gifting Has a Hidden Waste Problem",
+      "url": "https://www.ecomatcher.com/2026/12/09/corporate-gifting-has-a-hidden-waste-problem"
+    },
+    "companies": {
+      "EcoMatcher": {
+        "description": "BLOCK71 Bandung-listed Hong Kong-headquartered B-Corp (founded 2016 by Bas Fransen) operating a blockchain-tracked tree-planting / forest-management platform — TreeCorder data-capture app, TreeManager cloud system, Verra/Gold Standard carbon-certified TREES+ projects (partnership with VNV Advisory). Corporate customers include Grab and Procter & Gamble; ~50,000 customers globally. Drop generic 'eco' / matching-engine mentions."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-22",
+    "judge": "jev",
+    "judge_confidence": 0.88,
+    "kind": "judge_disagreement",
+    "run_id": "51178833722",
+    "source": "2026-12-22.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

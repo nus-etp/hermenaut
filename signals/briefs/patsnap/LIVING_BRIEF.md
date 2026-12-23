@@ -1,9 +1,9 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-22 00:45 UTC_
+_Last updated: 2026-12-23 00:22 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Patsnap is a Singapore-headquartered AI-powered intellectual property and life sciences intelligence platform, serving pharma, biotech, and tech companies worldwide. The company has progressed from a patent-search tool to a full-stack R&D intelligence platform with AI-driven insights. In December 2026, Patsnap was selected by WIPO to supply nearly 50 years of historical patent sequence data to PATENTSCOPE, its free public patent search system — a major validation of Patsnap's domain-specific AI extraction technology and a strategic partnership with the UN agency for intellectual property. Recent hiring across AI, data science, and commercial roles signals continued build-out, and a new report from wisevoter positions Patsnap as a thought leader in IP strategy.
+Patsnap is a Singapore-headquartered AI-powered intellectual property and life sciences intelligence platform, serving pharma, biotech, and tech companies worldwide. The company has progressed from a patent-search tool to a full-stack R&D intelligence platform with AI-driven insights. In December 2026, Patsnap was selected by WIPO to supply nearly 50 years of historical patent sequence data to PATENTSCOPE, its free public patent search system — a major validation of Patsnap's domain-specific AI extraction technology and a strategic partnership with the UN agency for intellectual property. Recent hiring across AI, data science, and commercial roles signals continued build-out, and new research reports position Patsnap as a thought leader in IP strategy.
 
 _Last material event: 2026-12-08 — Selected by WIPO to supply nearly 50 years of historical patent sequence data to PATENTSCOPE, the UN agency's free public patent search system_
 
@@ -24,9 +24,12 @@ _Last material event: 2026-12-08 — Selected by WIPO to supply nearly 50 years 
 _Total disclosed: $351.6M._
 
 ## Recent signals
+- **2026-12-22** — Patsnap published two research reports on wearable and biosensing patent trends, finding an 87% surge in wearables patent filings as the industry's focus shifts from sensor hardware to data analytics and AI-driven health insights — [patsnap.com](https://www.patsnap.com/resources/blog/press_release/wearables-patent-filings-surge-87-as-focus-shifts-to-data-not-sensors/) (Also reported by: [patsnap.com](https://www.patsnap.com/resources/blog/press_release/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/))
 - **2026-12-21** — Patsnap opened a new job posting for Account Manager - Life Sciences, continuing the commercial hiring across the life sciences vertical — [careers.patsnap.com](https://careers.patsnap.com/o/account-manager-life-sciences-3)
 
 ### Hiring
+- **2026-12-22** — Patsnap opened a Sales Development Representative role targeted at life science graduates, adding to recent hires across AI engineering, data science and APAC commercial leadership — [careers.patsnap.com](https://careers.patsnap.com/o/sales-development-representative-life-science-graduates-7)
+  - Summary: The new Sales Development Representative posting is specifically targeted at life science graduates, continuing Patsnap's focused commercial build-out in the life sciences vertical. This follows recent openings for Senior AI Engineer, Data Scientist (Life Sciences), Head of Commercial (APAC) and Account Manager - Life Sciences, signaling sustained investment in both product capabilities and revenue generation across the life sciences market.
 - **2026-12-10** — Patsnap opened three new job postings: Senior AI Engineer, Data Scientist (Life Sciences), and Head of Commercial (APAC) — [patsnap.com](https://www.patsnap.com/careers)
   - Summary: The three openings span AI engineering, life sciences data science, and APAC commercial leadership — a balanced mix suggesting both product build-out and regional expansion. The Head of Commercial role implies a push to grow revenue across Asia-Pacific markets.
 

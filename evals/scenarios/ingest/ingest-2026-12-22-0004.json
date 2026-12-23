@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/patsnap/patsnap.com",
+  "created_by": "write_scenarios@run 51178833722",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.13",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Wearables Patent Filings Surge 87 As Focus Shifts To Data Not Sensors' for Patsnap",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-22-0004",
+  "input": {
+    "candidate": {
+      "description": "New page listed in the sitemap of Patsnap's own website patsnap.com (lastmod 2026-12-22). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "Patsnap"
+      ],
+      "source": "patsnap.com sitemap",
+      "title": "Wearables Patent Filings Surge 87 As Focus Shifts To Data Not Sensors",
+      "url": "https://www.patsnap.com/resources/blog/press_release/wearables-patent-filings-surge-87-as-focus-shifts-to-data-not-sensors"
+    },
+    "companies": {
+      "Patsnap": {
+        "description": "Singapore-headquartered IP intelligence and innovation analytics SaaS company."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-22",
+    "judge": "jev",
+    "judge_confidence": 0.78,
+    "kind": "judge_disagreement",
+    "run_id": "51178833722",
+    "source": "2026-12-22.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

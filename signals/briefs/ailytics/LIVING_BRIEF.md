@@ -1,5 +1,5 @@
 # Ailytics — LIVING BRIEF
-_Last updated: 2026-12-20 21:29 UTC_
+_Last updated: 2026-12-23 00:22 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -24,6 +24,10 @@ _Total disclosed: $2.7M._
   - Summary: Daily Synapse's coverage of Ailytics' Series A emphasizes the company's strategy of selling vision AI software that works with cameras sites already own, rather than pushing proprietary hardware. The article frames the US$7.4M round as backing a "deliberately unglamorous bet" on industrial safety, with Tin Men Capital leading and existing investors participating. The piece notes Ailytics' growth from 70 projects to 400+ deployments across 15 countries and its focus on heavy industries including construction, manufacturing, and logistics.
   - Counterparties: Tin Men Capital (lead investor)
   - Numbers: US$7.4M Series A; 400+ deployments in 15 countries
+- **2026-12-10** — Published a 2025 retrospective blog post marking five years of operations — [ailytics.ai](https://www.ailytics.ai/blog/turning-five-our-2025-retrospective)
+- **2026-12-10** — Published a retrospective on its April 2026 Business Times feature — [ailytics.ai](https://www.ailytics.ai/blog/april-2026-business-times-feature)
+- **2026-12-10** — Published a retrospective on winning first place at the Supernova Challenge — [ailytics.ai](https://www.ailytics.ai/blog/we-won-first-place-at-the-supernova-challenge)
+- **2026-12-10** — Published a retrospective on winning at the Design AI and Tech Awards — [ailytics.ai](https://www.ailytics.ai/blog/winning-at-the-design-ai-and-tech-awards)
 - **2026-11-30** — Obayashi Singapore confirmed a US$2M strategic investment in Ailytics' Series A at a signing ceremony with EnterpriseSG, BCA and Tin Men Capital, formalising an investor relationship that began as a 2024 customer deployment — [jtc.gov.sg](https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/ailytics-obayashi-singapore-signing) (Also reported by: [ailytics.ai](https://www.ailytics.ai/blog/obayashi-singapore-and-ailytics-strengthen-strategic-partnership-to-advance-construction-safety-and-innovation-through-ai))
   - Summary: JTC's account of the 30 November ceremony reports Obayashi Singapore's US$2M investment in Ailytics as part of the company's Series A — naming Obayashi as a Series A participant where October coverage described only "an unnamed large Japanese construction group" (inference: the two are the same investor). Obayashi Singapore has run Ailytics' safety monitoring on its construction projects since 2024, and both sides framed the cheque as moving the relationship from technology adoption to joint development and international expansion through Obayashi Group's project network. Enterprise Singapore and BCA attended alongside Tin Men Capital, the Series A lead.
   - People: Lee Aik Seng (CEO, Obayashi Singapore), Tan Wei Zhuang, Lenard (CEO & Founder, Ailytics), Magdalene Loh (Director, Urban Solutions and Sustainability, EnterpriseSG), Justin Lim (Deputy Director, BE Technology Alliance, BCA)
@@ -33,7 +37,7 @@ _Total disclosed: $2.7M._
   - Summary: Trade Flock Asia reported on Ailytics' US$7.4M Series A led by Tin Men Capital, with the company planning to expand its industrial vision AI platform across Asia-Pacific, the United States and the Gulf region. The article highlighted the company's focus on construction safety and its strategy of integrating with existing CCTV infrastructure rather than requiring new camera deployments.
   - Counterparties: Tin Men Capital (lead investor)
   - Numbers: US$7.4M Series A
-- **2026-11-24** — Released Ailyssa Go 1.6.4 on the App Store — [App Store](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
+- **2026-11-24** — Released Ailyssa Go 1.6.4 on the App Store — [apps.apple.com](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
 
 ## Older signals
 - **2026-11-18** — Earned Gold certification, the highest tier, in GovTech's SafeSite Video Analytics Pilot after a year-long trial on five live public sector construction sites — [Ailytics](https://www.ailytics.ai/blog/ailytics-govtech-safesite-video-analytics-pilot-gold)
