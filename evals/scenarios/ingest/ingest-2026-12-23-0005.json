@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/vibefam/apps.apple.com",
+  "created_by": "write_scenarios@run 51446529997",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.53",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Fight Academy 1.0.3 released on the App Store' for Vibefam",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-23-0005",
+  "input": {
+    "candidate": {
+      "description": "Minor fixes and updates.",
+      "matched": [
+        "Vibefam"
+      ],
+      "source": "Vibefam",
+      "title": "Fight Academy 1.0.3 released on the App Store",
+      "url": "https://apps.apple.com/us/app/fight-academy/id6474744873"
+    },
+    "companies": {
+      "Vibefam": {
+        "description": "BLOCK71 Singapore-resident community / wellness / events startup ('vibe' + 'fam'). Drop unrelated namesakes unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-23",
+    "judge": "jev",
+    "judge_confidence": 0.92,
+    "kind": "judge_disagreement",
+    "run_id": "51446529997",
+    "source": "2026-12-23.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

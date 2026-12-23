@@ -1,11 +1,11 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-23 00:22 UTC_
+_Last updated: 2026-12-23 23:14 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Patsnap is a Singapore-headquartered AI-powered intellectual property and life sciences intelligence platform, serving pharma, biotech, and tech companies worldwide. The company has progressed from a patent-search tool to a full-stack R&D intelligence platform with AI-driven insights. In December 2026, Patsnap was selected by WIPO to supply nearly 50 years of historical patent sequence data to PATENTSCOPE, its free public patent search system — a major validation of Patsnap's domain-specific AI extraction technology and a strategic partnership with the UN agency for intellectual property. Recent hiring across AI, data science, and commercial roles signals continued build-out, and new research reports position Patsnap as a thought leader in IP strategy.
+Patsnap is a Singapore-headquartered AI-powered intellectual property and life sciences intelligence platform, serving pharma, biotech, and tech companies worldwide. The company has progressed from a patent-search tool to a full-stack R&D intelligence platform with AI-driven insights. In December 2026, Patsnap was selected by WIPO to supply nearly 50 years of historical patent sequence data to PATENTSCOPE, its free public patent search system — a major validation of Patsnap's domain-specific AI extraction technology and a strategic partnership with the UN agency for intellectual property. The company has also launched an IP Plugin for Claude and ChatGPT, bringing patent search and expert IP workflows directly into AI assistants. Recent hiring across AI, data science, and commercial roles signals continued build-out.
 
-_Last material event: 2026-12-08 — Selected by WIPO to supply nearly 50 years of historical patent sequence data to PATENTSCOPE, the UN agency's free public patent search system_
+_Last material event: 2026-12-15 — Launched IP Plugin for Claude and ChatGPT, bringing patent search and expert IP workflows into AI assistants_
 
 ## Profile
 - Sector: SaaS
@@ -26,6 +26,9 @@ _Total disclosed: $351.6M._
 ## Recent signals
 - **2026-12-22** — Patsnap published two research reports on wearable and biosensing patent trends, finding an 87% surge in wearables patent filings as the industry's focus shifts from sensor hardware to data analytics and AI-driven health insights — [patsnap.com](https://www.patsnap.com/resources/blog/press_release/wearables-patent-filings-surge-87-as-focus-shifts-to-data-not-sensors/) (Also reported by: [patsnap.com](https://www.patsnap.com/resources/blog/press_release/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/))
 - **2026-12-21** — Patsnap opened a new job posting for Account Manager - Life Sciences, continuing the commercial hiring across the life sciences vertical — [careers.patsnap.com](https://careers.patsnap.com/o/account-manager-life-sciences-3)
+- **2026-12-15** — Patsnap launched IP Plugin, bringing patent search and expert IP workflows to Claude and ChatGPT via MCP tools — [open.patsnap.com](https://open.patsnap.com/resources/news/patsnap-launches-ip-plugin)
+  - Summary: The plugin gives AI assistants direct access to 215+ million patents and 216+ million scientific papers across 174 jurisdictions, with seven expert workflows: novelty search, FTO search, competitor analysis, portfolio planning, innovation harvesting, evidence of use, and report review. On PatentBench (340 real novelty cases), Patsnap's novelty search agent found at least one of the examiner's most relevant cited references within its top 100 results in 85% of cases, ahead of general-purpose AI models. The plugin runs inside the AI environment teams already use and in Claude Code/Codex can work with local files without uploading them to a new platform.
+  - Numbers: 215M+ patents; 216M+ scientific papers; 174 jurisdictions; 7 expert workflows; 85% PatentBench recall rate
 
 ### Hiring
 - **2026-12-22** — Patsnap opened a Sales Development Representative role targeted at life science graduates, adding to recent hires across AI engineering, data science and APAC commercial leadership — [careers.patsnap.com](https://careers.patsnap.com/o/sales-development-representative-life-science-graduates-7)

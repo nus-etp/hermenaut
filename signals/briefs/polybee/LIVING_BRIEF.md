@@ -1,5 +1,5 @@
 # polybee — LIVING BRIEF
-_Last updated: 2026-10-14 22:00 UTC_
+_Last updated: 2026-12-23 23:14 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -40,5 +40,4 @@ _none_
 ## Open questions
 - Any additional fundraising beyond the Feb 2026 seed round?
 - What is Polybee's current revenue run-rate and how close is it to the A$10M projection?
-- How much of Polybee's pipeline now flows through the Bayer channel, and does the non-exclusive agreement carry volume commitments?
 - Does the 8-15% yield uplift hold commercially in lettuce, and does it shorten the path to the A$10M revenue projection?

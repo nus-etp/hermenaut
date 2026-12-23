@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/tacniq/tacniq.ai",
+  "created_by": "write_scenarios@run 51446529997",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.43",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Engineering Leadership Program Full Time' for Tacniq",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-23-0004",
+  "input": {
+    "candidate": {
+      "description": "New page listed in the sitemap of Tacniq's own website tacniq.ai (lastmod 2026-12-23). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "Tacniq"
+      ],
+      "source": "tacniq.ai sitemap",
+      "title": "Engineering Leadership Program Full Time",
+      "url": "https://www.tacniq.ai/engineering-leadership-program-full-time"
+    },
+    "companies": {
+      "Tacniq": {
+        "description": "BLOCK71 Singapore-resident deep-tech tactile-sensor / Physical-AI startup (NUS spin-out, SGInnovate venture-built; founders Prof Harold Soh (NUS CS), Prof Benjamin Tee (NUS Enterprise AVP) and serial entrepreneur Aashish Mehta). Consumer product Kuushy = AI Posture-Coach smart cushion; B2B product Backy™ = AI safety wearable detecting risky postures with real-time haptic feedback for logistics / manufacturing. Drop unrelated 'Tacniq' / 'tactic' brand mentions unless the article references this NUS / SGInnovate entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-23",
+    "judge": "jev",
+    "judge_confidence": 0.94,
+    "kind": "judge_disagreement",
+    "run_id": "51446529997",
+    "source": "2026-12-23.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

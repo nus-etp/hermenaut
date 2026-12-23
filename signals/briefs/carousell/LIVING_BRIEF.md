@@ -1,9 +1,9 @@
 # Carousell — LIVING BRIEF
-_Last updated: 2026-12-23 00:22 UTC_
+_Last updated: 2026-12-23 23:14 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Singapore-founded consumer marketplace (C2C, B2C, and services) operating across Southeast Asia, now a majority-owned subsidiary of Sea Limited since 2021. Carousell has pivoted from a pure C2C classifieds app into a broader commerce platform with Carousell Mall, Carousell Services, and Carousell Pay, while maintaining its strongest position in Singapore, Malaysia, and the Philippines. Reports in December 2026 indicate the company is in advanced talks to acquire Singapore property marketplace operator 99 Group, signaling a strategic push into high-value transactions and potentially positioning for a public market listing.
+Singapore-founded consumer marketplace (C2C, B2C, and services) operating across Southeast Asia, now a majority-owned subsidiary of Sea Limited since 2021. Carousell has pivoted from a pure C2C classifieds app into a broader commerce platform with Carousell Mall, Carousell Services, and Carousell Pay, while maintaining its strongest position in Singapore, Malaysia, and the Philippines. Reports in December 2026 indicate the company is in advanced talks to acquire Singapore property marketplace operator 99 Group, signaling a strategic push into high-value transactions and potentially positioning for a public market listing. Singapore remains the region's top secondhand market by transaction volume, with 57% of all items sold being secondhand and the average seller earning around S$2,500 — the highest among its five markets.
 
 _Last material event: 2026-12-10 — Reportedly in talks to acquire 99 Group, Singapore-based property marketplace operator_
 
@@ -29,6 +29,7 @@ _Last material event: 2026-12-10 — Reportedly in talks to acquire 99 Group, Si
 _Total disclosed: $440.6M._
 
 ## Recent signals
+- **2026-12-22** — Carousell shipped version 2.492.0 of the Carousell: Snap-Sell, Chat-Buy iOS app — routine build — [apps.apple.com](https://apps.apple.com/us/app/carousell-snap-sell-chat-buy/id548607187)
 - **2026-12-10** — Carousell Group reportedly in talks to acquire 99 Group, Singapore-based property marketplace operator; deal would double down on high-value transactions and position for a public market listing, though Carousell declined to comment and called the reports "speculations or rumours" — [marketing-interactive.com](https://www.marketing-interactive.com/carousell-buys-99co)
 - **2026-12-10** — Carousell filed trademark application '40202633004W' covering classes 9, 35, 38, and 42 — [data.gov.sg](https://data.gov.sg/api/action/datastore_search?resource_id=d_6145acb2130bf781165258e76a584383&filters=%7B%22applicationNumber%22%3A%2240202633004W%22%7D)
 - **2026-12-09** — Carousell Philippines reported that 8 in 10 items sold in 2026 were secondhand, the highest share among its five markets, with the average seller earning around ₱42,800 this year — [press.carousell.com](https://press.carousell.com/2026/12/09/from-closet-to-cash-filipinos-turn-pre-loved-items-into-extra-income-with-8-in-10-items-sold-secondhand-in-2026/)

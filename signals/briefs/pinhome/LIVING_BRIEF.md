@@ -1,5 +1,5 @@
 # Pinhome — LIVING BRIEF
-_Last updated: 2026-12-11 09:17 UTC_
+_Last updated: 2026-12-23 23:14 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -24,7 +24,7 @@ _Total disclosed: $50.0M._
 
 ## Older signals
 - **2026-12-03** — Pinhome's iOS app shipped version 1.181.3, a routine App Store build with no feature detail in the listing — [apps.apple.com](https://apps.apple.com/us/app/pinhome-properti-kpr-jasa/id1558641251)
-- **2026-10-27** — Pinhome launched Pinservice, a joint-operation facility-management business with Intercipta aimed at office towers, malls and industrial estates — its first move into corporate and commercial property — [propertiterkini.com](https://propertiterkini.com/pinhome-kelola-properti-komersial-pinservice/) (Also reported by: [realestat.id](https://realestat.id/kolaborasi-pinhome-dan-intercipta-hadirkan-pinservice/), [getpost.id](https://getpost.id/pinhome-hadirkan-pinservice-untuk-layanan-properti-komersial/), [kontan.co.id](https://momsmoney.kontan.co.id/news/pinhome-gandeng-intercipta-hadirkan-pinservice-bidik-pengelolaan-properti-komersial))
+- **2026-10-27** — Pinhome launched Pinservice, a joint-operation facility-management business with Intercipta aimed at office towers, malls and industrial estates — its first move into corporate and commercial property — [propertiterkini.com](https://propertiterkini.com/pinhome-kelola-properti-komersial-pinservice/) (Also reported by: [realestat.id](https://realestat.id/kolaborasi-pinhome-dan-intercipta-hadirkan-pinservice/), [getpost.id](https://getpost.id/pinhome-hadirkan-pinservice-untuk-layanan-properti-komersial/), [kontan.co.id](https://momsmoney.kontan.co.id/news/pinhome-gandeng-intercipta-hadirkan-pinservice-bidik-pengelolaan-properti-komersial), [fixsnews.co.id](https://fixsnews.co.id/tingkatkan-efisiensi-gedung-pinhome-gandeng-intercipta-hadirkan-layanan-pinservice))
   - Summary: PropertiTerkini reported Pinhome has widened its business from residential and SME home services into large-scale commercial property management through a service called Pinservice, run as a joint operation (kerja sama operasional) with Intercipta Corporation, a facility manager with more than 25 years in the sector. Offices are the first target segment, with shopping centres, retail and industrial facilities to follow. The offer bundles commercial and industrial cleaning and façade work, HVAC and M&E maintenance with energy-efficiency work, workplace management including reception and landscaping, and outsourced security, digital parking and retail staff, all tracked through a Pinhome dashboard with real-time attendance, defect reporting and electronic work plans. No contract value, revenue target or client list is disclosed. The later Kontan piece (2026-12-02), presented as "Pinservice Powered by Intercipta", adds warehousing and logistics sites to the target list and anchors the pitch in Bank Indonesia commercial-property data.
   - People: Dayu Dara Permata (CEO and Founder, Pinhome), Jeffrey Yanuar (Founder, Intercipta)
   - Counterparties: Intercipta Corporation (joint-operation partner)
@@ -49,4 +49,3 @@ _Total disclosed: $50.0M._
 - Is Pinhome generating revenue, and at what scale?
 - What share of the leads routed to BTN convert into actual disbursements, and how is Pinhome paid on a funded mortgage?
 - Is the BTN tie-up exclusive, and does Pinhome have comparable digital-mortgage arrangements with any of its other 20+ banking partners?
-- How does Pinhome get paid on Pinservice — facility-management fees, a share of joint-operation contract value, or software licensing to building owners?

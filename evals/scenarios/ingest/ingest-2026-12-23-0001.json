@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/mycotech/myclglobal.com",
+  "created_by": "write_scenarios@run 51446529997",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.4",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Mycl At Tech Gala 2026' for Mycotech",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-23-0001",
+  "input": {
+    "candidate": {
+      "description": "New page listed in the sitemap of Mycotech's own website myclglobal.com (lastmod 2026-12-23). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "Mycotech"
+      ],
+      "source": "myclglobal.com sitemap",
+      "title": "Mycl At Tech Gala 2026",
+      "url": "https://myclglobal.com/blogs/news/mycl-at-tech-gala-2026"
+    },
+    "companies": {
+      "Mycotech": {
+        "description": "BLOCK71 Bandung-resident Indonesian biomaterials startup (founded 2015 by Adi Reza Nugroho and four co-founders, ITB-linked) using mycelium as a bio-adhesive to convert agricultural waste (cassava starch, corn bark, bagasse) into BIOBO interior boards and Mylea mycelium-leather for fashion and footwear. B-Corp since 2019. Solar Impulse Efficient Solution. Drop generic 'mycelium' / mushroom-cultivation articles unless they name MYCL."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-23",
+    "judge": "jev",
+    "judge_confidence": 0.74,
+    "kind": "judge_disagreement",
+    "run_id": "51446529997",
+    "source": "2026-12-23.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
