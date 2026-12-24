@@ -30,9 +30,9 @@ _Total disclosed: $22.2M._
   - Counterparties: Rigetti Computing (hardware provider), Quantum Machines (controller provider)
   - Numbers: 9-qubit Novera QPU; 32-qubit Aspen (UK deployment, separate project)
   - Quote: "We are taking the step of creating this testbed because we believe that tight integration between hardware and software is the shortest path to truly useful quantum computing." — Joe Fitzsimons, founder and CEO at Horizon Quantum Computing
-- **2026-11-23** — Trademark 'TRIPLE ALPHA' (class 9, 42) registered with IPOS — [data.gov.sg](https://data.gov.sg/api/action/datastore_search?resource_id=d_6145acb2130bf781165258e76a584383&filters=%7B%22applicationNumber%22%3A%2240202428374P%22%7D)
 
 ## Older signals
+- **2026-11-23** — Trademark 'TRIPLE ALPHA' (class 9, 42) registered with IPOS — [data.gov.sg](https://data.gov.sg/api/action/datastore_search?resource_id=d_6145acb2130bf781165258e76a584383&filters=%7B%22applicationNumber%22%3A%2240202428374P%22%7D)
 - **2026-11-10** — QubitWire analysed Horizon's Q3 2026 results: a $33M net profit entirely from warrant remeasurement charges, with zero revenue and management confirming no plan to call or retire the warrants — [qubitwire.com](https://qubitwire.com/articles/horizon-q3-2026-profit-without-revenue-warrants)
   - Summary: QubitWire's analysis of Horizon Quantum's Q3 2026 earnings found the company reported a $33M net profit entirely driven by non-cash warrant remeasurement charges — the company had zero revenue and a continuing operating loss. Management confirmed there are no plans to call or retire the outstanding warrants, meaning the non-cash remeasurement charges will continue to distort reported net income in future quarters. The article frames the warrant overhang as the dominant financial story for the Nasdaq-listed company, with the $33M "profit" being an accounting artefact rather than operational performance.
   - Numbers: $33M net profit (entirely from warrant remeasurement); zero revenue; continuing operating loss

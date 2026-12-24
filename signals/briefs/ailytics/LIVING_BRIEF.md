@@ -1,89 +1,32 @@
 # Ailytics — LIVING BRIEF
-_Last updated: 2026-12-23 00:22 UTC_
+_Last updated: 2026-12-24 22:28 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-NUS GRIP-incubated Singapore computer-vision company selling industrial-safety AI that runs on the CCTV cameras sites already own. A US$7.4M Series A led by Tin Men Capital — with SG Growth Capital's SEEDS and Japanese partner Safie participating — buys local teams in the US, Japan, Australia and the Gulf, and the company says deployments have grown from 70 projects in four countries to more than 400 across 15. The Gold certification from GovTech's SafeSite pilot is the strongest independent validation of the product's real-world performance to date. The open question is conversion: Ailytics discloses no revenue or ARR, and deployments are not the same thing as paying customers.
+NUS GRIP-incubated Singapore deep-tech startup building scenario-based AI monitoring for heavy industries. The company's Ailyssa Go mobile app releases indicate ongoing product iteration and adoption across its user base.
 
-_Last material event: 2026-11-30 — Obayashi Singapore confirmed a US$2M strategic investment in Ailytics' Series A at a signing ceremony with EnterpriseSG, BCA and Tin Men Capital_
+_Last material event: none on record_
 
 ## Profile
 - Sector: AI / Deep tech
 - Region: Singapore
-- Stage / funding: Series A (2026); pre-Series A 2024; seed 2022
-- Key people: Tan Wei Zhuang, Lenard (Co-Founder & CEO); Prateek Manocha (Co-Founder & CTO); Huang Shao-Ning (lead seed investor, early backer)
+- Founded: 2021
+- Stage / funding: Seed
+- Key people: Chinn Hwa Lim (CEO)
+- Identifiers: UEN 202116187C, https://www.ailytics.ai
 
 ## Funding history
-- **2024** — Pre-Seed, $2.7M — Tin Men Capital; Aurum Investments, AngelCentral — [prnewswire.com](https://www.prnewswire.com/apac/news-releases/ailytics-raises-us2-7m-to-power-next-generation-scenario-based-ai-monitoring-for-heavy-industries-302105965.html)
 
-_Total disclosed: $2.7M._
+_No disclosed funding._
 
 ## Recent signals
-- **2026-12-20** — Released Ailyssa Go 1.6.6 on the App Store — [App Store](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
-- **2026-12-11** — Daily Synapse covered the US$7.4M Series A, noting the deliberately unglamorous strategy of selling software for existing CCTV rather than pushing new hardware — [dailysynapse.com](https://dailysynapse.com/news/ailytics-funding-industrial-vision-ai-expansion)
-  - Summary: Daily Synapse's coverage of Ailytics' Series A emphasizes the company's strategy of selling vision AI software that works with cameras sites already own, rather than pushing proprietary hardware. The article frames the US$7.4M round as backing a "deliberately unglamorous bet" on industrial safety, with Tin Men Capital leading and existing investors participating. The piece notes Ailytics' growth from 70 projects to 400+ deployments across 15 countries and its focus on heavy industries including construction, manufacturing, and logistics.
-  - Counterparties: Tin Men Capital (lead investor)
-  - Numbers: US$7.4M Series A; 400+ deployments in 15 countries
-- **2026-12-10** — Published a 2025 retrospective blog post marking five years of operations — [ailytics.ai](https://www.ailytics.ai/blog/turning-five-our-2025-retrospective)
-- **2026-12-10** — Published a retrospective on its April 2026 Business Times feature — [ailytics.ai](https://www.ailytics.ai/blog/april-2026-business-times-feature)
-- **2026-12-10** — Published a retrospective on winning first place at the Supernova Challenge — [ailytics.ai](https://www.ailytics.ai/blog/we-won-first-place-at-the-supernova-challenge)
-- **2026-12-10** — Published a retrospective on winning at the Design AI and Tech Awards — [ailytics.ai](https://www.ailytics.ai/blog/winning-at-the-design-ai-and-tech-awards)
-- **2026-11-30** — Obayashi Singapore confirmed a US$2M strategic investment in Ailytics' Series A at a signing ceremony with EnterpriseSG, BCA and Tin Men Capital, formalising an investor relationship that began as a 2024 customer deployment — [jtc.gov.sg](https://www.jtc.gov.sg/about-jtc/news-and-stories/industry-news/ailytics-obayashi-singapore-signing) (Also reported by: [ailytics.ai](https://www.ailytics.ai/blog/obayashi-singapore-and-ailytics-strengthen-strategic-partnership-to-advance-construction-safety-and-innovation-through-ai))
-  - Summary: JTC's account of the 30 November ceremony reports Obayashi Singapore's US$2M investment in Ailytics as part of the company's Series A — naming Obayashi as a Series A participant where October coverage described only "an unnamed large Japanese construction group" (inference: the two are the same investor). Obayashi Singapore has run Ailytics' safety monitoring on its construction projects since 2024, and both sides framed the cheque as moving the relationship from technology adoption to joint development and international expansion through Obayashi Group's project network. Enterprise Singapore and BCA attended alongside Tin Men Capital, the Series A lead.
-  - People: Lee Aik Seng (CEO, Obayashi Singapore), Tan Wei Zhuang, Lenard (CEO & Founder, Ailytics), Magdalene Loh (Director, Urban Solutions and Sustainability, EnterpriseSG), Justin Lim (Deputy Director, BE Technology Alliance, BCA)
-  - Counterparties: Obayashi Singapore (strategic investor, customer since 2024), Tin Men Capital (Series A lead), EnterpriseSG, BCA
-  - Numbers: US$2M strategic investment; deployment on Obayashi sites since 2024; part of the US$7.4M Series A
-- **2026-11-27** — Trade Flock Asia covered the Series A, reporting Tin Men Capital's lead and the expansion plan across APAC, the US and the Gulf — [tradeflockasia.com](https://www.tradeflockasia.com/ailytics-raises-millions-dollar-series-a-round-for-vision-ai-startup/)
-  - Summary: Trade Flock Asia reported on Ailytics' US$7.4M Series A led by Tin Men Capital, with the company planning to expand its industrial vision AI platform across Asia-Pacific, the United States and the Gulf region. The article highlighted the company's focus on construction safety and its strategy of integrating with existing CCTV infrastructure rather than requiring new camera deployments.
-  - Counterparties: Tin Men Capital (lead investor)
-  - Numbers: US$7.4M Series A
-- **2026-11-24** — Released Ailyssa Go 1.6.4 on the App Store — [apps.apple.com](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
+- **2026-12-24** — Ailyssa Go 1.6.8 released on the App Store — [Ailytics](https://apps.apple.com/us/app/ailyssa-go/id6776461923)
+
+### Hiring
+- **2026-12-24** — Two senior and backend engineering roles for its Robot Fleet Management Platform opened on MyCareersFuture — [dConstruct Robotics careers](https://www.mycareersfuture.gov.sg/job/engineering/senior-backend-engineer-robot-fleet-management-platform-dconstruct-robotics-c28bbcffc16caad06af589f068565ca2)
 
 ## Older signals
-- **2026-11-18** — Earned Gold certification, the highest tier, in GovTech's SafeSite Video Analytics Pilot after a year-long trial on five live public sector construction sites — [Ailytics](https://www.ailytics.ai/blog/ailytics-govtech-safesite-video-analytics-pilot-gold)
-  - Summary: Ailytics was awarded Gold — the highest certification tier — in GovTech's SafeSite Video Analytics Pilot, a year-long government-run trial (May 2025 to May 2026) on live public sector construction sites. The company was allocated five live sites and assessed across all five pilot use cases: open side detection, person under lifted load, person near heavy machinery, geofencing and PPE detection. Gold reflects an independent, government-run assessment of real-world performance — covering detection accuracy, integration with GovTech's SafeSite platform, reliability and operational responsiveness — not a demo-room test. Since June 2024, Singapore construction worksites with contracts of $5 million or more have been required to install Video Surveillance Systems covering high-risk activities, and Ailytics' hardware-agnostic vision AI works with existing cameras to turn those feeds into real-time safety alerts. The pilot was run by GovTech in partnership with the Ministry of Manpower's Workplace Safety and Health Institute.
-  - People: Tan Wei Zhuang, Lenard (Co-Founder & CEO, Ailytics)
-  - Counterparties: GovTech (regulator/pilot operator), Ministry of Manpower's Workplace Safety and Health Institute (partner)
-  - Numbers: 5 live public sector sites; 5 safety use cases assessed; trial May 2025–May 2026; $5M+ contract threshold for mandatory VSS
-- **2026-11-03** — Construction Industry AI covered the Series A, framing it as a bet on not selling cameras but selling the AI layer on top of existing infrastructure — [constructionindustry.ai](https://constructionindustry.ai/funding/ailytics-7-4m-series-a-tin-men-existing-cctv-safety)
-  - Summary: Construction Industry AI's piece on Ailytics' Series A emphasized the company's core strategy: don't sell the camera, sell the AI. The article noted the US$7.4M round led by Tin Men Capital and existing investors, and positioned Ailytics as a software play on industrial safety that works with the CCTV cameras construction sites and factories already have installed.
-  - Counterparties: Tin Men Capital (lead investor)
-  - Numbers: US$7.4M Series A
-- **2026-10-27** — Closed a US$7.4M (S$9.4M) Series A led by Tin Men Capital, with SG Growth Capital's SEEDS and Japanese camera maker Safie joining, to fund local teams in the US, Japan, Australia and the Gulf — [sbr.com.sg](https://sbr.com.sg/information-technology/news/ailytics-secures-9m-apac-us-and-gulf-expansion) (Also reported by: [apac.entrepreneur.com](https://apac.entrepreneur.com/business-news/singapores-ailytics-raises-7-4-mn-to-take-cctv-safety-ai-to-japan-the-us-and-the-gulf), [prnewswire.com](https://www.prnewswire.com/news-releases/tin-men-capital-leads-us7-4m-series-a-for-vision-ai-startup-ailytics-to-expand-across-apac-us-and-gulf-302918676.html), [backscoop.com](https://backscoop.com/startups/vision-ai-startup-ailytics-raises-7-4m-series-a-to-fuel-their-expansion))
-  - Summary: Ailytics raised US$7.4M (S$9.4M) in a Series A led by Tin Men Capital, with SEEDS (the SG Growth Capital arm of Enterprise Singapore and EDB), Tokyo-listed cloud-camera company Safie, an unnamed large Japanese construction group, family offices and existing investors participating; valuation and stakes were not disclosed. The round is roughly 2.7x the US$2.7M pre-Series A of April 2024, also led by Tin Men, and follows growth from 70 projects in four countries to more than 400 deployments in 15. Proceeds fund expansion across Asia-Pacific, the US and the Gulf into manufacturing, logistics, oil and gas, maritime and mining, with local teams in the US, Japan, Australia and the Gulf; CEO Lenard Tan said Ailytics will target mid-sized US industrials that incumbents have priced out. Entrepreneur Asia Pacific cautions that projects and deployments are not necessarily paying customers, and that Ailytics has disclosed no revenue, ARR or profitability.
-  - People: Lenard Tan (Co-Founder & CEO), Prateek Manocha (Co-Founder & CTO), Jeremy Tan (Managing Partner, Tin Men Capital)
-  - Counterparties: Tin Men Capital (lead), SEEDS / SG Growth Capital, Safie, unnamed Japanese construction group; named customers: NatSteel, DHL, PaxOcean, Leonardo da Vinci International Airport, Changi Airport Terminal 5
-  - Numbers: US$7.4M / S$9.4M Series A; ~2.7x the 2024 US$2.7M round; 400+ deployments in 15 countries (from 70 projects in 4); 5.7M+ hazards detected; 500M+ sq m monitored; 1,000+ cameras at Changi T5; client churn under 1% (Tin Men)
-  - Quote: "The access to non-public data also enables the models to be sharper for these specific purposes, and all of this creates a truly defensible moat," — Jeremy Tan, Managing Partner, Tin Men Capital
-- **2026-07-28** — Named to the inaugural eight-company Dare to Scale cohort, the Enterprise Singapore–EDB–Endeavor programme launched alongside Endeavor's first Asia-Pacific Global Hub in Singapore — [indiplomacy.com](https://indiplomacy.com/2026/07/28/enterprisesg-edb-and-endeavor-launch-asia-pacific-global-hub-to-support-startup-growth-in-singapore) (Also reported by: [enterprisesg.gov.sg](https://www.enterprisesg.gov.sg/resources/media-centre/news/2026/july/global-founder-network-endeavor-launches-singapore-hub-to-spark-multiplier-effect))
-  - Summary: Enterprise Singapore, the Singapore Economic Development Board and Endeavor opened Endeavor's first Asia-Pacific Global Hub in Singapore at Jewel Changi Airport, alongside Dare to Scale, a new programme for high-potential early-stage startups expanding internationally. The inaugural cohort is eight Singapore-based companies — AIDX, Ailytics, Bluente, FailSafe Cybersecurity, HeyMax, Level3AI, Otonomi and ProfilePrint — spanning AI, fintech, agrifood technology and enterprise software. The programme provides access to international networks, mentorship and strategic introductions rather than capital, with EnterpriseSG recommending suitable startups into the network; the launch event drew more than 170 founders, investors and ecosystem partners. The EnterpriseSG account adds that the hub has no physical premises yet and that Ailytics, founded 2021 and already operating in more than 10 countries, is leaning on Endeavor member referrals for its US expansion.
-  - People: Alvin Tan (Minister of State), Tan Wei Zhuang, Lenard (Co-Founder & CEO, Ailytics)
-  - Counterparties: Enterprise Singapore, Singapore EDB, Endeavor (programme partners)
-  - Numbers: 8 cohort companies; 170+ launch attendees; Ailytics operating in 10+ countries
-- **2026-07-24** — Safie began full commercial rollout of the "Ailytics (SF)" unsafe-behaviour detection AI for construction and manufacturing sites, after confirming effectiveness in pilots with JR Kyushu and Obayashi — [safie.co.jp](https://safie.co.jp/news/4975)
-  - Summary: Safie, Japan's largest cloud recording service by registered cameras (54.3% share, Techno Systems Research), said it has moved from its April 2026 strategic tie-up with Ailytics to full commercial provision of "Ailytics (SF)", which analyses Safie cloud-camera footage with Ailytics' AI to detect five unsafe behaviours: entry beneath suspended loads, entry into restricted areas, proximity to heavy machinery, missing safety equipment, and speeding. Trials ran 1 October–30 November 2025 at a JR Kyushu railway bridge construction site (61 days, 2 cameras, 2 licences) and 1 February–31 May 2026 at Obayashi's Sendai City Hall joint-venture site (120 days, 3 cameras, 3 licences). The product auto-clips the five seconds either side of a detection and reports through a per-site safety dashboard. Safie sells the product under its own brand as "Ailytics (SF)" with per-camera licences (the two pilots ran two and three licences respectively); the revenue split to Ailytics is not disclosed.
-  - People: Tan Wei Zhuang (CEO, Ailytics); 佐渡島隆平 (President & CEO, Safie)
-  - Counterparties: Safie (partner), JR Kyushu (pilot site), Obayashi (pilot site)
-  - Numbers: 5 unsafe-behaviour categories; JR Kyushu trial 61 days / 2 cameras (Oct–Nov 2025); Obayashi trial 120 days / 3 cameras (Feb–May 2026); Safie 54.3% cloud-camera share
-- **2026-06-10** — Posted a general news update (category: news) on its website — [Ailytics · news](https://cdn.prod.website-files.com/69649f66a99bea9a8e7b067c/6a1e86e8a804c20618a89ada_Untitled%20design%20(1)
-- **2026-06-02** — Deployed NVIDIA Cosmos 3 world models into its Ailyssa platform, enabling spatio-temporal reasoning for industrial safety that was previously unsolvable with traditional CV — [Ailytics](https://www.ailytics.ai/news/industrial-video-intelligence-reimagined-ailytics-deploys-nvidia-cosmos-3-across-heavy-industry)
-  - Summary: Ailytics integrated NVIDIA Cosmos 3 across four capabilities of its Ailyssa platform — contextual natural-language search across CCTV footage, periodic image reasoning for slow-moving hazards, second-layer false-positive reduction on generated alerts, and spatio-temporal SOP verification. The company positions this as a complement to its existing fast specialized models, not a replacement. Customers include Changi Airport Group, DHL, Laing O'Rourke, and Leonardo da Vinci International Airport.
-  - People: Tan Wei Zhuang, Lenard (Co-Founder & CEO), Prateek Manocha (Co-Founder & CTO)
-  - Counterparties: NVIDIA (Cosmos 3 model provider)
-  - Numbers: 400+ deployments across 11 countries
-  - Quote: "What Cosmos 3 adds is the ability to reason about a series of events within a view, across multiple views, and against a specific SOP. That is a genuinely new capability for CCTV-based safety in heavy industry, and our job is to make it work cost-effectively and accurately at scale." — Tan Wei Zhuang, Lenard, Co-Founder & CEO
-- **2026-06-02** — Signed an MOU with Safie, Japan's leading cloud video platform (29 of top 30 Japanese construction companies as customers), to bring AI-powered industrial safety to Japan and beyond — [Ailytics](https://www.ailytics.ai/news/ailytics-and-safie)
-  - Summary: Ailytics and Safie signed an MOU covering technology integration, joint market development in Japan, commercial/reseller collaboration, and pilot deployments. The partnership will start with safety management at construction and manufacturing sites, then expand to process and progress management. No hardware replacement is required as it works with existing camera infrastructure. The signing was witnessed by Enterprise Singapore and Tokyo Metropolitan Government officials.
-  - People: Tan Wei Zhuang (CEO, Ailytics), Tetsuharu Furuta (Director & COO, Safie)
-  - Counterparties: Safie (cloud video platform partner), Enterprise Singapore, Tokyo Metropolitan Government
-  - Quote: "Japan is a market we deeply respect, with world-class industrial standards and a strong culture of safety, and Safie is exactly the right partner to help us earn trust there." — Tan Wei Zhuang, CEO, Ailytics
-- **2026-05-20** — Partnered with Safie for market entry into Japan, extending its AI monitoring platform beyond Southeast Asia — [ailytics.ai](https://www.ailytics.ai/news/winning-at-the-design-ai-and-tech-awards)
-- **2026-05-20** — Won first place at the Supernova Challenge, an industry competition, validating its technology in a public forum — [ailytics.ai](https://www.ailytics.ai/news/we-won-first-place-at-the-supernova-challenge)
-- **2026-05-20** — Featured on The Business Times in April 2026, gaining mainstream business media coverage in Singapore — [ailytics.ai](https://www.ailytics.ai/news/april-2026-business-times-feature)
-- **2026-05-20** — Published its 2025 retrospective marking five years of operations, reflecting on growth and milestones achieved — [ailytics.ai](https://www.ailytics.ai/news/turning-five-our-2025-retrospective)
+_none_
 
 ## Open questions
-- What valuation did the US$7.4M Series A set, and what equity did Safie and Obayashi Singapore — now identified as the previously unnamed Japanese construction investor — take for their participation?
-- Does the Obayashi relationship produce revenue outside Singapore, on Obayashi Group sites in Japan and elsewhere, or stay a domestic reference account?
-- What revenue does Ailytics book per deployment and per Safie-branded licence, what share of the 400+ deployments are paid contracts rather than pilots, and does any ARR figure exist?
-- Does the Gold certification in the SafeSite pilot translate into mandatory procurement for public sector construction sites above the $5M threshold?
+_none open_

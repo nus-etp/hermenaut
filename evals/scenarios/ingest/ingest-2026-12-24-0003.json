@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/addlly-ai/addlly.ai",
+  "created_by": "write_scenarios@run 51673408861",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.17",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Edge Grant Digital Marketing' for Addlly AI",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-24-0003",
+  "input": {
+    "candidate": {
+      "description": "Page updated in the sitemap of Addlly AI's own website addlly.ai (lastmod 2026-12-24). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "Addlly AI"
+      ],
+      "source": "addlly.ai sitemap",
+      "title": "Edge Grant Digital Marketing",
+      "url": "https://addlly.ai/edge-grant-digital-marketing"
+    },
+    "companies": {
+      "Addlly AI": {
+        "description": "BLOCK71 Singapore-resident GenAI content-marketing startup (co-founders Tina Chopra (CEO) and Ronie Ganguly) operating a 'zero-prompt' AI content-creation suite — 1-Click Blog Writer, AI Social Media Post Generator, multi-language Asian-market support; ASEAN Digital Awards 2025 Silver. Drop generic AI-marketing-tools coverage unless it names Addlly."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-24",
+    "judge": "jev",
+    "judge_confidence": 0.94,
+    "kind": "judge_disagreement",
+    "run_id": "51673408861",
+    "source": "2026-12-24.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
