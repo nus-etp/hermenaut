@@ -25,7 +25,7 @@ concurrency:
 
 jobs:
   alert:
-    if: contains(fromJSON('["schedule", "workflow_run"]'), github.event.workflow_run.event)
+    if: contains(fromJSON('["schedule", "workflow_run", "workflow_dispatch"]'), github.event.workflow_run.event)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
@@ -42,6 +42,8 @@ jobs:
           RUN_URL: ${{ github.event.workflow_run.html_url }}
           RUN_CREATED_AT: ${{ github.event.workflow_run.created_at }}
           RUN_HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          RUN_HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           python3 scripts/alert_scheduled_failure.py \
             --repo "$GITHUB_REPOSITORY" \
@@ -50,4 +52,6 @@ jobs:
             --conclusion "$RUN_CONCLUSION" \
             --url "$RUN_URL" \
             --created-at "$RUN_CREATED_AT" \
-            --head-sha "$RUN_HEAD_SHA"
+            --head-sha "$RUN_HEAD_SHA" \
+            --head-branch "$RUN_HEAD_BRANCH" \
+            --default-branch "$DEFAULT_BRANCH"

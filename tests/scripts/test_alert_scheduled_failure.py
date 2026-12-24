@@ -7,7 +7,12 @@ import pytest
 import alert_scheduled_failure as alert
 
 
-def make_run(event: str = "schedule", conclusion: str = "failure", workflow: str = "hermes-sync") -> alert.Run:
+def make_run(
+    event: str = "schedule",
+    conclusion: str = "failure",
+    workflow: str = "hermes-sync",
+    head_branch: str = "main",
+) -> alert.Run:
     return alert.Run(
         workflow=workflow,
         event=event,
@@ -15,6 +20,8 @@ def make_run(event: str = "schedule", conclusion: str = "failure", workflow: str
         url="https://github.com/example/repo/actions/runs/1",
         created_at="2026-12-04T17:00:00Z",
         head_sha="abc123",
+        head_branch=head_branch,
+        default_branch="main",
     )
 
 
@@ -31,10 +38,44 @@ def test_workflow_run_trigger_is_unattended() -> None:
     assert alert.decide(make_run(event="workflow_run"), None) == alert.Action("open")
 
 
-@pytest.mark.parametrize("event", ["pull_request", "workflow_dispatch", "push"])
+@pytest.mark.parametrize("event", ["pull_request", "push"])
 def test_attended_runs_are_ignored(event: str) -> None:
     assert alert.decide(make_run(event=event), None) == alert.Action("ignore")
     assert alert.decide(make_run(event=event, conclusion="success"), 12) == alert.Action("ignore")
+
+
+def test_manual_success_on_default_branch_closes_issue() -> None:
+    run = make_run(event="workflow_dispatch", conclusion="success")
+    assert alert.decide(run, 60) == alert.Action("close", 60)
+
+
+def test_manual_failure_never_opens_or_comments() -> None:
+    run = make_run(event="workflow_dispatch", conclusion="failure")
+    assert alert.decide(run, None) == alert.Action("ignore")
+    assert alert.decide(run, 60) == alert.Action("ignore")
+
+
+def test_manual_success_on_other_branch_keeps_issue_open() -> None:
+    run = make_run(event="workflow_dispatch", conclusion="success", head_branch="feature")
+    assert alert.decide(run, 60) == alert.Action("ignore")
+
+
+def test_main_closes_issue_after_manual_success(monkeypatch: pytest.MonkeyPatch) -> None:
+    calls: list[list[str]] = []
+    listing = [{"number": 60, "title": "Scheduled workflow failing: acra-refresh"}]
+
+    def fake_gh(args: list[str], repo: str) -> str:
+        calls.append(args)
+        return json.dumps(listing) if args[:2] == ["issue", "list"] else ""
+
+    monkeypatch.setattr(alert, "gh", fake_gh)
+    alert.main(
+        [
+            "--repo", "example/repo", "--workflow", "acra-refresh", "--event", "workflow_dispatch",
+            "--conclusion", "success", "--url", "u", "--head-branch", "main", "--default-branch", "main",
+        ]
+    )
+    assert calls[1][:3] == ["issue", "close", "60"]
 
 
 def test_success_closes_open_issue() -> None:

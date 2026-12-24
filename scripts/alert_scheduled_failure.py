@@ -6,7 +6,8 @@ completed run of a scheduled workflow. Only unattended triggers (``schedule``
 and ``workflow_run``) are considered, because a failed manual or PR run
 already has someone watching it. A failure opens one issue per workflow
 (labelled ``scheduled-failure``) or comments on the open one; the next
-successful unattended run comments and closes it. Uses the ``gh`` CLI.
+successful unattended run, or a successful manual ``workflow_dispatch`` run on
+the default branch, comments and closes it. Uses the ``gh`` CLI.
 """
 
 from __future__ import annotations
@@ -21,6 +22,7 @@ LABEL = "scheduled-failure"
 LABEL_COLOR = "B60205"
 LABEL_DESCRIPTION = "An unattended scheduled workflow run failed"
 UNATTENDED_EVENTS = frozenset({"schedule", "workflow_run"})
+MANUAL_EVENT = "workflow_dispatch"
 FAILED_CONCLUSIONS = frozenset({"failure", "timed_out", "startup_failure"})
 
 
@@ -32,6 +34,8 @@ class Run:
     url: str
     created_at: str
     head_sha: str
+    head_branch: str = ""
+    default_branch: str = ""
 
 
 @dataclass(frozen=True)
@@ -44,7 +48,15 @@ def issue_title(workflow: str) -> str:
     return f"Scheduled workflow failing: {workflow}"
 
 
+def is_manual_default_branch_run(run: Run) -> bool:
+    return run.event == MANUAL_EVENT and bool(run.default_branch) and run.head_branch == run.default_branch
+
+
 def decide(run: Run, open_issue_number: int | None) -> Action:
+    if is_manual_default_branch_run(run):
+        if run.conclusion == "success" and open_issue_number is not None:
+            return Action("close", open_issue_number)
+        return Action("ignore")
     if run.event not in UNATTENDED_EVENTS:
         return Action("ignore")
     if run.conclusion in FAILED_CONCLUSIONS:
@@ -65,7 +77,7 @@ def failure_body(run: Run) -> str:
             f"- Started: {run.created_at}",
             f"- Commit: {run.head_sha}",
             "",
-            "This issue closes itself on the next successful unattended run.",
+            "This issue closes itself on the next successful scheduled run or manual run on the default branch.",
         ]
     )
 
@@ -114,14 +126,25 @@ def parse_args(argv: list[str] | None) -> argparse.Namespace:
     parser.add_argument("--url", required=True)
     parser.add_argument("--created-at", default="")
     parser.add_argument("--head-sha", default="")
+    parser.add_argument("--head-branch", default="")
+    parser.add_argument("--default-branch", default="")
     parser.add_argument("--dry-run", action="store_true", help="Print the decision without writing to GitHub.")
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    run = Run(args.workflow, args.event, args.conclusion, args.url, args.created_at, args.head_sha)
-    if run.event not in UNATTENDED_EVENTS:
+    run = Run(
+        args.workflow,
+        args.event,
+        args.conclusion,
+        args.url,
+        args.created_at,
+        args.head_sha,
+        args.head_branch,
+        args.default_branch,
+    )
+    if run.event not in UNATTENDED_EVENTS and not is_manual_default_branch_run(run):
         print(f"{run.workflow}: {run.event} run is attended; nothing to do")
         return 0
     action = decide(run, find_open_issue(args.repo, run.workflow))

@@ -96,3 +96,4 @@ site/apps/web/src/data/*.generated.json
 site/.trash
 data/harness/*
 !data/harness/judged/
+.turbo/
