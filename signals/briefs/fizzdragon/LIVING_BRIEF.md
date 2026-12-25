@@ -1,11 +1,11 @@
 # FizzDragon — LIVING BRIEF
-_Last updated: 2026-12-18 09:10 UTC_
+_Last updated: 2026-12-25 23:09 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-FizzDragon is a Singapore-based gaming startup building mobile games with a focus on casual and hyper-casual genres. The company has seen success with its titles, achieving strong box office performance and user engagement metrics. In December 2026, FizzDragon won the SGTech Impact Award 2026, recognizing its contributions to technology and innovation.
+FizzDragon is a Singapore-based gaming startup building mobile games with a focus on casual and hyper-casual genres. The company has seen success with its titles, achieving strong box office performance and user engagement metrics. In December 2026, FizzDragon won the SGTech Impact Award 2026, recognizing its contributions to technology and innovation. The company also announced a partnership with Kling AI to bring "Legend of the Boat People" to Singapore theaters, marking its entry into AIGC-driven film distribution.
 
-_Last material event: 2026-12-10 — Won SGTech Impact Award 2026_
+_Last material event: 2026-12-25 — Announced partnership with Kling AI to distribute "Legend of the Boat People" in Singapore theaters_
 
 ## Profile
 - Sector: Gaming
@@ -17,6 +17,7 @@ _Last material event: 2026-12-10 — Won SGTech Impact Award 2026_
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-25** — FizzDragon announced a partnership with Kling AI to bring "Legend of the Boat People" to Singapore theaters, marking the start of a global AIGC distribution network — [fizzdragon.com](https://www.fizzdragon.com/en-US/news/177)
 - **2026-12-11** — FizzDragon reported strong box office performance for its latest game title, with high user engagement and revenue metrics — [fizzdragon.com](https://www.fizzdragon.com/news/box-office-performance)
   - Summary: FizzDragon announced strong performance for its latest game title, reporting high user engagement and revenue metrics. The company did not disclose specific figures, but the performance was described as exceeding expectations.
 - **2026-12-10** — FizzDragon won the SGTech Impact Award 2026 — [fizzdragon.com](https://www.fizzdragon.com/)
@@ -32,4 +33,7 @@ _No disclosed funding._
 ## Open questions
 - Has FizzDragon raised any equity funding?
 - What is the revenue model — in-app purchases, ads, or a hybrid?
-- Which markets is FizzDragon targeting for expansion?
+- Which markets is FizzDragon targeting for expansion beyond Southeast Asia?
+- What is the scope of the Kling AI partnership — co-production, distribution only, or technology licensing?
+
+SECTOR_PROPOSAL: fizzdragon → "Gaming"

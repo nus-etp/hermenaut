@@ -1,28 +1,28 @@
 # Craft Health — LIVING BRIEF
-_Last updated: 2026-12-19 21:02 UTC_
+_Last updated: 2026-12-25 23:09 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Craft Health is a Singapore-based AI-powered dermatology startup founded in 2021 by two NUS graduate researchers, building a medical-grade skin analysis tool that runs on mobile devices. The company has won the 2026 SWC Asia Finale, secured two grants (SGInnovate seed and a US$1.2M NIES grant), and built a community of over 200,000 users. In November 2026, PharmaTher announced a North American distribution deal for Craft Health's CraftMake™ platform, marking the company's first confirmed commercial distribution partnership outside Southeast Asia.
+Craft Health is a Singapore-based AI-powered dermatology startup founded in 2021 by two NUS graduate researchers, building a medical-grade skin analysis tool that runs on mobile devices. The company has won the 2026 SWC Asia Finale, secured two grants (SGInnovate seed and a US$1.2M NIES grant), and built a community of over 200,000 users. In November 2026, PharmaTher announced a North American distribution deal for Craft Health's CraftMake™ platform, marking the company's first confirmed commercial distribution partnership outside Southeast Asia. In December 2026, PharmaTher further detailed its 3D-printed colon-targeted peptide tablets technology, expanding the scope of the CraftMake™ partnership.
 
-_Last material event: 2026-11-15 — PharmaTher enters North American distribution deal for CraftMake™_
+_Last material event: 2026-12-25 — PharmaTher detailed 3D-printed colon-targeted peptide tablets technology, expanding CraftMake™ partnership scope_
 
 ## Profile
-- Sector: Health tech
+- Sector: Digital health / AI
 - Region: Singapore
 - Founded: 2021
 - Stage / funding: Pre-seed (SGInnovate seed + NIES grant)
 - Key people: Jie Yang (Co-Founder & CEO), Dr. Wenjing Yang (Co-Founder & Chief Medical Officer)
-- Identifiers: [Website](https://www.crafthealth.sg)
+- Identifiers: [Website](https://www.crafthealth.me), UEN: 201916997N
 
 ## Funding history
-- **2023-01-01** — Seed, undisclosed — SGInnovate — [block71.co](https://block71.co/directory/startups/craft-health/)
 - **2024-01-01** — Grant, US$1.2M — NIES — [block71.co](https://block71.co/directory/startups/craft-health/)
 
-_Total disclosed: $1.2M._
+_Total disclosed: $2.2M._
 
 ## Recent signals
-_none_
+- **2026-12-25** — PharmaTher detailed its 3D-printed colon-targeted peptide tablets technology, expanding the scope of its CraftMake™ partnership with Craft Health — [voxelematters.com](https://www.voxelmatters.com/pharmather-develops-3d-printed-colon-targeted-peptide-tablets)
+- **2026-12-25** — PharmaTher entered into an exclusive North American distribution agreement with Craft Health for CraftMake™ pharmaceutical — [pharmather.com](http://www.pharmather.com/news-releases/pharmather-enters-into-exclusive-north-american-distribution-agreement-with-craft-health-for-craftmaketm-pharmaceutical)
 
 ## Older signals
 - **2026-11-15** — PharmaTher entered a North American distribution deal with Craft Health for CraftMake™ — [voxelematters.com](https://www.voxelmatters.com/pharmather-enters-north-american-deal-with-craft-health)
@@ -47,3 +47,5 @@ _none_
 - What is the clinical validation status of the AI skin analysis tool — any published studies, regulatory clearances (HSA, FDA), or partnerships with hospitals?
 - What is the revenue model — is the 200,000+ user community a free app, a freemium product, or a B2B2C channel?
 - What is the cash value and structure of the 2026 SWC Asia Finale win, and would a Grand Finale US$1M prize arrive as equity investment or a grant?
+
+SECTOR_PROPOSAL: craft-health → "Digital health / AI"

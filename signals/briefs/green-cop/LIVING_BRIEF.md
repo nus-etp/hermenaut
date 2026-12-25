@@ -1,5 +1,5 @@
 # Green COP — LIVING BRIEF
-_Last updated: 2026-12-20 21:29 UTC_
+_Last updated: 2026-12-25 23:09 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis

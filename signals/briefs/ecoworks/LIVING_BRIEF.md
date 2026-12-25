@@ -1,9 +1,9 @@
 # Ecoworks — LIVING BRIEF
-_Last updated: 2026-09-03 17:01 UTC_
+_Last updated: 2026-12-25 23:09 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-BLOCK71 Singapore-resident sustainability startup building automated refill station infrastructure for household care products. Backed by Lam Soon, Ecoworks is expanding its network of refill stations across Singapore with a focus on reducing single-use packaging waste.
+BLOCK71 Singapore-resident sustainability startup building automated refill station infrastructure for household care products. Backed by Lam Soon, Ecoworks is expanding its network of refill stations across Singapore with a focus on reducing single-use packaging waste. In December 2026, Ecoworks was featured in a Spoken.md podcast episode discussing the intersection of sustainability and cost savings.
 
 _Last material event: 2026-07-23 — S$1M investment from Lam Soon to expand refill-station infrastructure across Singapore_
 
@@ -16,7 +16,7 @@ _Last material event: 2026-07-23 — S$1M investment from Lam Soon to expand ref
 _No disclosed funding._
 
 ## Recent signals
-_none_
+- **2026-12-22** — Ecoworks was featured in a Spoken.md podcast episode discussing whether going green can help consumers live better and spend less — [spoken.md](https://spoken.md/episode/can-going-green-help-us-live-better-and-spend-less-1000808790286)
 
 ## Older signals
 - **2026-09-02** — Named among 8 startups shortlisted from hundreds for the L'Oréal Big Bang Southeast Asia finals — [instagram.com](https://www.instagram.com/p/DcvVcsES8k7/)
@@ -26,3 +26,6 @@ _none_
 ## Open questions
 - What is Lam Soon's equity stake and expected commercial terms from the partnership?
 - Which additional brands beyond bio-home will join Ecoworks' refill network?
+- How many refill stations are operational as of December 2026?
+
+SECTOR_PROPOSAL: ecoworks → "Climate tech"

@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/craft-health/voxelmatters.com",
+  "created_by": "write_scenarios@run 51853289117",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.02",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Pharmather develops 3D-printed colon-targeted peptide tablets' for Craft Health",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-25-0001",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "Craft Health"
+      ],
+      "source": "voxelematters.com",
+      "title": "Pharmather develops 3D-printed colon-targeted peptide tablets",
+      "url": "https://www.voxelmatters.com/pharmather-develops-3d-printed-colon-targeted-peptide-tablets"
+    },
+    "companies": {
+      "Craft Health": {
+        "description": "NUS GRIP-incubated Singapore health-tech startup. Drop unrelated companies sharing the same name."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-25",
+    "judge": "jev",
+    "judge_confidence": 0.98,
+    "kind": "judge_disagreement",
+    "run_id": "51853289117",
+    "source": "2026-12-25.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

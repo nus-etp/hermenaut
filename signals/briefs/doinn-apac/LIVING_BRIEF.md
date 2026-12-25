@@ -1,14 +1,14 @@
 # Doinn APAC — LIVING BRIEF
-_Last updated: 2026-12-11 09:17 UTC_
+_Last updated: 2026-12-25 23:09 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Doinn APAC is a Singapore-based digital marketing agency founded in 2015, serving enterprise clients across Southeast Asia with SEO, content marketing, and social media services. The company has been recognized by the CMA and holds partnerships with Google, Facebook, and LinkedIn. A new partnership with Paddle, a global payment infrastructure provider, signals an expansion beyond traditional digital marketing into payment-enabled commerce solutions.
+Doinn APAC is a Singapore-based digital marketing agency founded in 2015, serving enterprise clients across Southeast Asia with SEO, content marketing, and social media services. The company has been recognized by the CMA and holds partnerships with Google, Facebook, and LinkedIn. A new partnership with Paddle, a global payment infrastructure provider, signals an expansion beyond traditional digital marketing into payment-enabled commerce solutions. In December 2026, Doinn announced an exclusive development partnership with OpenPMS, a property management platform, further expanding its service ecosystem.
 
-_Last material event: 2026-12-10 — Announced partnership with Paddle, a global payment infrastructure provider_
+_Last material event: 2026-12-10 — Announced exclusive development partnership with OpenPMS property management platform_
 
 ## Profile
-- Sector: Marketing
+- Sector: Marketing / SaaS
 - Region: Singapore
 - Founded: 2015
 - Stage / funding: Bootstrapped
@@ -18,14 +18,15 @@ _Last material event: 2026-12-10 — Announced partnership with Paddle, a global
 _No disclosed funding._
 
 ## Recent signals
-- **2026-12-10** — Doinn APAC announced a partnership with Paddle, a global payment infrastructure provider, expanding its capabilities beyond traditional digital marketing into payment-enabled commerce — [doinnapac.com](https://www.doinnapac.com/news/doinn-apac-partners-with-paddle)
+- **2026-12-10** — Doinn APAC announced an exclusive development partnership with OpenPMS, a property management platform, expanding its service ecosystem — [doinn.co](https://doinn.co/blog/doinn-exclusive-development-partner-openpms-tasks-platform)
 
 ## Older signals
-_none_
+- **2026-12-10** — Doinn APAC announced a partnership with Paddle, a global payment infrastructure provider, expanding its capabilities beyond traditional digital marketing into payment-enabled commerce — [doinnapac.com](https://www.doinnapac.com/news/doinn-apac-partners-with-paddle)
 
 ## Open questions
 - What specific services will Doinn APAC offer through the Paddle partnership — payment processing, subscription management, or something else?
+- What does the OpenPMS exclusive development partnership entail — integration, co-development, or distribution?
 - Has Doinn APAC raised any equity funding beyond bootstrapping?
 - Which enterprise clients does Doinn APAC serve across Southeast Asia?
 
-SECTOR_PROPOSAL: doinn-apac → "Marketing"
+SECTOR_PROPOSAL: doinn-apac → "Marketing / SaaS"

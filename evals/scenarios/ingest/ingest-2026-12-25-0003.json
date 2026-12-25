@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/salesmind-ai/sales-mind.ai",
+  "created_by": "write_scenarios@run 51853289117",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.17",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Business Development Manager China' for SalesMind AI",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-25-0003",
+  "input": {
+    "candidate": {
+      "description": "Page updated in the sitemap of SalesMind AI's own website sales-mind.ai (lastmod 2026-12-23). Title derived from the URL slug; the page itself was not fetched.",
+      "matched": [
+        "SalesMind AI"
+      ],
+      "source": "sales-mind.ai sitemap",
+      "title": "Business Development Manager China",
+      "url": "https://sales-mind.ai/en/careers/business-development-manager-china"
+    },
+    "companies": {
+      "SalesMind AI": {
+        "description": "BLOCK71 Singapore-resident sales-AI startup. Drop unrelated 'SalesMind' branded vendors (Salesmind.ai LinkedIn outreach, etc.) unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-25",
+    "judge": "jev",
+    "judge_confidence": 0.96,
+    "kind": "judge_disagreement",
+    "run_id": "51853289117",
+    "source": "2026-12-25.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

@@ -1,9 +1,9 @@
 # FingerDance — LIVING BRIEF
-_Last updated: 2026-12-12 09:36 UTC_
+_Last updated: 2026-12-25 23:09 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-FingerDance is a Singapore social-impact deep-tech startup building SiLViA (Sign Language Virtual Assistant), an AI-powered platform that converts audio announcements into sign language in real time. It partnered with SBS Transit to deploy SiLViA at Chinatown MRT Station, achieving a 99.7% translation success rate and winning the 2025 Global Rail Innovation Award. The company is now adapting SiLViA for international deployment, starting with Abu Dhabi using Emirati Sign Language, and has expanded to Beijing and Shanghai. The Zero Project profile from December 2026 clarifies the business model: usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments — a hybrid SaaS model rather than pure transit-operator licensing. By 2026, FingerDance's work had reached more than 500,000 people. The company is part of YZi Labs' EASY Residency Season 2 cohort, with an undisclosed investment attached.
+FingerDance is a Singapore social-impact deep-tech startup building SiLViA (Sign Language Virtual Assistant), an AI-powered platform that converts audio announcements into sign language in real time. It partnered with SBS Transit to deploy SiLViA at Chinatown MRT Station, achieving a 99.7% translation success rate and winning the 2025 Global Rail Innovation Award. The company is now adapting SiLViA for international deployment, starting with Abu Dhabi using Emirati Sign Language, and has expanded to Beijing and Shanghai. The Zero Project profile from December 2026 clarifies the business model: usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments — a hybrid SaaS model rather than pure transit-operator licensing. By 2026, FingerDance's work had reached more than 500,000 people. The company is part of YZi Labs' EASY Residency Season 2 cohort, with an undisclosed investment attached. In December 2026, FingerDance was profiled on MoneyFM's Right Business podcast, further raising its public profile.
 
 _Last material event: 2026-12-03 — Zero Project profile confirmed usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments as the commercial model_
 
@@ -17,6 +17,7 @@ _Last material event: 2026-12-03 — Zero Project profile confirmed usage-based 
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-21** — FingerDance was profiled on MoneyFM's Right Business podcast, discussing the company behind the AI-powered sign language assistant — [omny.fm](https://omny.fm/shows/moneyfm-evening-show/right-business-the-company-behind-the-ai-powered-a)
 - **2026-12-03** — Zero Project profiles FingerDance's commercial model: usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments; the company has reached 500,000+ people by 2026 and operates across Singapore, Abu Dhabi, Beijing, and Shanghai — [zeroproject.org](https://zeroproject.org/view/project/da9e1057-0a71-f111-ab0d-7c1e52777f3b)
   - Summary: The Zero Project's profile of FingerDance describes the company as a Singapore social enterprise and member of the Singapore Centre for Social Enterprise (raiSE), building AI infrastructure to help sign language users access everyday information. The team began researching sign language AI around 2018 and incorporated in 2023. FingerDance uses a large language model built for sign language to convert speech and text into sign language video and captions for public screens, websites, media platforms, and software interfaces. Deaf users from different countries help shape and test core products throughout development, working on sign language vocabulary and evaluating grammar and facial expressions. The commercial model is described as usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments, with products replicable across public transport, education, media, and other information services through partner channels. By 2026, the company's work had reached more than 500,000 people.
   - People: He Gong (co-founder)
@@ -57,3 +58,5 @@ _No disclosed funding._
 
 ## Open questions
 - What capital did YZi Labs commit through EASY Residency Season 2, and on what instrument — SAFE, equity, or programme grant?
+- What is the timeline for SiLViA expansion to additional transport hubs in Singapore?
+- How many sign languages does FingerDance's SL-LLM currently support beyond Singapore Sign Language and Emirati Sign Language?
