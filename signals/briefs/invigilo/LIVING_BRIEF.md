@@ -21,9 +21,10 @@ _Last material event: 2026-11-25 — Won AI Tech4Good award at Salesforce-Mint s
 _Total disclosed: $0.5M._
 
 ## Recent signals
-- **2026-11-25** — Invigilo won the AI Tech4Good award at the Salesforce-Mint summit in Mumbai, recognising its AI-powered worksite safety platform — [straitstimes.com](https://www.straitstimes.com/asia/south-asia/workplace-safety-to-home-loans-asian-start-ups-rewarded-for-deploying-ai-for-social-good)
+_none_
 
 ## Older signals
+- **2026-11-25** — Invigilo won the AI Tech4Good award at the Salesforce-Mint summit in Mumbai, recognising its AI-powered worksite safety platform — [straitstimes.com](https://www.straitstimes.com/asia/south-asia/workplace-safety-to-home-loans-asian-start-ups-rewarded-for-deploying-ai-for-social-good)
 - **2026-10-04** — Independent vendor profile documents Invigilo's commercial model, deployment options and data footprint, but flags that its outcome metrics are vendor-reported and unverified — [safetytechreview.com](https://safetytechreview.com/vendors/invigilo)
   - Summary: Safety Tech Review published a desk-research vendor profile of Invigilo on 2026-10-04, tracing SafeKey from 40+ detected risk types on existing RTSP cameras through edge, fully on-premise or hybrid delivery, with Singapore and Saudi data residency claims and Milestone/Genetec VMS integrations. It reports a subscription priced on cameras, sites, detection scope and deployment model with no published price list, and says it found no public funding round — at odds with the PitchBook-recorded $490K seed carried in this brief's funding history. The reviewer marks the HDB case-study figures (30 cameras, 60% fewer incidents, 40% faster response, 8x more observations than manual patrols) as vendor-reported and unverified, the 85%+ accuracy claim as undefined, and notes no published DPA and no third-party user reviews.
   - People: Vishnu Saran (CEO, co-founder), Anand Kumar (CTO, co-founder)

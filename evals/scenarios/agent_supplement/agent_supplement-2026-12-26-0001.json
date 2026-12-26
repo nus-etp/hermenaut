@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/nuspace/blogarama.com",
+  "created_by": "write_scenarios@run 52005699555",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.39",
+    "verdict": "drop"
+  },
+  "goal": "Drop '5 Singapore spacetech startups to watch in 2027' for NuSPACE",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-26-0001",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-12-15",
+      "matched": [
+        "NuSPACE"
+      ],
+      "source": "blogarama.com (Tech Collective SEA)",
+      "title": "5 Singapore spacetech startups to watch in 2027",
+      "url": "http://www.blogarama.com/technology-blogs/1366662-Tech-Collective-Southeast-Asia-Blog/83727585-singapore-spacetech-startups-watch-2027"
+    },
+    "companies": {
+      "NuSPACE": {
+        "description": "NUS GRIP-incubated Singapore space-tech startup. Drop unrelated companies sharing the same name."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-26",
+    "judge": "jev",
+    "judge_confidence": 0.9,
+    "kind": "judge_disagreement",
+    "run_id": "52005699555",
+    "source": "2026-12-26.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

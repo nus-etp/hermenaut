@@ -1,5 +1,5 @@
 # ChemT Biotechnology — LIVING BRIEF
-_Last updated: 2026-12-19 21:02 UTC_
+_Last updated: 2026-12-26 21:25 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -15,7 +15,7 @@ _Last material event: 2026-10-07 — Selected for TechCrunch Disrupt 2026's Star
 _No disclosed funding._
 
 ## Recent signals
-_none_
+- **2026-12-09** — ChemT's CHO Cell Engineering AI Agent, CHOICE, reported outperforming general-purpose AI agents on biomanufacturing tasks — [linkedin.com](https://www.linkedin.com/posts/chemt-biotechnology_chemtbiotechnology-biomanufacturing-aiagents-activity-7536247678121164801-9sz8)
 
 ## Older signals
 - **2026-10-07** — Selected as one of 200 startups in TechCrunch Disrupt 2026's Startup Battlefield 200, pitching to investors and TechCrunch editors in San Francisco on 13–15 October — [chemtbio.com](https://www.chemtbio.com/news19-1)
