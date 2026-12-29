@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/beex/201834961k",
+  "created_by": "write_scenarios@run 52628963234",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.5",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Test Engineer — Engineering' for BEEX",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-29-0006",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "BEEX"
+      ],
+      "source": "MyCareersFuture",
+      "title": "Test Engineer — Engineering",
+      "url": "mycareersfuture://201834961k/f0fc494eaa8eb76122ce19bb1ca6ea41"
+    },
+    "companies": {
+      "BEEX": {
+        "description": "NUS GRIP-incubated Singapore autonomous-systems startup. Drop unrelated companies sharing the same name."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-29",
+    "judge": "jev",
+    "judge_confidence": 0.76,
+    "kind": "judge_disagreement",
+    "run_id": "52628963234",
+    "source": "2026-12-29.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

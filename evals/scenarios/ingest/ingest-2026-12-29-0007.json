@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/flexii/6465077602",
+  "created_by": "write_scenarios@run 52628963234",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.69",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Flexii - Flexible Jobs & Earn 4.42.0 released on the App Store' for Flexii",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-29-0007",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "Flexii"
+      ],
+      "source": "App Store",
+      "title": "Flexii - Flexible Jobs & Earn 4.42.0 released on the App Store",
+      "url": "appstore://6465077602/4.42.0"
+    },
+    "companies": {
+      "Flexii": {
+        "description": "BLOCK71 Singapore-resident startup. Limited public-English information beyond the directory listing — drop unrelated 'Flexi' / 'Flexii' brand mentions (Flexi loans, Flexi-Coil, etc.) unless the article explicitly references this BLOCK71 SG entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-29",
+    "judge": "jev",
+    "judge_confidence": 0.78,
+    "kind": "judge_disagreement",
+    "run_id": "52628963234",
+    "source": "2026-12-29.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

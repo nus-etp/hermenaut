@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/softgridinc/6847880799",
+  "created_by": "write_scenarios@run 52628963234",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.31",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'CFEMS 0.9.8 released on the App Store' for Softgridinc",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-29-0008",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "Softgridinc"
+      ],
+      "source": "App Store",
+      "title": "CFEMS 0.9.8 released on the App Store",
+      "url": "appstore://6847880799/0.9.8"
+    },
+    "companies": {
+      "Softgridinc": {
+        "description": "BLOCK71 Guangzhou-listed Singapore IoT startup building lift/elevator safety-monitoring solutions — sensor arrays plus SCADA-style telemetry, big-data analytics and AI for precision maintenance and downtime reduction in elevator fleets. Drop unrelated 'smart grid' / power-grid news unless it names this entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-29",
+    "judge": "jev",
+    "judge_confidence": 0.8,
+    "kind": "judge_disagreement",
+    "run_id": "52628963234",
+    "source": "2026-12-29.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
