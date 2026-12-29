@@ -1,5 +1,5 @@
 # FingerDance — LIVING BRIEF
-_Last updated: 2026-12-25 23:09 UTC_
+_Last updated: 2026-12-29 02:10 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -17,6 +17,12 @@ _Last material event: 2026-12-03 — Zero Project profile confirmed usage-based 
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-28** — FingerDance published a detailed case study on SiLViA at Chinatown MRT: as of November 2026, the system handles ~1,000 travel enquiries and 7,000+ announcements per month, and was featured at Singapore Urban Mobility Week where it interpreted a talk about accessibility live into SgSL — [fingerdance.ai](https://fingerdance.ai/case-studies/silvia-chinatown-mrt)
+  - Summary: FingerDance's own case study, updated December 28 2026, documents SiLViA's performance at Chinatown MRT Station on Singapore's North East Line. As of November 2026, the system answers about 1,000 travel enquiries and translates more than 7,000 public announcements into Singapore Sign Language every month. The case study emphasises that SiLViA was co-created with the Deaf community — honest feedback from the Singapore Association for the Deaf (SADeaf) shaped the product along the way. At Singapore Urban Mobility Week in November 2026, SBS Transit presented SiLViA's story on stage, and SiLViA interpreted the talk into SgSL live. The work has been featured in a global publication of UITP, the international association for public transport.
+  - People: Gong He (co-founder, FingerDance)
+  - Counterparties: SBS Transit (deployment partner), Singapore Association for the Deaf (SADeaf, co-design partner)
+  - Numbers: ~1,000 travel enquiries/month; 7,000+ announcements/month (November 2026)
+  - Quote: "AI can amplify the human touch." — SBS Transit
 - **2026-12-21** — FingerDance was profiled on MoneyFM's Right Business podcast, discussing the company behind the AI-powered sign language assistant — [omny.fm](https://omny.fm/shows/moneyfm-evening-show/right-business-the-company-behind-the-ai-powered-a)
 - **2026-12-03** — Zero Project profiles FingerDance's commercial model: usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments; the company has reached 500,000+ people by 2026 and operates across Singapore, Abu Dhabi, Beijing, and Shanghai — [zeroproject.org](https://zeroproject.org/view/project/da9e1057-0a71-f111-ab0d-7c1e52777f3b)
   - Summary: The Zero Project's profile of FingerDance describes the company as a Singapore social enterprise and member of the Singapore Centre for Social Enterprise (raiSE), building AI infrastructure to help sign language users access everyday information. The team began researching sign language AI around 2018 and incorporated in 2023. FingerDance uses a large language model built for sign language to convert speech and text into sign language video and captions for public screens, websites, media platforms, and software interfaces. Deaf users from different countries help shape and test core products throughout development, working on sign language vocabulary and evaluating grammar and facial expressions. The commercial model is described as usage-based SignAPI subscriptions, institutional licensing, and enterprise deployments, with products replicable across public transport, education, media, and other information services through partner channels. By 2026, the company's work had reached more than 500,000 people.

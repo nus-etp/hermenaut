@@ -1,5 +1,5 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-23 23:14 UTC_
+_Last updated: 2026-12-29 02:10 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -31,13 +31,14 @@ _Total disclosed: $351.6M._
   - Numbers: 215M+ patents; 216M+ scientific papers; 174 jurisdictions; 7 expert workflows; 85% PatentBench recall rate
 
 ### Hiring
+- **2026-12-28** — Patsnap opened two new intern postings in Singapore: Life Science Data Analytics Intern and Small-Molecule Bioactivity Data Quality Control Intern → continued talent pipeline building in the life sciences vertical, targeting students for data-intensive roles — [careers.patsnap.com](https://careers.patsnap.com/o/life-science-data-analytics-intern-1)
 - **2026-12-22** — Patsnap opened a Sales Development Representative role targeted at life science graduates, adding to recent hires across AI engineering, data science and APAC commercial leadership — [careers.patsnap.com](https://careers.patsnap.com/o/sales-development-representative-life-science-graduates-7)
   - Summary: The new Sales Development Representative posting is specifically targeted at life science graduates, continuing Patsnap's focused commercial build-out in the life sciences vertical. This follows recent openings for Senior AI Engineer, Data Scientist (Life Sciences), Head of Commercial (APAC) and Account Manager - Life Sciences, signaling sustained investment in both product capabilities and revenue generation across the life sciences market.
 - **2026-12-10** — Patsnap opened three new job postings: Senior AI Engineer, Data Scientist (Life Sciences), and Head of Commercial (APAC) — [patsnap.com](https://www.patsnap.com/careers)
   - Summary: The three openings span AI engineering, life sciences data science, and APAC commercial leadership — a balanced mix suggesting both product build-out and regional expansion. The Head of Commercial role implies a push to grow revenue across Asia-Pacific markets.
 
 ## Older signals
-- **2026-12-08** — WIPO selected Patsnap to supply a historical patent sequence dataset covering nearly 50 years of protein and nucleotide sequences from seven jurisdictions (China, Japan, Korea, Canada, PCT/WO, EPO, and one more), now integrated into PATENTSCOPE, WIPO's free public patent search system — [financialpost.com](https://financialpost.com/press-releases/business-wire/patsnap-provides-almost-50-years-of-patent-sequence-data-to-wipo/)
+- **2026-12-08** — WIPO selected Patsnap to supply a historical patent sequence dataset covering nearly 50 years of protein and nucleotide sequences from seven jurisdictions (China, Japan, Korea, Canada, PCT/WO, EPO, and one more), now integrated into PATENTSCOPE, WIPO's free public patent search system — [financialpost.com](https://financialpost.com/press-releases/business-wire/patsnap-provides-almost-50-years-of-patent-sequence-data-to-wipo/) (Also reported by: [businesswire.com](https://www.businesswire.com/news/home/20261207234221/en/Patsnap-Provides-Almost-50-Years-of-Patent-Sequence-Data-to-WIPO))
   - Summary: Patsnap was selected by the World Intellectual Property Organization (WIPO) to supply a historical patent sequence dataset, now integrated into PATENTSCOPE. The dataset covers almost 50 years of protein and nucleotide sequences from seven jurisdictions including China, Japan and the Republic of Korea, extracted and structured using Patsnap's domain-specific AI. The dataset draws on the AI extraction technology behind Patsnap Bio, Patsnap's dedicated biosequence intelligence platform, which indexes more than one billion sequences from patents across 80 jurisdictions. WIPO is bringing the data into PATENTSCOPE in two phases: Phase 1 (December 8, 2026) allows users to access and view historical sequence listings alongside bibliographic data and full-text; Phase 2 (planned for 2027) will launch an integrated sequence similarity search tool. WIPO licensed the dataset from Patsnap under a contract awarded following a competitive process, with the dataset including biosequences published through December 2025.
   - People: Jeffrey Tiong (Founder and CEO, Patsnap), Christophe Mazenc (Director of the Global Databases Division, WIPO)
   - Counterparties: WIPO (World Intellectual Property Organization, UN agency)

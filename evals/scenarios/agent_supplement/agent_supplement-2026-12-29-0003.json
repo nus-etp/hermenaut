@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/anomaly-bio/asiafoodjournal.com",
+  "created_by": "write_scenarios@run 52420379049",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.13",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'AAK, Bühler, Givaudan and Ingredion announce top 5 companies selected for the Healthy Snacks Challenge 2027' for Anomaly Bio",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2026-12-29-0003",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-10-08",
+      "matched": [
+        "Anomaly Bio"
+      ],
+      "source": "asiafoodjournal.com",
+      "title": "AAK, Bühler, Givaudan and Ingredion announce top 5 companies selected for the Healthy Snacks Challenge 2027",
+      "url": "https://asiafoodjournal.com/aak-buhler-givaudan-and-ingredion-announce-top-5-companies-selected-for-the-healthy-snacks-challenge-2027"
+    },
+    "companies": {
+      "Anomaly Bio": {
+        "description": "The Hangar (NUS Enterprise)-resident Singapore biomanufacturing startup (founded 2022 at NUS by Armaan Dhanda and Samyak Baid) using fermentation + strain engineering to turn microbes into 'micro-factories' producing bio-based ingredients for crop protection, nutrition and personal care. One of five startups (sole student company out of 140 applicants) in Mars Petcare's Next Generation Pet Food Program 2024; MIT WFA Prize 2025 + WTFund Fellowship awardee (>US$120K non-dilutive)."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2026-12-29",
+    "judge": "jev",
+    "judge_confidence": 0.92,
+    "kind": "judge_disagreement",
+    "run_id": "52420379049",
+    "source": "2026-12-29.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

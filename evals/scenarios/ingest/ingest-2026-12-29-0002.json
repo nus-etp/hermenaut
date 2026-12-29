@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/littlelives/apps.apple.com",
+  "created_by": "write_scenarios@run 52420379049",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.24",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'LittleVillageTeam 1.2.35 released on the App Store' for LittleLives",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-29-0002",
+  "input": {
+    "candidate": {
+      "description": "",
+      "matched": [
+        "LittleLives"
+      ],
+      "source": "LittleLives",
+      "title": "LittleVillageTeam 1.2.35 released on the App Store",
+      "url": "https://apps.apple.com/us/app/littlevillageteam/id6851570733"
+    },
+    "companies": {
+      "LittleLives": {
+        "description": "BLOCK71 Jakarta-listed Singapore preschool SaaS (founded 2011 by Sun Ho, NUS Computing alumna) running a holistic school-management system for early-childhood centres — attendance, time-in/out, temperature/height/weight, child portfolios, log books, fees, parent communication; ~1,000 schools across Singapore, Malaysia, China, Vietnam, Cambodia; MOE/ECDA-accredited, AECES Top Preschool Software. Made strategic acquisition of Illume Technology. Drop generic 'small / little lives' branding unless it names this entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-29",
+    "judge": "jev",
+    "judge_confidence": 0.88,
+    "kind": "judge_disagreement",
+    "run_id": "52420379049",
+    "source": "2026-12-29.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}

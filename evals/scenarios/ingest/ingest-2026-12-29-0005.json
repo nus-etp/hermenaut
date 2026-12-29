@@ -1,0 +1,44 @@
+{
+  "cluster": "ingest/false_keep/tuc-thoi-service-corporation/apps.apple.com",
+  "created_by": "write_scenarios@run 52420379049",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.46",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Giao hàng GO! 1.11 released on the App Store' for Tuc Thoi Service Corporation",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "ingest-2026-12-29-0005",
+  "input": {
+    "candidate": {
+      "description": "Cập nhật và cải tiến giao diện.",
+      "matched": [
+        "Tuc Thoi Service Corporation"
+      ],
+      "source": "Tuc Thoi Service Corporation",
+      "title": "Giao hàng GO! 1.11 released on the App Store",
+      "url": "https://apps.apple.com/us/app/giao-h%C3%A0ng-go/id1607060303"
+    },
+    "companies": {
+      "Tuc Thoi Service Corporation": {
+        "description": "BLOCK71 Saigon-resident Vietnamese service-corporation startup. Limited public-English information beyond the directory listing — drop unrelated mentions unless the article explicitly references this BLOCK71 Saigon entity."
+      }
+    }
+  },
+  "layer": "ingest",
+  "origin": {
+    "date": "2026-12-29",
+    "judge": "jev",
+    "judge_confidence": 0.82,
+    "kind": "judge_disagreement",
+    "run_id": "52420379049",
+    "source": "2026-12-29.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 1 relevance pass over data/candidates.json",
+  "status": "active",
+  "version": 1
+}
