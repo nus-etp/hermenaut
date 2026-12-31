@@ -1,5 +1,5 @@
 # LittleLives — LIVING BRIEF
-_Last updated: 2026-12-29 02:10 UTC_
+_Last updated: 2026-12-31 00:00 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -18,6 +18,7 @@ _Last material event: 2026-12-18 — Third-party analysis of the June 2026 data 
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-31** — LittleLives for Parents version 1.5.23 and LittleLives For Schools version 1.2.36 released on the App Store, routine builds of the parent-facing and school-management clients — [App Store](https://apps.apple.com/us/app/littlelives-for-parents/id6752276737)
 - **2026-12-28** — LittleLives shipped version 1.5.22 of LittleVillageParents and 1.2.35 of LittleVillageTeam on the App Store, routine builds of its parent-facing and staff-facing clients — [apps.apple.com](https://apps.apple.com/us/app/littlevillageparents/id6851571059)
 - **2026-12-22** — LittleLives shipped version 3.0.0 of Little Family Room for Parents on the App Store, a major version bump of the parent-facing client — [apps.apple.com](https://apps.apple.com/us/app/little-family-room-for-parents/id1158542738)
 - **2026-12-18** — SGAI Studio published a detailed analysis of the LittleLives data breach: a compromised vendor account exposed pupil and parent data at two Singapore pre-school providers in June 2026, with the article outlining the attack vector and vendor fixes to copy — [sgai.sg](https://www.sgai.sg/en/blog/littlelives-data-breach-2026)

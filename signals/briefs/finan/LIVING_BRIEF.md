@@ -1,5 +1,5 @@
 # Finan — LIVING BRIEF
-_Last updated: 2026-12-30 23:59 UTC_
+_Last updated: 2026-12-31 00:00 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -21,6 +21,7 @@ _Last material event: 2026-12-17 — Received Mastercard award 2026_
 _Total disclosed: $3.8M._
 
 ## Recent signals
+- **2026-12-31** — Sổ Bán Hàng app version 4.0.47 released on the App Store, a routine build of the core Vietnamese SME management client — [App Store](https://apps.apple.com/us/app/s%E1%BB%95-b%C3%A1n-h%C3%A0ng-qu%E1%BA%A3n-l%C3%BD-to%C3%A0n-di%E1%BB%87n/id1560099589)
 - **2026-12-30** — FinanOne AI-Native Finance OS version 1.6.1228 released on the App Store — [App Store](https://apps.apple.com/us/app/finanone-ai-native-finance-os/id6786673343)
 - **2026-12-25** — SoBanHang app version 4.0.46 released on the App Store — [App Store](https://apps.apple.com/us/app/s%E1%BB%95-b%C3%A1n-h%C3%A0ng-qu%E1%BA%A3n-l%C3%BD-to%C3%A0n-di%E1%BB%87n/id1560099589)
 - **2026-12-17** — Finan received a Mastercard award in 2026, recognizing its work in financial inclusion for Vietnamese micro-businesses — [sobanhang.com](https://sobanhang.com/finan-vinh-du-nhan-giai-thuong-mastercard-2026)

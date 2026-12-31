@@ -6985,3 +6985,10 @@ https://prtimes.com/main/html/rd/p/000000001.000194246.html
 https://www.linkedin.com/feed/update/urn:li:activity:7536216382112284672
 https://www.allseasonsworkforce.com.au/news/polybee-reports-commercial-rollout-of-glasshouse-pollination-drones
 https://www.malaysiasme.com.my/qarbotech-secures-usd-100000-grant-from-bezos-earth-fund-acceleration-initiative
+appstore://6746748329/3.0.11
+appstore://1560099589/4.0.47
+startupsg://202224434W/stage/pre-series-a
+appstore://6752276737/1.5.23
+appstore://6755920958/1.2.36
+appstore://1556022970/4.39.110
+https://www.dconstruct.ai/news/u-s-based-humanoid-robotics-firm-persona-ai-to-land-in-singapore-partnering-with-dconstruct-robotics

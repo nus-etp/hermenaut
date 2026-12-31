@@ -1,11 +1,11 @@
 # dConstruct Robotics — LIVING BRIEF
-_Last updated: 2026-12-18 22:42 UTC_
+_Last updated: 2026-12-31 00:00 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-dConstruct Robotics is a Singapore-headquartered deep-tech robotics startup building SLAM-based autonomous navigation and 3D digital-twin systems (d.ASH platform) for construction, defense, and logistics. Founded in 2021 by Chinn Hwa Lim, the company emerged from Singapore's RoboNexus accelerator and closed a $125M Series A in mid-2026, the largest round from the inaugural cohort, backed by the National Robotics Program. It has signed a manufacturing MOU with Foxconn, appointed robotics veteran He Ruijie to its Tech Council, and is establishing a 42,000 sqm global headquarters at Punggol Digital District (dC Plus) targeting completion by end-2026. The company continues to hire aggressively across engineering, product, and commercial roles.
+dConstruct Robotics is a Singapore-headquartered deep-tech robotics startup building SLAM-based autonomous navigation and 3D digital-twin systems (d.ASH platform) for construction, defense, and logistics. Founded in 2021 by Chinn Hwa Lim, the company emerged from Singapore's RoboNexus accelerator and closed a $125M Series A in mid-2026, the largest round from the inaugural cohort, backed by the National Robotics Program. It has signed a manufacturing MOU with Foxconn, appointed robotics veteran He Ruijie to its Tech Council, and is establishing a 42,000 sqm global headquarters at Punggol Digital District (dC Plus) targeting completion by end-2026. In December 2026, the company's partnership with US humanoid-robot builder Persona AI progressed to a concrete landing in Singapore, marking the first commercial step beyond the initial showcase. The company continues to hire aggressively across engineering, product, and commercial roles.
 
-_Last material event: 2026-12-11 — Opened 13 new job postings across engineering, product, and commercial roles_
+_Last material event: 2026-12-10 — Persona AI to land in Singapore, partnering with dConstruct Robotics_
 
 ## Profile
 - Sector: Robotics
@@ -18,6 +18,12 @@ _Last material event: 2026-12-11 — Opened 13 new job postings across engineeri
 _No disclosed funding._
 
 ## Recent signals
+- **2026-12-10** — Persona AI, a US-based humanoid robotics firm, is landing in Singapore in partnership with dConstruct Robotics, advancing their 2025 strategic partnership into a concrete market entry — [dconstruct.ai](https://www.dconstruct.ai/news/u-s-based-humanoid-robotics-firm-persona-ai-to-land-in-singapore-partnering-with-dconstruct-robotics)
+  - Summary: dConstruct Robotics announced that Persona AI, a Texas-based startup building a heavy-duty humanoid robot, is establishing a presence in Singapore in partnership with dConstruct. This advances the strategic partnership announced in December 2025 at the NRP-hosted RoboSG! event from a market-development agreement into a concrete Singapore landing. Persona AI had previously indicated Singapore as a potential expansion site; the partnership gives dConstruct access to Persona's humanoid platform while providing Persona with dConstruct's local market knowledge and SLAM/navigation stack.
+  - People: Nicolaus Radford (CEO, Persona AI), Chinn Hwa Lim (CEO, dConstruct Robotics)
+  - Counterparties: Persona AI (partner)
+  - Answers: "Has the Persona AI partnership progressed beyond its launch showcase into any joint product, deployment or commercial arrangement?"
+
 ### Hiring
 - **2026-12-18** — Seventeen roles now open since mid-November across engineering (robotics, software, C++ graphics, cloud, embedded/electronics, LiDAR and visual SLAM, computer vision, AI and robotics systems, C/C++ backend, cloud infrastructure), product (AI and robotics), project management, and sales (advertising/media/enterprise) → aggressive hiring across the full stack, from core SLAM/navigation to commercial, consistent with the US$125M Series A build-out and the Punggol HQ expansion — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/information-technology/ai-robotics-systems-engineer-dconstruct-robotics-30a42df74737c283b2e20e7ebcfbb543)
 
@@ -58,5 +64,4 @@ _No disclosed funding._
 ## Open questions
 - What is the commercial structure of the Foxconn MOU — manufacturing partnership, joint development, or licensing?
 - Which disclosed deployments — Boustead Projects, DSTA, SBS Transit, SoftBank Robotics Singapore, the BCA virtual inspection, the EM Services HDB work — are revenue-generating contracts rather than pilots?
-- Has the Persona AI partnership progressed beyond its launch showcase into any joint product, deployment or commercial arrangement?
 - Does EM Services' scoping translate into a paid deployment, and over how many blocks?

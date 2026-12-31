@@ -1,21 +1,25 @@
 # Hivebotics — LIVING BRIEF
-_Last updated: 2026-12-15 14:35 UTC_
+_Last updated: 2026-12-31 00:00 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Hivebotics is a Singapore-headquartered robotics startup incubated under NUS GRIP, developing autonomous cleaning robots for commercial and industrial environments. The company closed a US$6M Series A led by Vertex Ventures in September 2026 to take its Abluo restroom-cleaning robot into volume production, building on 100+ first-year orders and a strategic investment from Nimbus.
+Hivebotics is a Singapore-headquartered robotics startup incubated under NUS GRIP, developing autonomous cleaning robots for commercial and industrial environments. The company closed a US$6M Series A led by Vertex Ventures in September 2026 to take its Abluo restroom-cleaning robot into volume production, building on 100+ first-year orders and a strategic investment from Nimbus. As of December 2026, the company now lists its investment stage as Pre-series A on Startup SG, up from Pre-seed.
 
-_Last material event: 2026-09-04 — Raised US$6M Series A led by Vertex Ventures to take the Abluo restroom-cleaning robot into volume production_
+_Last material event: 2026-12-31 — Startup SG stage updated from Pre-seed to Pre-series A, reflecting the Series A closed in September 2026_
 
 ## Profile
 - Sector: Robotics
 - Region: Singapore
+- Stage / funding: Pre-Series A (US$6M Series A, September 2026)
+- Identifiers: [Startup SG](https://www.startupsg.gov.sg/profiles/38094), [GitHub](https://github.com/hivebotics.atom), UEN 202224434W
 
 ## Funding history
 - **date unknown** — Pre-Seed, $1M — The Gear, Feedback Ventures, Maple Exports, NUS Graduate Research Innovation Programme, BLOCK71 — [pitchbook.com](https://pitchbook.com/profiles/company/509315-32)
 _Total disclosed: $1.0M._
 
 ## Recent signals
+- **2026-12-31** — Hivebotics now lists investment stage Pre-series A on Startup SG (was Pre-seed), reflecting the Series A round closed in September 2026 — [Startup SG](https://www.startupsg.gov.sg/profiles/38094)
+
 ### Hiring
 - **2026-11-27** — Two field-operations roles in five weeks: a Field Deployment Technician (28 October) and a Procurement Executive covering logistics and supply chain (27 November) — staffing installation capacity and hardware procurement as Abluo moves from pilot sites into volume production — [mycareersfuture.gov.sg](https://www.mycareersfuture.gov.sg/job/logistics/procurement-executive-hivebotics-469176685ee1fd6556bc11d60aa72c9d)
 
@@ -36,12 +40,12 @@ _Total disclosed: $1.0M._
   - Summary: Dealroom reports Hivebotics' Abluo robot achieves a 50% reduction in cleaning time using AI-driven 3D perception and robotic arms. The article confirms Hivebotics is actively raising Series A funding to expand toward autonomous facilities management, citing 100+ orders since the July 2024 commercial launch.
   - People: Rishab Patwari (founder), Tuan Dung Nguyen (co-founder)
   - Numbers: 50% cleaning time reduction; 100+ orders; 60% of cleaning time spent on 6% of floor space
-- **2026-06-12** — Tech in Asia republishes a profile of Hivebotics' Abluo toilet-cleaning robot, covering its 100+ commercial orders, facilities management vision, and ongoing Series A fundraising — [techinasia.com](https://www.techinasia.com/robot-cleans-toilets-humans-dont)
-  - Summary: Corroborates the 2026-05-13 Business Times feature; no new facts.
-- **2026-05-19** — Nimbus, a proptech and facility-management firm, made a strategic investment in Hivebotics (terms undisclosed), pairing Hivebotics' autonomous cleaning robots with Nimbus's "buildingOS" facility-automation vision — [app.dealroom.co](https://app.dealroom.co/news/note/nimbus-invests-in-hivebotics-maker-of-the-first-fully-autonomous-bathroom-cleaning-robot) (Also reported by: [app.dealroom.co](https://app.dealroom.co/news/feed/nimbus-invests-in-hivebotics-world-s-first-fully-autonomous-bathroom-cleaning-robot))
+- **2026-06-19** — Nimbus, a proptech and facility-management firm, made a strategic investment in Hivebotics (terms undisclosed), pairing Hivebotics' autonomous cleaning robots with Nimbus's "buildingOS" facility-automation vision — [app.dealroom.co](https://app.dealroom.co/news/note/nimbus-invests-in-hivebotics-maker-of-the-first-fully-autonomous-bathroom-cleaning-robot) (Also reported by: [app.dealroom.co](https://app.dealroom.co/news/feed/nimbus-invests-in-hivebotics-world-s-first-fully-autonomous-bathroom-cleaning-robot))
   - Summary: Nimbus, a proptech and facility-management company, announced a strategic investment in Hivebotics on May 19, 2026; financial terms were not disclosed. The deal stems from a shared vision between Hivebotics founder Rishab and Nimbus founder Daniel to automate physical-space maintenance, with Nimbus planning to combine robots and IoT sensors in a single "buildingOS" platform while human workers shift to oversight and complex problem-solving.
   - People: Rishab Patwari (founder), Daniel (Nimbus founder)
   - Counterparties: Nimbus (strategic investor)
+- **2026-06-12** — Tech in Asia republishes a profile of Hivebotics' Abluo toilet-cleaning robot, covering its 100+ commercial orders, facilities management vision, and ongoing Series A fundraising — [techinasia.com](https://www.techinasia.com/robot-cleans-toilets-humans-dont)
+  - Summary: Corroborates the 2026-05-13 Business Times feature; no new facts.
 - **2026-05-13** — Hivebotics' Abluo toilet-cleaning robot passes 100 orders within a year of launch, with commercial trials across Singapore, Hong Kong, and Abu Dhabi — [The Business Times](https://www.businesstimes.com.sg/events-awards/emerging-enterprise/ocbc-emerging-enterprise-awards-robot-cleaning-toilet-hivebotics)
   - Summary: The Business Times profiles Hivebotics' Abluo autonomous toilet-cleaning robot, which combines steam-based disinfection, AI-driven 3D perception, and robotic arms. Over 100 units ordered within a year of commercial launch; trials underway at offices, shopping malls, and airports in Singapore, Hong Kong, and Abu Dhabi. The startup won Most Promising Start-up at the OCBC-BT Emerging Enterprise Awards 2025 and is now raising a Series A round.
   - People: Rishab Patwari (founder, former NUS computer engineering student), Tuan Dung Nguyen (co-founder)
