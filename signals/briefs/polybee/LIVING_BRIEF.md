@@ -1,11 +1,11 @@
 # polybee — LIVING BRIEF
-_Last updated: 2026-12-23 23:14 UTC_
+_Last updated: 2026-12-30 23:59 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-Polybee is an NUS GRIP-incubated Singapore agritech startup deploying physical AI agents for precision pollination and yield forecasting in specialty crops. Having raised a $4.3M seed round in early 2026, the company has expanded to Australia with an ANZ headquarters in Victoria, partnering with La Trobe University, Hort Innovation, and major growers. Founder Siddharth Jadhav projects A$10M revenue within two years from 5 key crops including leafy greens and berries.
+Polybee is an NUS GRIP-incubated Singapore agritech startup deploying physical AI agents for precision pollination and yield forecasting in specialty crops. Having raised a $4.3M seed round in early 2026, the company has expanded to Australia with an ANZ headquarters in Victoria, partnering with La Trobe University, Hort Innovation, and major growers. In late 2026, Polybee reported commercial rollout of its glasshouse pollination drones and was selected for the evokeAG 2027 Startup Program, signaling growing traction in commercial deployments.
 
-_Last material event: 2026-07-20 — Commercial partnership with Bayer to scale AI yield forecasting through Bayer's grower network into vegetables_
+_Last material event: 2026-11-18 — Reported commercial rollout of glasshouse pollination drones_
 
 ## Profile
 - Sector: Agritech
@@ -19,9 +19,10 @@ _Last material event: 2026-07-20 — Commercial partnership with Bayer to scale 
 _Total disclosed: $4.3M._
 
 ## Recent signals
-_none_
+- **2026-12-08** — Polybee selected for the evokeAG 2027 Startup Program — [linkedin.com](https://www.linkedin.com/feed/update/urn:li:activity:7536216382112284672)
 
 ## Older signals
+- **2026-11-18** — Polybee reported commercial rollout of glasshouse pollination drones — [allseasonsworkforce.com.au](https://www.allseasonsworkforce.com.au/news/polybee-reports-commercial-rollout-of-glasshouse-pollination-drones)
 - **2026-07-20** — Polybee signed a new non-exclusive commercial partnership with Bayer to scale its AI yield-forecasting platform through Bayer's existing grower relationships, extending it from fruit into spinach and broccoli with lettuce due by end-2026 — [freshplaza.com](https://www.freshplaza.com/north-america/article/9858864/ai-crop-forecaster-takes-the-next-step-in-scaling-up/) (Also reported by: [rbmagazine.com.au](https://www.rbmagazine.com.au/news/partnership-brings-ai-intelligence-to-aussie-growers/), [sheppnews.com.au](https://sheppnews.com.au/horticulture/partnership-brings-ai-intelligence-to-aussie-growers))
   - Summary: FreshPlaza reports that Polybee's new commercial partnership with Bayer expands access to its yield-forecasting technology via Bayer's existing customer relationships, which founder-CEO Siddharth Jadhav frames as the next stage of scaling after years of proving grower returns. Polybee charges a flat fee per hectare covering equipment, software, setup, maintenance and support, and says growers who follow its harvest-timing recommendations see three to seven times return within the same crop cycle. Split-field trials across varieties, seasons and locations produced a consistent 8-15% yield uplift at no marginal cost, and the Bayer relationship pushed the company beyond fruit into vegetable crops. Rural Business Magazine's 4 September report on the same partnership — which it frames as a collaboration between Vegetables by Bayer and Polybee — adds that Bayer will introduce and support growers while Polybee deploys the platform and manages service delivery, and that Polybee's Farm Intelligence Platform scans whole fields with autonomous drones and near-infrared cameras to generate harvest forecasts, cutting schedules and planting plans and to flag crop disease. Shepparton News, syndicating the same story for Australian vegetable growers, quotes Jadhav saying the company has proven ROI with early adopters and adds that the platform is designed to fit existing farm operations without new machinery or workflow changes, with lettuce and other fruit and vegetable crops on the roadmap after spinach and broccoli.
   - People: Siddharth Jadhav (founder and CEO, Polybee), Darren Wood (ANZ vegetables unit lead, Vegetables by Bayer)

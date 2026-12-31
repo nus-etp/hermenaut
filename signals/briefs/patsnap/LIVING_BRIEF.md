@@ -1,5 +1,5 @@
 # Patsnap — LIVING BRIEF
-_Last updated: 2026-12-29 02:10 UTC_
+_Last updated: 2026-12-30 23:59 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
@@ -48,5 +48,4 @@ _Total disclosed: $351.6M._
 ## Open questions
 - What is the revenue model for Patsnap — subscription, per-search, enterprise licensing?
 - How many active enterprise customers does Patsnap serve?
-- Is the wisevoter report a standalone publication or part of a broader marketing campaign?
 - What is the commercial terms of the WIPO contract — is this a one-time data license or an ongoing partnership?

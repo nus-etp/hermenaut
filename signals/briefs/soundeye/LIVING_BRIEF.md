@@ -1,11 +1,11 @@
 # SoundEye — LIVING BRIEF
-_Last updated: 2026-12-19 21:02 UTC_
+_Last updated: 2026-12-30 23:59 UTC_
 ![Infographic](infographic.png)
 
 ## Thesis
-SoundEye is a BLOCK71 Social Impact Hub-resident Singapore deep-tech social enterprise developing wearable-free, privacy-preserving sensing for elderly fall detection and abnormal-event detection. The company's LASSO (bed-exit detection for nursing homes) and LIGHTO (smart ceiling light for home sensing) products are gaining exposure through government-backed international channels; a GAP-K Programme collaboration with Japan's City of Kitakyushu gives it a first confirmed Japan pilot, positioning it for cross-border deployment in aging-society markets. On 1 October 2026 LIGHTO deployments began in HDB homes, taking the home-sensing product from pilots into Singapore's residential public-housing market.
+SoundEye is a BLOCK71 Social Impact Hub-resident Singapore deep-tech social enterprise developing wearable-free, privacy-preserving sensing for elderly fall detection and abnormal-event detection. The company's LASSO (bed-exit detection for nursing homes) and LIGHTO (smart ceiling light for home sensing) products are gaining exposure through government-backed international channels; a GAP-K Programme collaboration with Japan's City of Kitakyushu gives it a first confirmed Japan pilot, positioning it for cross-border deployment in aging-society markets. In December 2026, HDB whitelisted LIGHTO for HPC+ and EASE 2.0 programmes, extending the product's reach into Singapore's public housing ecosystem beyond the initial October 2026 deployments.
 
-_Last material event: 2026-10-01 — LIGHTO deployments began in HDB homes, moving the home-sensing product beyond pilots into residential public housing_
+_Last material event: 2026-12-29 — HDB whitelisted LIGHTO for HPC+ and EASE 2.0 programmes_
 
 ## Profile
 - Sector: Digital health / IoT
@@ -17,7 +17,8 @@ _Last material event: 2026-10-01 — LIGHTO deployments began in HDB homes, movi
 _No disclosed funding._
 
 ## Recent signals
-_none_
+- **2026-12-30** — SoundEye filed a patent application for a mobile bed fall prevention and detection system using depth imaging technology, expanding its sensing portfolio beyond LASSO and LIGHTO — [data.gov.sg](https://data.gov.sg/api/action/datastore_search?resource_id=d_cb395225d1dcf91cc795f83e572c5e0e&filters=%7B%22applicationNumber%22%3A%2210202501373R%22%7D)
+- **2026-12-29** — HDB whitelisted SoundEye LIGHTO for HPC+ and EASE 2.0 programmes, extending the smart home sensing product into Singapore's public housing improvement schemes — [linkedin.com](https://www.linkedin.com/feed/update/urn:li:activity:7538561183969230848-Ip87)
 
 ## Older signals
 - **2026-10-01** — Began LIGHTO deployments in HDB homes, extending its sensing platform from institutional care into residential public housing — [linkedin.com](https://linkedin.com/company/soundeye)
