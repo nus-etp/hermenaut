@@ -1,0 +1,172 @@
+{
+  "base_url": "https://cloud.langfuse.com",
+  "by_environment": {
+    "eval": {
+      "countObservations": 0,
+      "countTraces": 0,
+      "days": 0,
+      "inputUsage": 0,
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    "harness": {
+      "countObservations": 151,
+      "countTraces": 38,
+      "days": 4,
+      "inputUsage": 783156,
+      "outputUsage": 9049,
+      "totalCost": 0.263194,
+      "totalUsage": 793697
+    },
+    "production": {
+      "countObservations": 0,
+      "countTraces": 0,
+      "days": 0,
+      "inputUsage": 0,
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    "production-agent": {
+      "countObservations": 3026,
+      "countTraces": 99,
+      "days": 26,
+      "inputUsage": 69311405,
+      "outputUsage": 800785,
+      "totalCost": 2.140382,
+      "totalUsage": 70557329
+    },
+    "production-infographics": {
+      "countObservations": 629,
+      "countTraces": 91,
+      "days": 26,
+      "inputUsage": 6194324,
+      "outputUsage": 37761,
+      "totalCost": 1.183606,
+      "totalUsage": 6241430
+    },
+    "production-ingest": {
+      "countObservations": 1253,
+      "countTraces": 100,
+      "days": 26,
+      "inputUsage": 20015843,
+      "outputUsage": 317843,
+      "totalCost": 2.277104,
+      "totalUsage": 20478904
+    },
+    "production-synthesis": {
+      "countObservations": 1865,
+      "countTraces": 97,
+      "days": 26,
+      "inputUsage": 28978178,
+      "outputUsage": 809836,
+      "totalCost": 1.447505,
+      "totalUsage": 30140970
+    }
+  },
+  "by_model": [
+    {
+      "countObservations": 469,
+      "countTraces": 0,
+      "inputUsage": 10515889,
+      "model": "gemini-3.6-flash",
+      "outputUsage": 53417,
+      "totalCost": 6.966933,
+      "totalUsage": 10569306
+    },
+    {
+      "countObservations": 319,
+      "countTraces": 0,
+      "inputUsage": 16046644,
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "outputUsage": 134714,
+      "totalCost": 0.344858,
+      "totalUsage": 16260908
+    },
+    {
+      "countObservations": 299,
+      "countTraces": 0,
+      "inputUsage": 7873628,
+      "model": "glm-4.7-flash",
+      "outputUsage": 97553,
+      "totalCost": 0.0,
+      "totalUsage": 8016489
+    },
+    {
+      "countObservations": 125,
+      "countTraces": 0,
+      "inputUsage": 0,
+      "model": "deepseek-ai/deepseek-v4.1-flash",
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    {
+      "countObservations": 1590,
+      "countTraces": 0,
+      "inputUsage": 90846745,
+      "model": "aisingapore/Qwen-SEA-LION-v4.5-27B-IT",
+      "outputUsage": 1689590,
+      "totalCost": 0.0,
+      "totalUsage": 93365627
+    },
+    {
+      "countObservations": 3976,
+      "countTraces": 0,
+      "inputUsage": 0,
+      "model": "(unknown)",
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    {
+      "countObservations": 129,
+      "countTraces": 0,
+      "inputUsage": 0,
+      "model": "deepseek-v4-flash",
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    {
+      "countObservations": 7,
+      "countTraces": 0,
+      "inputUsage": 0,
+      "model": "mimo-v2.5",
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    {
+      "countObservations": 7,
+      "countTraces": 0,
+      "inputUsage": 0,
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    },
+    {
+      "countObservations": 3,
+      "countTraces": 0,
+      "inputUsage": 0,
+      "model": "openai/gpt-oss-120b",
+      "outputUsage": 0,
+      "totalCost": 0.0,
+      "totalUsage": 0
+    }
+  ],
+  "from": "2026-12-01T00:00:00Z",
+  "month": "2026-12",
+  "to": "2027-01-01T00:00:00Z",
+  "totals": {
+    "countObservations": 6924,
+    "countTraces": 425,
+    "days": 27,
+    "inputUsage": 125282906,
+    "outputUsage": 1975274,
+    "totalCost": 7.311791,
+    "totalUsage": 128212330
+  }
+}
