@@ -6992,3 +6992,6 @@ appstore://6752276737/1.5.23
 appstore://6755920958/1.2.36
 appstore://1556022970/4.39.110
 https://www.dconstruct.ai/news/u-s-based-humanoid-robotics-firm-persona-ai-to-land-in-singapore-partnering-with-dconstruct-robotics
+appstore://6844413088/1.0.7
+https://www.neumaterials.com/news/eu-black-mass-export-ban-lfp-recycling
+https://onemotoring.lta.gov.sg/content/dam/onemotoring/pdf/Circulars%20to%20ESAs/2026/Circular%20to%20industry%20on%20Mandatory%20Traction%20Battery%20Information%20Collection.pdf

@@ -1,0 +1,44 @@
+{
+  "cluster": "agent_supplement/false_keep/neu-battery-materials/onemotoring.lta.gov.sg",
+  "created_by": "write_scenarios@run 53210405209",
+  "expected": {
+    "company": null,
+    "reason": "jev material=0.08",
+    "verdict": "drop"
+  },
+  "goal": "Drop 'Circular to Industry on Mandatory Traction Battery Information Collection' for NEU Battery Materials",
+  "graders": [
+    "verdict_match",
+    "blind_judge"
+  ],
+  "id": "agent_supplement-2027-01-01-0001",
+  "input": {
+    "candidate": {
+      "description": "Published 2026-12-23",
+      "matched": [
+        "NEU Battery Materials"
+      ],
+      "source": "onemotoring.lta.gov.sg",
+      "title": "Circular to Industry on Mandatory Traction Battery Information Collection",
+      "url": "https://onemotoring.lta.gov.sg/content/dam/onemotoring/pdf/Circulars%20to%20ESAs/2026/Circular%20to%20industry%20on%20Mandatory%20Traction%20Battery%20Information%20Collection.pdf"
+    },
+    "companies": {
+      "NEU Battery Materials": {
+        "description": "NUS GRIP-incubated Singapore battery-materials startup. Drop unrelated companies sharing the same name."
+      }
+    }
+  },
+  "layer": "agent_supplement",
+  "origin": {
+    "date": "2027-01-01",
+    "judge": "jev",
+    "judge_confidence": 0.92,
+    "kind": "judge_disagreement",
+    "run_id": "53210405209",
+    "source": "2027-01-01.jsonl",
+    "verdict_pipeline": "keep"
+  },
+  "persona": "Layer 2 agent supplement: dynamic search that keeps only items new and material to the company",
+  "status": "active",
+  "version": 1
+}

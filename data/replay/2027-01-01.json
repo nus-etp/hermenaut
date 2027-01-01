@@ -1,0 +1,279 @@
+{
+  "candidates": [
+    {
+      "company": "Ailytics",
+      "dedup_key": "https://www.ailytics.ai/blog/computer-vision-workplace-safety-platforms",
+      "description": "Computer vision workplace safety platforms for heavy industry: 7 vendors scored on harsh-condition accuracy, deployment and documented TRIR outcomes.",
+      "headline": "7 Best Computer Vision Workplace Safety Platforms for Heavy Industry",
+      "link": "https://www.ailytics.ai/blog/computer-vision-workplace-safety-platforms",
+      "pubDate": "Fri, 01 Jan 2027 05:09:01 GMT",
+      "source": "Ailytics \u00b7 news",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Ailytics",
+      "dedup_key": "https://www.ailytics.ai/blog/video-smoke-detection-industrial-sites",
+      "description": "Top 4 video smoke detection systems for industrial sites, compared on latency, camera compatibility, harsh-condition accuracy and multi-hazard scope.",
+      "headline": "Top 4 Video Smoke Detection Systems for Industrial Sites",
+      "link": "https://www.ailytics.ai/blog/video-smoke-detection-industrial-sites",
+      "pubDate": "Fri, 01 Jan 2027 05:08:49 GMT",
+      "source": "Ailytics \u00b7 news",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Ailytics",
+      "dedup_key": "https://www.ailytics.ai/blog/cctv-analytics-software-industrial-sites",
+      "description": "CCTV analytics software for heavy industry: 10 platforms ranked on PPE detection, proximity alerts and harsh-condition accuracy. No rip-and-replace.",
+      "headline": "10 Best CCTV Analytics Software for Industrial Sites in 2026",
+      "link": "https://www.ailytics.ai/blog/cctv-analytics-software-industrial-sites",
+      "pubDate": "Fri, 01 Jan 2027 05:07:55 GMT",
+      "source": "Ailytics \u00b7 news",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Ailytics",
+      "dedup_key": "https://www.ailytics.ai/blog/lone-worker-monitoring",
+      "description": "7 lone worker monitoring solutions compared: Ailytics, viAct, Blackline Safety G7, Peoplesafe, StaySafe, SafetyLine and Safepoint, with a decision matrix.",
+      "headline": "7 Best Lone Worker Monitoring Solutions for High-Risk Industries",
+      "link": "https://www.ailytics.ai/blog/lone-worker-monitoring",
+      "pubDate": "Fri, 01 Jan 2027 05:07:29 GMT",
+      "source": "Ailytics \u00b7 news",
+      "source_kind": "rss"
+    },
+    {
+      "company": "AirCity",
+      "dedup_key": "appstore://6844413088/1.0.7",
+      "description": "\u2022 Xem l\u1ecbch ca c\u1ea3 th\u00e1ng c\u1ee7a b\u1ea1n v\u00e0 c\u1ee7a \u0111\u1ed3ng nghi\u1ec7p. \u2022 Xin \u0111\u1ed5i ca ho\u1eb7c nh\u1edd tr\u1ef1c thay ngay tr\u00ean app, n\u1ebfu c\u00f4ng ty \u0111\u00e3 b\u1eadt. \u2022 App t\u1ef1 b\u00e1o khi c\u00f3 b\u1ea3n m\u1edbi, b\u1ea5m m\u1ed9t n\u00fat l\u00e0 t\u1edbi trang c\u1eadp nh\u1eadt. \u2022 \u0110\u1ecba ch\u1ec9 trang web vi\u1ebft trong tin nh\u1eafn v\u00e0 B\u1ea3ng tin b\u1ea5m m\u1edf \u0111\u01b0\u1ee3c.",
+      "headline": "Euler 1.0.7 released on the App Store",
+      "link": "https://apps.apple.com/us/app/euler/id6844413088",
+      "pubDate": "2027-01-01",
+      "source": "AirCity \u00b7 App Store",
+      "source_kind": "appstore_dev"
+    },
+    {
+      "company": "Doinn APAC",
+      "dedup_key": "https://doinn.co/blog/vacation-rental-service-vs-hospitality-2027/",
+      "description": "There\u2019s a fundamental difference between a booking and a stay. Most property managers would readily agree that they\u2019re in the...",
+      "headline": "Service vs. Hospitality in Vacation Rentals: How to Master Both in 2027 | Doinn",
+      "link": "https://doinn.co/blog/vacation-rental-service-vs-hospitality-2027/",
+      "pubDate": "Fri, 01 Jan 2027 03:32:00 +0000",
+      "source": "Doinn APAC \u00b7 blog",
+      "source_kind": "rss"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/what-is-worm-storage/",
+      "description": "",
+      "headline": "What is WORM Storage? WORM Memory Cards & USB Drives | Flexxon",
+      "link": "https://www.flexxon.com/what-is-worm-storage/",
+      "pre_extracted": false,
+      "pubDate": "September 12, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/securing-transaction-data-during-festive-periods/",
+      "description": "",
+      "headline": "Securing Transaction Data During Festive Periods",
+      "link": "https://www.flexxon.com/securing-transaction-data-during-festive-periods/",
+      "pre_extracted": false,
+      "pubDate": "September 11, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/best-emmc-storage-guide/",
+      "description": "",
+      "headline": "Choosing the Right eMMC Storage for IoT, Automotive & Industrial Use | Flexxon",
+      "link": "https://www.flexxon.com/best-emmc-storage-guide/",
+      "pre_extracted": false,
+      "pubDate": "September 9, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/sg-100-women-in-tech-list-2025-celebrating-our-ip-champion-may-chng/",
+      "description": "",
+      "headline": "SG 100 Women in Tech List 2025: Celebrating Our IP Champion, May Chng",
+      "link": "https://www.flexxon.com/sg-100-women-in-tech-list-2025-celebrating-our-ip-champion-may-chng/",
+      "pre_extracted": false,
+      "pubDate": "September 1, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/emmc-vs-ssd-vs-ufs-storage-comparison-guide/",
+      "description": "",
+      "headline": "eMMC vs SSD vs UFS: Storage Comparison Guide | Flexxon",
+      "link": "https://www.flexxon.com/emmc-vs-ssd-vs-ufs-storage-comparison-guide/",
+      "pre_extracted": false,
+      "pubDate": "August 19, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/why-is-nand-flash-technology-the-unsung-hero-of-the-iot-market/",
+      "description": "",
+      "headline": "Why is NAND flash technology the unsung hero of the IOT market?",
+      "link": "https://www.flexxon.com/why-is-nand-flash-technology-the-unsung-hero-of-the-iot-market/",
+      "pre_extracted": false,
+      "pubDate": "August 11, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/flash-memory-summit-2025-fms25/",
+      "description": "",
+      "headline": "Flash Memory Summit 2025 (FMS25)",
+      "link": "https://www.flexxon.com/flash-memory-summit-2025-fms25/",
+      "pre_extracted": false,
+      "pubDate": "June 12, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Flexxon",
+      "dedup_key": "https://www.flexxon.com/x-phy-inc-restructuring-announcement/",
+      "description": "",
+      "headline": "X-PHY\u00ae Inc Restructuring Announcement",
+      "link": "https://www.flexxon.com/x-phy-inc-restructuring-announcement/",
+      "pre_extracted": false,
+      "pubDate": "February 6, 2025",
+      "source": "Flexxon \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "SalesMind AI",
+      "dedup_key": "https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DExport%2520LinkedIn%2520Connections%253A%2520What%2520the%2520File%2520Holds%2520Now%26description%3DYour%2520connections%2520export%2520now%2520keeps%2520only%2520name%252C%2520profile%2520link%2520and%2520the%2520date%2520you%2520connected%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75",
+      "description": "",
+      "headline": "AI Prompts for Lead Generation: 9 That Actually Fill Your Pipeline",
+      "link": "https://sales-mind.ai/_next/image?url=https%3A%2F%2Fsales-mind.ai%2Fapi%2Fog%3Ftitle%3DExport%2520LinkedIn%2520Connections%253A%2520What%2520the%2520File%2520Holds%2520Now%26description%3DYour%2520connections%2520export%2520now%2520keeps%2520only%2520name%252C%2520profile%2520link%2520and%2520the%2520date%2520you%2520connected%26template%3Dutility%26size%3Dlandscape%26channel%3Dog%26locale%3Den&w=1920&q=75",
+      "pre_extracted": false,
+      "pubDate": "",
+      "source": "SalesMind AI \u00b7 blog",
+      "source_kind": "html_scrape"
+    },
+    {
+      "company": "Connectingdna Global",
+      "dedup_key": "https://connectingdna.com/our-works/fonctio-healing/",
+      "description": "Page updated in the sitemap of Connectingdna Global's own website connectingdna.com (lastmod 2027-01-01). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Fonctio Healing",
+      "link": "https://connectingdna.com/our-works/fonctio-healing/",
+      "pubDate": "2027-01-01T00:00:00+00:00",
+      "source": "connectingdna.com sitemap",
+      "source_kind": "sitemap"
+    },
+    {
+      "company": "Connectingdna Global",
+      "dedup_key": "https://connectingdna.com/our-works/cupplets-creatives/",
+      "description": "Page updated in the sitemap of Connectingdna Global's own website connectingdna.com (lastmod 2027-01-01). Title derived from the URL slug; the page itself was not fetched.",
+      "headline": "Cupplets Creatives",
+      "link": "https://connectingdna.com/our-works/cupplets-creatives/",
+      "pubDate": "2027-01-01T00:00:00+00:00",
+      "source": "connectingdna.com sitemap",
+      "source_kind": "sitemap"
+    }
+  ],
+  "companies": {
+    "Ailytics": "NUS GRIP-incubated Singapore deep-tech startup. Drop unrelated companies sharing the same name.",
+    "AirCity": "BLOCK71 Saigon-resident Vietnamese AI/IoT smart-building management startup (founded late-2021 via Antler Singapore by three co-founders, seed-funded US$85K by Antler). Reduces residential operating staff (e.g., 10\u21923 per 1,000 rooms) and building op-costs up to 40% via AI maintenance prediction; 30+ clients, ~1,500 paid units across 60 locations in 5 cities; 2023 Smart City Award (IOC). Distinct from air-quality-monitoring vendors like tMonitor \u2014 drop pollution / AQI articles unless they name AirCity.",
+    "Connectingdna Global": "BLOCK71 Singapore-resident genomics / ancestry / DNA-connection startup. Drop unrelated 'connecting DNA' / ancestry-genealogy vendor mentions unless the article explicitly references this BLOCK71 SG entity.",
+    "Doinn APAC": "BLOCK71 Singapore-resident APAC arm of Doinn \u2014 an online marketplace connecting hosts / property-managers with cleaning, laundry and linen services. Drop unrelated 'Doinn' brand mentions unless the article explicitly references this BLOCK71 SG-listed APAC entity.",
+    "Flexxon": "BLOCK71 Silicon Valley-listed Singapore cybersecurity-hardware startup (founded 2007) building X-PHY, the world's first AI-embedded SSD with hardware-level threat detection and physical-tamper response. Co-founded by Camellia Chan and May Chng. Drop items that only mention generic flash-storage or unrelated 'X-PHY' physics content.",
+    "SalesMind AI": "BLOCK71 Singapore-resident sales-AI startup. Drop unrelated 'SalesMind' branded vendors (Salesmind.ai LinkedIn outreach, etc.) unless the article explicitly references this BLOCK71 SG entity."
+  },
+  "fetch_failed": [
+    {
+      "error": "not well-formed (invalid token): line 1, column 119",
+      "kind": "firehose",
+      "url": "https://acv.vc/feed/"
+    },
+    {
+      "error": "HTTP Error 503: Service Unavailable",
+      "kind": "firehose",
+      "url": "https://healthcareasiamagazine.com/rss.xml"
+    },
+    {
+      "company": "RetireGenie",
+      "error": "not well-formed (invalid token): line 1, column 119",
+      "kind": "rss",
+      "url": "https://www.retiregenie.com/feed/"
+    }
+  ],
+  "generated_at": "2027-01-01T23:07:54+00:00",
+  "jina_recovered": [
+    "https://asiatechdaily.com/feed/",
+    "https://carbonherald.com/feed/",
+    "https://manpack.sg/feed/",
+    "https://mycl.bio/feed/",
+    "https://qarbotech.com/feed/",
+    "https://sbr.com.sg/rss.xml",
+    "https://www.asianscientist.com/feed/",
+    "https://www.biospectrumasia.com/",
+    "https://www.digitalnewsasia.com/rss.xml",
+    "https://www.financeasia.com/rss/latest",
+    "https://www.frontier-enterprise.com/feed/",
+    "https://www.leiphone.com/feed",
+    "https://www.questventures.com/feed/",
+    "https://www.roplus.sg/category/news/feed/",
+    "https://www.roplus.sg/feed/",
+    "https://www.theedgesingapore.com/latest-news-echobox.rss"
+  ],
+  "llm_fetch_required": [
+    {
+      "company": "Ailytics",
+      "hint": "Webflow CMS listing under div.collection-list-wrapper-2.w-dyn-list. Each item is a div.div-block-78 containing a category label in div.category, a headline in div.text-block-27 (treat as the title), and a date as plain text in div.text-block-29 (e.g. 'April 28, 2026'). About 6 items shown in reverse chronological order. Resolve relative item links against https://www.ailytics.ai/.",
+      "label": "news",
+      "url": "https://www.ailytics.ai/news"
+    },
+    {
+      "company": "Finsey",
+      "hint": "",
+      "label": "blog",
+      "url": "https://finsey.vn/blog"
+    },
+    {
+      "company": "HiCura",
+      "hint": "WordPress (Yoast SEO) press-release page on hicuramedical.com. Each item is a row containing a publisher logo/thumbnail, a bolded headline (in <strong> tags rather than h2/h3), a short description, and a 'View Article' link to an external publisher URL. No explicit per-item date elements; dates only appear inline within some headlines (e.g. '2023'). Resolve relative links against https://hicuramedical.com/.",
+      "label": "press",
+      "url": "https://hicuramedical.com/press-release/"
+    },
+    {
+      "company": "SENSORI Healthcare",
+      "hint": "SENSORI Healthcare news listing. Each item is an anchor (<a>) wrapping the entry with the headline rendered as an <h4> (e.g. 'SENSORI Healthcare Wins Third Prize at Two Innovation and Entrepreneurship Competitions') and the date below in YYYY-MM-DD format (e.g. '2025-12-03'). Items are tagged 'News' and ordered newest-first. Resolve relative links against https://www.sensorihealthcare.com.",
+      "label": "news",
+      "url": "https://www.sensorihealthcare.com/h-col-157.html"
+    },
+    {
+      "company": "Soynergy",
+      "hint": "Soynergy WordPress news category listing. Each post is a <div> block with a featured image, headline in <h2> link, and the publication date below in 'Month Day, Year' format (e.g. 'August 27, 2018'); a 'News' tag appears above the headline and a 'READ MORE' link follows. Note: archive is small and stale (last post 2018). Resolve relative links against https://www.soynergy.com.",
+      "label": "news",
+      "url": "https://www.soynergy.com/category/news/"
+    }
+  ],
+  "stats": {
+    "appstore_capped": 0,
+    "candidates": 17,
+    "companies_matched": 6,
+    "edgar_candidates": 0,
+    "excluded_by_terms": 0,
+    "fetch_failed": 3,
+    "gebiz_candidates": 0,
+    "ipos_candidates": 0,
+    "jina_candidates": 0,
+    "jina_recovered": 16,
+    "llm_fetch_required": 5,
+    "masfid_candidates": 0,
+    "portfolio_candidates": 0,
+    "pre_extracted_capped": 89,
+    "sitemap_candidates": 2,
+    "startupsg_candidates": 0,
+    "weak_term_suppressed": 0
+  }
+}
